@@ -1,8 +1,8 @@
 'use strict';
 
-const BirdieDriver = require('../../lib/BirdieDriver');
+const BirdieBLEDriver = require('../../lib/BirdieBLEDriver');
 
-module.exports = class MyDriver extends BirdieDriver {
+module.exports = class MyDriver extends BirdieBLEDriver {
   /**
    * onInit is called when the driver is initialized.
    */

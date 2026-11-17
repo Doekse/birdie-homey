@@ -1,8 +1,8 @@
 'use strict';
 
-const BirdieDevice = require('../../lib/BirdieDevice');
+const BirdieBLEDevice = require('../../lib/BirdieBLEDevice');
 
-module.exports = class MyDevice extends BirdieDevice {
+module.exports = class MyDevice extends BirdieBLEDevice {
   /**
    * onInit is called when the driver is initialized.
    */
