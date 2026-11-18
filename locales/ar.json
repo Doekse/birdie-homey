@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "لا يمكن الاتصال بجهاز Birdie Pro الخاص بك. هل طار بعيدًا؟",
+    "cannot_connect": "تعذّر الاتصال بجهاز Podium. تأكد من أنه على الشبكة نفسها وأن تطبيقًا آخر لا يستخدم الاتصال المحلي.",
+    "invalid_local_key": "لم يقبل جهاز Podium هذا المفتاح المحلي. تحقّق منه في تطبيق Birdie ضمن Settings → Smart Home → This Podium.",
+    "local_key_required": "أدخل المفتاح المحلي",
+    "local_key_length": "يجب أن يتكوّن المفتاح المحلي من 16 حرفًا",
+    "device_id_required": "أدخل معرّف الجهاز",
+    "host_required": "أدخل عنوان IP",
+    "not_podium": "قبل الجهاز المفتاح، لكنه ليس Birdie Podium.",
+    "no_device_selected": "اختر جهازًا",
+    "device_not_prepared": "الجهاز غير جاهز بعد. ارجع وأعد الاتصال.",
+    "discovery_ip_update_failed": "تعذّر حفظ عنوان IP الجديد لجهاز Podium. أدخله مرة أخرى من إصلاح الجهاز.",
     "setting_whole_number": "أدخل عددًا صحيحًا"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "يقوم Birdie Pro بحساب مخاطر العفن، ويستغرق ذلك 14 يومًا.\n\nتُحسب مخاطر العفن بناءً على درجة الحرارة والرطوبة ومستوى CO₂. هذا تقدير وليس ضمانًا؛ استشر مختصًا إذا كنت تشك في وجود عفن 🍄",
       "initialized": "أكمل Birdie Pro حساب مخاطر العفن، يمكنك الآن الاطلاع عليها على الجهاز 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "إضافة Podium يدويًا",
+      "deviceIdLabel": "معرّف الجهاز",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "عنوان IP",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "اتصال",
+      "keyLabel": "المفتاح المحلي",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "في تطبيق Birdie ضمن Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "جارٍ إضافة Podium"
+    },
+    "list": {
+      "add_manually": "إضافة يدويًا…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "إصلاح Podium",
+      "subtitle": "أدخل عنوان IP لجهاز Podium. المفتاح المحلي فقط إذا تغيّر.",
+      "back": "رجوع",
+      "keyPlaceholder": "فقط إذا تغيّر"
+    },
+    "maintenance": {
+      "title": "الصيانة",
+      "subtitle": "غيّر عنوان IP أو المفتاح المحلي الذي يستخدمه Homey لهذا الجهاز.",
+      "repair": "إصلاح الجهاز",
+      "repair_hint": "عنوان IP أو المفتاح المحلي"
     }
   }
 }

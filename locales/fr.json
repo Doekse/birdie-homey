@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Impossible de se connecter à votre Birdie Pro. S’est-il envolé ?",
+    "cannot_connect": "Impossible de se connecter à votre Podium. Vérifiez qu’il est sur le même réseau et qu’aucune autre application n’utilise la connexion locale.",
+    "invalid_local_key": "Votre Podium n’a pas accepté cette clé locale. Vérifiez-la dans l’application Birdie, sous Settings → Smart Home → This Podium.",
+    "local_key_required": "Saisissez la clé locale",
+    "local_key_length": "La clé locale doit faire 16 caractères",
+    "device_id_required": "Saisissez l’identifiant de l’appareil",
+    "host_required": "Saisissez l’adresse IP",
+    "not_podium": "Cet appareil a accepté la clé, mais ce n’est pas un Birdie Podium.",
+    "no_device_selected": "Sélectionnez un appareil",
+    "device_not_prepared": "Cet appareil n’est pas encore prêt. Revenez en arrière et reconnectez-le.",
+    "discovery_ip_update_failed": "Impossible d’enregistrer la nouvelle adresse IP de votre Podium. Saisissez-la à nouveau avec Réparer l’appareil.",
     "setting_whole_number": "Saisissez un nombre entier"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "Birdie Pro calcule le risque de moisissure, cela prend 14 jours.\n\nLe risque de moisissure est calculé à partir de la température, de l'humidité et du niveau de CO₂. Il s'agit d'une estimation et non d'une garantie ; consultez un professionnel si vous suspectez des moisissures 🍄",
       "initialized": "Birdie Pro a calculé le risque de moisissure, vous pouvez maintenant le consulter sur l'appareil 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Ajouter votre Podium",
+      "deviceIdLabel": "Identifiant de l’appareil",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "Adresse IP",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "Connecter",
+      "keyLabel": "Clé locale",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "Dans l’application Birdie, sous Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Ajout de votre Podium"
+    },
+    "list": {
+      "add_manually": "Ajouter manuellement…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Réparer votre Podium",
+      "subtitle": "Saisissez l’adresse IP de votre Podium. La clé locale seulement si elle a changé.",
+      "back": "Retour",
+      "keyPlaceholder": "Seulement si elle a changé"
+    },
+    "maintenance": {
+      "title": "Maintenance",
+      "subtitle": "Modifiez l’adresse IP ou la clé locale que Homey utilise pour ce Podium.",
+      "repair": "Réparer l’appareil",
+      "repair_hint": "Adresse IP ou clé locale"
     }
   }
 }

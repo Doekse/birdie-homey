@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Impossibile connettersi al tuo Birdie Pro. È volato via?",
+    "cannot_connect": "Impossibile connettersi al tuo Podium. Controlla che sia sulla stessa rete e che nessun’altra app stia usando la connessione locale.",
+    "invalid_local_key": "Il tuo Podium non ha accettato questa chiave locale. Controllala nell’app Birdie, in Settings → Smart Home → This Podium.",
+    "local_key_required": "Inserisci la chiave locale",
+    "local_key_length": "La chiave locale deve essere di 16 caratteri",
+    "device_id_required": "Inserisci l’ID del dispositivo",
+    "host_required": "Inserisci l’indirizzo IP",
+    "not_podium": "Questo dispositivo ha accettato la chiave, ma non è un Birdie Podium.",
+    "no_device_selected": "Seleziona un dispositivo",
+    "device_not_prepared": "Questo dispositivo non è ancora pronto. Torna indietro e connettilo di nuovo.",
+    "discovery_ip_update_failed": "Impossibile salvare il nuovo indirizzo IP del tuo Podium. Inseriscilo di nuovo con Ripara dispositivo.",
     "setting_whole_number": "Inserisci un numero intero"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "Birdie Pro sta calcolando il rischio di muffa, ci vogliono 14 giorni.\n\nIl rischio di muffa viene calcolato in base a temperatura, umidità e livello di CO₂. Questa è solo una stima e non una garanzia; consulta un professionista se sospetti la muffa 🍄",
       "initialized": "Birdie Pro ha calcolato il rischio di muffa, puoi controllarlo ora sul dispositivo 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Aggiungi il tuo Podium",
+      "deviceIdLabel": "ID dispositivo",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "Indirizzo IP",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "Connetti",
+      "keyLabel": "Chiave locale",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "Nell’app Birdie, in Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Aggiunta del Podium"
+    },
+    "list": {
+      "add_manually": "Aggiungi manualmente…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Ripara il tuo Podium",
+      "subtitle": "Inserisci l’indirizzo IP del tuo Podium. La chiave locale solo se è cambiata.",
+      "back": "Indietro",
+      "keyPlaceholder": "Solo se è cambiata"
+    },
+    "maintenance": {
+      "title": "Manutenzione",
+      "subtitle": "Cambia l’indirizzo IP o la chiave locale che Homey usa per questo Podium.",
+      "repair": "Ripara dispositivo",
+      "repair_hint": "Indirizzo IP o chiave locale"
     }
   }
 }

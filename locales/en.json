@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Can't connect to your Birdie Pro. Did it fly away?",
+    "cannot_connect": "Can't connect to your Podium. Check that it's on the same network, and that no other app is using the local connection.",
+    "invalid_local_key": "Your Podium didn't accept this local key. Check it in the Birdie app under Settings → Smart Home → This Podium.",
+    "local_key_required": "Enter the local key",
+    "local_key_length": "The local key must be 16 characters",
+    "device_id_required": "Enter the device ID",
+    "host_required": "Enter the IP address",
+    "not_podium": "This device accepted the key, but it isn't a Birdie Podium.",
+    "no_device_selected": "Select a device",
+    "device_not_prepared": "This device isn't ready yet. Go back and connect again.",
+    "discovery_ip_update_failed": "Couldn't save your Podium's new IP address. Use Repair device to enter it again.",
     "setting_whole_number": "Enter a whole number"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "Birdie Pro is calculating the Mold Risk, this takes 14 days.\n\nMold Risk is calculated based on temperature, humidity and CO₂ level. This is only an estimate and not a guarantee, please consult a professional if you suspect mold 🍄",
       "initialized": "Birdie Pro has calculated the Mold Risk, you can now check it out on the device 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Add your Podium",
+      "deviceIdLabel": "Device ID",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "IP address",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "Connect",
+      "keyLabel": "Local key",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "In the Birdie app under Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Adding your Podium"
+    },
+    "list": {
+      "add_manually": "Add manually…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Repair your Podium",
+      "subtitle": "Enter the IP address of this Podium. Fill in the local key only if it changed.",
+      "back": "Back",
+      "keyPlaceholder": "Only if it changed"
+    },
+    "maintenance": {
+      "title": "Maintenance",
+      "subtitle": "Change the IP address or local key Homey uses for this Podium.",
+      "repair": "Repair device",
+      "repair_hint": "IP address or local key"
     }
   }
 }
