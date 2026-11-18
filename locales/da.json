@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Kan ikke oprette forbindelse til din Birdie Pro. Fløj den væk?",
+    "cannot_connect": "Kan ikke oprette forbindelse til din Podium. Tjek, at den er på samme netværk, og at en anden app ikke allerede bruger den lokale forbindelse.",
+    "invalid_local_key": "Din Podium accepterede ikke denne lokale nøgle. Tjek den i Birdie-appen under Settings → Smart Home → This Podium.",
+    "local_key_required": "Indtast den lokale nøgle",
+    "local_key_length": "Den lokale nøgle skal være 16 tegn",
+    "device_id_required": "Indtast enheds-id",
+    "host_required": "Indtast IP-adressen",
+    "not_podium": "Enheden accepterede nøglen, men det er ikke en Birdie Podium.",
+    "no_device_selected": "Vælg en enhed",
+    "device_not_prepared": "Enheden er ikke klar endnu. Gå tilbage, og opret forbindelse igen.",
+    "discovery_ip_update_failed": "Din Podiums nye IP-adresse kunne ikke gemmes. Indtast den igen via Reparer enhed.",
     "setting_whole_number": "Indtast et heltal"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "Birdie Pro beregner skimmelrisikoen, det tager 14 dage.\n\nSkimmelrisikoen beregnes ud fra temperatur, luftfugtighed og CO₂-niveau. Dette er kun et skøn og ikke en garanti; kontakt en fagperson, hvis du mistænker skimmel 🍄",
       "initialized": "Birdie Pro har beregnet skimmelrisikoen, du kan nu se den på enheden 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Tilføj din Podium manuelt",
+      "deviceIdLabel": "Enheds-id",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "IP-adresse",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "Forbind",
+      "keyLabel": "Lokal nøgle",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "I Birdie-appen under Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Tilføjer din Podium"
+    },
+    "list": {
+      "add_manually": "Tilføj manuelt…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Reparer din Podium",
+      "subtitle": "Indtast IP-adressen til din Podium. Den lokale nøgle kun, hvis den er ændret.",
+      "back": "Tilbage",
+      "keyPlaceholder": "Kun hvis den er ændret"
+    },
+    "maintenance": {
+      "title": "Vedligeholdelse",
+      "subtitle": "Skift den IP-adresse eller lokale nøgle, som Homey bruger til din Podium.",
+      "repair": "Reparer enhed",
+      "repair_hint": "IP-adresse eller lokal nøgle"
     }
   }
 }

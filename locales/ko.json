@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Birdie Pro에 연결할 수 없어요. 날아가 버렸나요?",
+    "cannot_connect": "Podium에 연결할 수 없어요. 같은 네트워크에 있는지, 다른 앱이 로컬 연결을 쓰고 있지 않은지 확인해 주세요.",
+    "invalid_local_key": "Podium이 이 로컬 키를 받아들이지 않았어요. Birdie 앱의 Settings → Smart Home → This Podium에서 확인해 주세요.",
+    "local_key_required": "로컬 키를 입력해 주세요",
+    "local_key_length": "로컬 키는 16자여야 해요",
+    "device_id_required": "기기 ID를 입력해 주세요",
+    "host_required": "IP 주소를 입력해 주세요",
+    "not_podium": "이 기기는 키를 받아들였지만 Birdie Podium이 아니에요.",
+    "no_device_selected": "기기를 선택해 주세요",
+    "device_not_prepared": "기기가 아직 준비되지 않았어요. 돌아가서 다시 연결해 주세요.",
+    "discovery_ip_update_failed": "Podium의 새 IP 주소를 저장하지 못했어요. 기기 복구에서 다시 입력해 주세요.",
     "setting_whole_number": "정수를 입력해 주세요"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "Birdie Pro가 곰팡이 위험도를 계산 중입니다. 14일이 소요됩니다.\n\n곰팡이 위험도는 온도, 습도, CO₂ 수준을 기준으로 계산됩니다. 이는 추정치일 뿐 보장이 아닙니다. 곰팡이가 의심되면 전문가와 상담하세요 🍄",
       "initialized": "Birdie Pro가 곰팡이 위험도 계산을 완료했습니다. 이제 기기에서 확인할 수 있습니다 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Podium 직접 추가",
+      "deviceIdLabel": "기기 ID",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "IP 주소",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "연결",
+      "keyLabel": "로컬 키",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "Birdie 앱의 Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Podium 추가 중"
+    },
+    "list": {
+      "add_manually": "직접 추가…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Podium 복구",
+      "subtitle": "이 Podium의 IP 주소를 입력해 주세요. 로컬 키는 바뀐 경우에만 입력해 주세요.",
+      "back": "뒤로",
+      "keyPlaceholder": "바뀐 경우에만"
+    },
+    "maintenance": {
+      "title": "유지 관리",
+      "subtitle": "Homey가 이 Podium에 쓰는 IP 주소나 로컬 키를 바꿔 주세요.",
+      "repair": "기기 복구",
+      "repair_hint": "IP 주소 또는 로컬 키"
     }
   }
 }

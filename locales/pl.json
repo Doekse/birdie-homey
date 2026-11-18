@@ -1,6 +1,16 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Nie można połączyć się z Twoim Birdie Pro. Czy odleciał?",
+    "cannot_connect": "Nie można połączyć się z Twoim Podium. Sprawdź, czy jest w tej samej sieci i czy inna aplikacja nie używa już połączenia lokalnego.",
+    "invalid_local_key": "Podium nie przyjął tego klucza lokalnego. Sprawdź go w aplikacji Birdie w Settings → Smart Home → This Podium.",
+    "local_key_required": "Wpisz klucz lokalny",
+    "local_key_length": "Klucz lokalny musi mieć 16 znaków",
+    "device_id_required": "Wpisz identyfikator urządzenia",
+    "host_required": "Wpisz adres IP",
+    "not_podium": "To urządzenie przyjęło klucz, ale to nie jest Birdie Podium.",
+    "no_device_selected": "Wybierz urządzenie",
+    "device_not_prepared": "Urządzenie nie jest jeszcze gotowe. Wróć i połącz się ponownie.",
+    "discovery_ip_update_failed": "Nie udało się zapisać nowego adresu IP Twojego Podium. Wpisz go ponownie przez Napraw urządzenie.",
     "setting_whole_number": "Wpisz liczbę całkowitą"
   },
   "mold_risk": {
@@ -12,6 +22,39 @@
     "notification": {
       "initializing": "Birdie Pro oblicza ryzyko pleśni, zajmuje to 14 dni.\n\nRyzyko pleśni jest obliczane na podstawie temperatury, wilgotności i poziomu CO₂. To tylko szacunek, a nie gwarancja; skonsultuj się ze specjalistą, jeśli podejrzewasz pleśń 🍄",
       "initialized": "Birdie Pro obliczył ryzyko pleśni, możesz je teraz sprawdzić na urządzeniu 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Dodaj Podium ręcznie",
+      "deviceIdLabel": "Identyfikator urządzenia",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "Adres IP",
+      "hostPlaceholder": "192.168.1.100",
+      "connect": "Połącz",
+      "keyLabel": "Klucz lokalny",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "W aplikacji Birdie, w Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Dodawanie Podium"
+    },
+    "list": {
+      "add_manually": "Dodaj ręcznie…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Napraw Podium",
+      "subtitle": "Wpisz adres IP tego Podium. Klucz lokalny tylko wtedy, gdy się zmienił.",
+      "back": "Wstecz",
+      "keyPlaceholder": "Tylko jeśli się zmienił"
+    },
+    "maintenance": {
+      "title": "Konserwacja",
+      "subtitle": "Zmień adres IP lub klucz lokalny, którego Homey używa dla tego Podium.",
+      "repair": "Napraw urządzenie",
+      "repair_hint": "Adres IP lub klucz lokalny"
     }
   }
 }

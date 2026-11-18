@@ -1,0 +1,195 @@
+<style>
+  @import '/css/deprecated-login-credentials.css';
+
+  input[type='password'] {
+    -webkit-text-security: disc;
+    font-family: 'Roboto Mono', monospace;
+  }
+
+  .key-hint {
+    margin: var(--homey-su-1) 0 0;
+    font-size: 13px;
+    line-height: 1.35;
+    color: var(--homey-color-mono-400, #8a8a8a);
+  }
+
+  html {
+    height: 100%;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 100%;
+    margin: 0;
+  }
+
+  .__private__homey-login-credentials {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    height: 100%;
+    box-sizing: border-box;
+  }
+
+  .__private__homey-login-credentials__form {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    min-height: 0;
+    height: 100%;
+    box-sizing: border-box;
+  }
+
+  .__private__homey-login-credentials__center {
+    width: 100%;
+    flex-shrink: 0;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .pair-view-flex-spacer {
+    flex-grow: 1;
+    flex-shrink: 0;
+    min-height: var(--homey-su-2);
+  }
+
+  .__private__homey-login-credentials__footer {
+    flex-shrink: 0;
+  }
+</style>
+
+<div class="__private__homey-login-credentials">
+  <form
+    id="configure-manual-form"
+    class="__private__homey-login-credentials__form homey-form"
+    action="/"
+    method="post"
+  >
+    <div class="__private__homey-login-credentials__center">
+      <h1
+        id="login-credentials-title"
+        class="homey-title homey-text-align-center"
+        data-i18n="pair.configure_manual.title"
+      ></h1>
+
+      <div class="homey-form-group-large">
+        <label
+          class="homey-form-label"
+          for="device-id"
+          data-i18n="pair.configure_manual.deviceIdLabel"
+        ></label>
+        <input
+          class="homey-form-input-large"
+          id="device-id"
+          type="text"
+          value=""
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          data-i18n-placeholder="pair.configure_manual.deviceIdPlaceholder"
+        />
+      </div>
+
+      <div class="homey-form-group-large">
+        <label
+          class="homey-form-label"
+          for="device-host"
+          data-i18n="pair.configure_manual.hostLabel"
+        ></label>
+        <input
+          class="homey-form-input-large"
+          id="device-host"
+          type="text"
+          value=""
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          data-i18n-placeholder="pair.configure_manual.hostPlaceholder"
+        />
+      </div>
+
+      <div class="homey-form-group-large">
+        <label
+          class="homey-form-label"
+          for="local-key"
+          data-i18n="pair.configure_manual.keyLabel"
+        ></label>
+        <input
+          class="homey-form-input-large"
+          id="local-key"
+          type="password"
+          value=""
+          autocomplete="new-password"
+          autocapitalize="off"
+          spellcheck="false"
+          data-i18n-placeholder="pair.configure_manual.keyPlaceholder"
+        />
+        <p class="key-hint" data-i18n="pair.configure_manual.keyHint"></p>
+      </div>
+    </div>
+
+    <div class="pair-view-flex-spacer" aria-hidden="true"></div>
+
+    <div class="__private__homey-login-credentials__footer">
+      <button
+        tabindex="0"
+        class="homey-button-primary-shadow-full __private__homey-login-credentials__button"
+        id="next"
+        data-i18n="pair.configure_manual.connect"
+        type="submit"
+      ></button>
+    </div>
+  </form>
+</div>
+
+<script type="text/javascript">
+  (function () {
+    var $deviceId = document.getElementById('device-id');
+    var $host = document.getElementById('device-host');
+    var $key = document.getElementById('local-key');
+
+    Homey.setTitle(null);
+
+    function applyPrefill(data) {
+      if (!data) return;
+      $deviceId.value = data.device_id || '';
+      $host.value = data.host || '';
+      $key.value = '';
+    }
+
+    Homey.on('prefill', applyPrefill);
+    Homey.emit('get_connection').then(applyPrefill);
+
+    document
+      .getElementById('configure-manual-form')
+      .addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        var btn = document.getElementById('next');
+        if (btn.classList.contains('is-loading')) return;
+        btn.classList.add('is-loading');
+
+        Homey.emit('configure_manual', {
+          device_id: $deviceId.value,
+          host: $host.value,
+          local_key: $key.value,
+        })
+          .then(function (next) {
+            if (next) {
+              Homey.showView(next);
+            } else {
+              Homey.done();
+            }
+          })
+          .catch(function (err) {
+            btn.classList.remove('is-loading');
+            Homey.alert(err);
+          });
+
+        return false;
+      });
+  })();
+</script>

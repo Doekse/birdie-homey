@@ -1,0 +1,123 @@
+{
+  "name": {
+    "en": "Birdie Podium"
+  },
+  "class": "fan",
+  "capabilities": [
+    "onoff"
+  ],
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "lan"
+  ],
+  "pair": [
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "options": {
+        "singular": true
+      },
+      "navigation": {
+        "next": "loading"
+      }
+    },
+    {
+      "id": "configure_manual",
+      "$template": "configure_manual",
+      "navigation": {
+        "prev": "list_devices"
+      }
+    },
+    {
+      "id": "loading",
+      "template": "loading"
+    },
+    {
+      "id": "add_device",
+      "$template": "add_device"
+    }
+  ],
+  "repair": [
+    {
+      "id": "maintenance",
+      "$template": "maintenance",
+      "navigation": false
+    },
+    {
+      "id": "configure_manual",
+      "$template": "configure_manual",
+      "navigation": false
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Device"
+      },
+      "children": [
+        {
+          "id": "host",
+          "type": "label",
+          "label": {
+            "en": "IP address"
+          },
+          "value": ""
+        },
+        {
+          "id": "protocolVersion",
+          "type": "dropdown",
+          "label": {
+            "en": "Protocol version"
+          },
+          "value": "auto",
+          "values": [
+            {
+              "id": "auto",
+              "label": {
+                "en": "Automatic"
+              }
+            },
+            {
+              "id": "3.1",
+              "label": {
+                "en": "3.1"
+              }
+            },
+            {
+              "id": "3.2",
+              "label": {
+                "en": "3.2"
+              }
+            },
+            {
+              "id": "3.3",
+              "label": {
+                "en": "3.3"
+              }
+            },
+            {
+              "id": "3.4",
+              "label": {
+                "en": "3.4"
+              }
+            },
+            {
+              "id": "3.5",
+              "label": {
+                "en": "3.5"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  }
+}
