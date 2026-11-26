@@ -14,7 +14,7 @@ const {
   encodeCo2Threshold,
   encodeCoolDownPeriod,
   encodeCurrentTime,
-} = require('../lib/Utils/gatt');
+} = require('../lib/BLE/gatt');
 
 describe('decodeCo2', () => {
   it('reads uint16 LE ppm', () => {
