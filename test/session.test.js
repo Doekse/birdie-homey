@@ -196,6 +196,7 @@ function createBackend() {
             options.onAvailability
           ),
           onError: /** @type {((error: Error) => void) | undefined} */ (options.onError),
+          versionHint: /** @type {string | undefined} */ (options.versionHint),
           translate: /** @type {((key: string) => string) | undefined} */ (options.translate),
           timings,
           createDevice: (deviceOptions) => new FakeTuyaDevice(deviceOptions, backend),
@@ -263,6 +264,17 @@ describe('BirdieTuyaSession', () => {
     await session.connect();
     assert.equal(session.protocolVersion, '3.5');
     assert.ok(backend.created.length >= 2);
+    await session.close();
+  });
+
+  it('tries the hinted protocol version first', async () => {
+    const backend = createBackend();
+    backend.version = '3.4';
+    const session = backend.createSession({ protocolVersion: 'auto', versionHint: '3.4' });
+
+    await session.connect();
+    assert.equal(session.protocolVersion, '3.4');
+    assert.equal(backend.created.length, 1);
     await session.close();
   });
 

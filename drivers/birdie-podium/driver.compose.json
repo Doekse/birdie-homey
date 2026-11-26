@@ -200,62 +200,125 @@
     {
       "type": "group",
       "label": {
-        "en": "Device"
+        "en": "Device Information",
+        "nl": "Apparaatinformatie",
+        "de": "Geräteinformationen",
+        "fr": "Informations sur l'appareil",
+        "it": "Informazioni dispositivo",
+        "sv": "Enhetsinformation",
+        "no": "Enhetsinformasjon",
+        "es": "Información del dispositivo",
+        "da": "Enhedsoplysninger",
+        "ru": "Информация об устройстве",
+        "pl": "Informacje o urządzeniu",
+        "ko": "기기 정보",
+        "ar": "معلومات الجهاز"
       },
       "children": [
+        {
+          "id": "deviceHwVersion",
+          "type": "label",
+          "label": {
+            "en": "Hardware version",
+            "nl": "Hardwareversie",
+            "de": "Hardwareversion",
+            "fr": "Version matérielle",
+            "it": "Versione hardware",
+            "sv": "Hårdvaruversion",
+            "no": "Maskinvareversjon",
+            "es": "Versión de hardware",
+            "da": "Hardwareversion",
+            "ru": "Версия оборудования",
+            "pl": "Wersja sprzętu",
+            "ko": "하드웨어 버전",
+            "ar": "إصدار الأجهزة"
+          },
+          "value": "-",
+          "hint": {
+            "en": "Hardware version reported by the Podium.",
+            "nl": "Hardwareversie zoals gerapporteerd door de Podium.",
+            "de": "Vom Podium gemeldete Hardwareversion.",
+            "fr": "Version matérielle signalée par le Podium.",
+            "it": "Versione hardware riportata da Podium.",
+            "sv": "Hårdvaruversion som rapporteras av Podium.",
+            "no": "Maskinvareversjon rapportert av Podium.",
+            "es": "Versión de hardware informada por Podium.",
+            "da": "Hardwareversion rapporteret af Podium.",
+            "ru": "Версия оборудования, сообщаемая Podium.",
+            "pl": "Wersja sprzętu zgłaszana przez Podium.",
+            "ko": "Podium가 보고하는 하드웨어 버전입니다.",
+            "ar": "إصدار الأجهزة الذي يبلغ عنه Podium."
+          }
+        },
+        {
+          "id": "deviceId",
+          "type": "label",
+          "label": {
+            "en": "Device ID",
+            "nl": "Apparaat-ID",
+            "de": "Geräte-ID",
+            "fr": "Identifiant de l’appareil",
+            "it": "ID dispositivo",
+            "sv": "Enhets-ID",
+            "no": "Enhets-ID",
+            "es": "ID del dispositivo",
+            "da": "Enheds-id",
+            "ru": "Идентификатор устройства",
+            "pl": "Identyfikator urządzenia",
+            "ko": "기기 ID",
+            "ar": "معرّف الجهاز"
+          },
+          "value": "-",
+          "hint": {
+            "en": "Device ID of the Podium, also shown in the Birdie app under Settings → Smart Home → This Podium.",
+            "nl": "Apparaat-ID van de Podium, ook te vinden in de Birdie-app onder Settings → Smart Home → This Podium.",
+            "de": "Geräte-ID des Podium, auch in der Birdie-App unter Settings → Smart Home → This Podium zu finden.",
+            "fr": "Identifiant de l’appareil du Podium, également affiché dans l’application Birdie, sous Settings → Smart Home → This Podium.",
+            "it": "ID dispositivo del Podium, visibile anche nell’app Birdie, in Settings → Smart Home → This Podium.",
+            "sv": "Podiums enhets-ID, som också visas i Birdie-appen under Settings → Smart Home → This Podium.",
+            "no": "Enhets-ID-en til Podium, som også vises i Birdie-appen under Settings → Smart Home → This Podium.",
+            "es": "ID del dispositivo del Podium, que también aparece en la app Birdie, en Settings → Smart Home → This Podium.",
+            "da": "Podiums enheds-id, som også vises i Birdie-appen under Settings → Smart Home → This Podium.",
+            "ru": "Идентификатор устройства Podium, также указан в приложении Birdie: Settings → Smart Home → This Podium.",
+            "pl": "Identyfikator urządzenia Podium, widoczny także w aplikacji Birdie, w Settings → Smart Home → This Podium.",
+            "ko": "Podium의 기기 ID로, Birdie 앱의 Settings → Smart Home → This Podium에서도 확인할 수 있습니다.",
+            "ar": "معرّف جهاز Podium، ويظهر أيضًا في تطبيق Birdie ضمن Settings → Smart Home → This Podium."
+          }
+        },
         {
           "id": "host",
           "type": "label",
           "label": {
-            "en": "IP address"
+            "en": "IP address",
+            "nl": "IP-adres",
+            "de": "IP-Adresse",
+            "fr": "Adresse IP",
+            "it": "Indirizzo IP",
+            "sv": "IP-adress",
+            "no": "IP-adresse",
+            "es": "Dirección IP",
+            "da": "IP-adresse",
+            "ru": "IP-адрес",
+            "pl": "Adres IP",
+            "ko": "IP 주소",
+            "ar": "عنوان IP"
           },
-          "value": ""
-        },
-        {
-          "id": "protocolVersion",
-          "type": "dropdown",
-          "label": {
-            "en": "Protocol version"
-          },
-          "value": "auto",
-          "values": [
-            {
-              "id": "auto",
-              "label": {
-                "en": "Automatic"
-              }
-            },
-            {
-              "id": "3.1",
-              "label": {
-                "en": "3.1"
-              }
-            },
-            {
-              "id": "3.2",
-              "label": {
-                "en": "3.2"
-              }
-            },
-            {
-              "id": "3.3",
-              "label": {
-                "en": "3.3"
-              }
-            },
-            {
-              "id": "3.4",
-              "label": {
-                "en": "3.4"
-              }
-            },
-            {
-              "id": "3.5",
-              "label": {
-                "en": "3.5"
-              }
-            }
-          ]
+          "value": "",
+          "hint": {
+            "en": "IP address of the Podium on your local network.",
+            "nl": "IP-adres van de Podium in je lokale netwerk.",
+            "de": "IP-Adresse des Podium in Ihrem lokalen Netzwerk.",
+            "fr": "Adresse IP du Podium sur votre réseau local.",
+            "it": "Indirizzo IP del Podium nella rete locale.",
+            "sv": "Podiums IP-adress i ditt lokala nätverk.",
+            "no": "IP-adressen til Podium i det lokale nettverket ditt.",
+            "es": "Dirección IP del Podium en tu red local.",
+            "da": "Podiums IP-adresse på dit lokale netværk.",
+            "ru": "IP-адрес Podium в вашей локальной сети.",
+            "pl": "Adres IP Podium w sieci lokalnej.",
+            "ko": "로컬 네트워크에서 Podium의 IP 주소입니다.",
+            "ar": "عنوان IP الخاص بـ Podium على شبكتك المحلية."
+          }
         }
       ]
     }
