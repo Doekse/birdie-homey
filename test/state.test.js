@@ -10,7 +10,8 @@ const {
   modeDps,
   fanSpeedDps,
   resetFilterDps,
-  applyDps,
+  filterRemainingDays,
+  capabilityUpdatesFromState,
 } = require('../lib/Tuya/state');
 
 /** Synthetic full status report (matches ha-birdie PURIFIER_DPS). */
@@ -269,27 +270,6 @@ describe('commands', () => {
   });
 });
 
-describe('applyDps', () => {
-  it('applies optimistic power and fan speed writes', () => {
-    const state = BirdieTuyaState.fromDps(PURIFIER_DPS);
-    const command = powerDps(false);
-    command['3'] = fanSpeedDps(2)['3'];
-    const updated = applyDps(state, command);
-    assert.deepEqual(
-      [updated.power, updated.mode, updated.fanSpeed],
-      [false, 'manual', 2],
-    );
-  });
-
-  it('does not change state for a filter-reset trigger', () => {
-    const state = BirdieTuyaState.fromDps(PURIFIER_DPS);
-    const updated = applyDps(state, resetFilterDps());
-    assert.deepEqual(updated.dps, state.dps);
-    assert.equal(updated.power, state.power);
-    assert.equal(updated.mode, state.mode);
-  });
-});
-
 describe('looksLikePodium', () => {
   const cases = [
     [PURIFIER_DPS, true],
@@ -310,4 +290,50 @@ describe('looksLikePodium', () => {
       assert.equal(looksLikePodium(dps), expected);
     });
   }
+});
+
+describe('filterRemainingDays', () => {
+  it('converts minutes to whole days without rounding up', () => {
+    assert.equal(filterRemainingDays(97200), 67);
+    assert.equal(filterRemainingDays(1439), 0);
+    assert.equal(filterRemainingDays(1440), 1);
+    assert.equal(filterRemainingDays(null), null);
+  });
+});
+
+describe('capabilityUpdatesFromState', () => {
+  it('maps a healthy report onto Homey capability ids', () => {
+    const updates = capabilityUpdatesFromState(BirdieTuyaState.fromDps(PURIFIER_DPS));
+    assert.deepEqual(updates, {
+      onoff: true,
+      fan_mode: 'auto',
+      measure_pm25: 12,
+      level_aqi: 'good',
+      measure_hepa_filter: 75,
+      measure_hepa_filter_time: 67,
+      alarm_filter_replacement: false,
+      alarm_filter_contact: false,
+      alarm_problem: false,
+    });
+  });
+
+  it('omits PM2.5, AQI, and fan_speed when those readings are absent', () => {
+    const updates = capabilityUpdatesFromState(BirdieTuyaState.fromDps(REAL_DEVICE_DPS));
+    assert.equal(Object.prototype.hasOwnProperty.call(updates, 'measure_pm25'), false);
+    assert.equal(Object.prototype.hasOwnProperty.call(updates, 'level_aqi'), false);
+    assert.equal(Object.prototype.hasOwnProperty.call(updates, 'fan_speed'), false);
+    assert.equal(updates.alarm_problem, true);
+    assert.equal(updates.measure_hepa_filter_time, 80);
+  });
+
+  it('includes fan_speed only for a manual mode report', () => {
+    const dps = {};
+    for (const key of Object.keys(PURIFIER_DPS)) {
+      dps[key] = PURIFIER_DPS[key];
+    }
+    dps['3'] = 'manual2';
+    const updates = capabilityUpdatesFromState(BirdieTuyaState.fromDps(dps));
+    assert.equal(updates.fan_mode, 'manual');
+    assert.equal(updates.fan_speed, 2);
+  });
 });

@@ -3,6 +3,7 @@
     "birdie_pro_connect_failed": "Kan geen verbinding maken met je Birdie Pro. Is hij weggevlogen?",
     "cannot_connect": "Kan geen verbinding maken met je Podium. Controleer of hij op hetzelfde netwerk zit, en of een andere app de lokale verbinding niet al gebruikt.",
     "invalid_local_key": "Je Podium heeft deze lokale sleutel niet geaccepteerd. Controleer hem in de Birdie-app onder Settings → Smart Home → This Podium.",
+    "local_key_repair": "Je Podium blijft de lokale sleutel weigeren. Gebruik Apparaat repareren om de huidige sleutel uit de Birdie-app in te voeren.",
     "local_key_required": "Vul de lokale sleutel in",
     "local_key_length": "De lokale sleutel moet 16 tekens zijn",
     "device_id_required": "Vul het apparaat-ID in",
@@ -10,7 +11,6 @@
     "not_podium": "Dit apparaat heeft de sleutel geaccepteerd, maar het is geen Birdie Podium.",
     "no_device_selected": "Selecteer een apparaat",
     "device_not_prepared": "Dit apparaat is nog niet klaar. Ga terug en maak opnieuw verbinding.",
-    "discovery_ip_update_failed": "Het nieuwe IP-adres van je Podium is niet opgeslagen. Vul het opnieuw in via Apparaat repareren.",
     "setting_whole_number": "Vul een heel getal in"
   },
   "mold_risk": {

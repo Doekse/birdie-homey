@@ -3,6 +3,7 @@
     "birdie_pro_connect_failed": "Birdie Pro에 연결할 수 없어요. 날아가 버렸나요?",
     "cannot_connect": "Podium에 연결할 수 없어요. 같은 네트워크에 있는지, 다른 앱이 로컬 연결을 쓰고 있지 않은지 확인해 주세요.",
     "invalid_local_key": "Podium이 이 로컬 키를 받아들이지 않았어요. Birdie 앱의 Settings → Smart Home → This Podium에서 확인해 주세요.",
+    "local_key_repair": "Podium이 로컬 키를 계속 거부합니다. 장치 수리를 사용해 Birdie 앱의 현재 키를 입력해 주세요.",
     "local_key_required": "로컬 키를 입력해 주세요",
     "local_key_length": "로컬 키는 16자여야 해요",
     "device_id_required": "기기 ID를 입력해 주세요",
@@ -10,7 +11,6 @@
     "not_podium": "이 기기는 키를 받아들였지만 Birdie Podium이 아니에요.",
     "no_device_selected": "기기를 선택해 주세요",
     "device_not_prepared": "기기가 아직 준비되지 않았어요. 돌아가서 다시 연결해 주세요.",
-    "discovery_ip_update_failed": "Podium의 새 IP 주소를 저장하지 못했어요. 기기 복구에서 다시 입력해 주세요.",
     "setting_whole_number": "정수를 입력해 주세요"
   },
   "mold_risk": {

@@ -1,0 +1,40 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Filter Time Left",
+    "nl": "Resterende filtertijd",
+    "de": "Filter-Restzeit",
+    "fr": "Temps restant du filtre",
+    "it": "Tempo rimanente del filtro",
+    "sv": "Återstående filtertid",
+    "no": "Gjenværende filtertid",
+    "es": "Tiempo restante del filtro",
+    "da": "Resterende filtertid",
+    "ru": "Время до замены фильтра",
+    "pl": "Pozostały czas filtra",
+    "ko": "필터 남은 시간",
+    "ar": "الوقت المتبقي للفلتر"
+  },
+  "units": {
+    "en": "days",
+    "nl": "dagen",
+    "de": "Tage",
+    "fr": "jours",
+    "it": "giorni",
+    "sv": "dagar",
+    "no": "dager",
+    "es": "días",
+    "da": "dage",
+    "ru": "дн.",
+    "pl": "dni",
+    "ko": "일",
+    "ar": "أيام"
+  },
+  "decimals": 0,
+  "min": 0,
+  "max": 90,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_hepa_filter_time.svg"
+}

@@ -4,8 +4,156 @@
   },
   "class": "fan",
   "capabilities": [
-    "onoff"
+    "onoff",
+    "fan_mode",
+    "fan_speed",
+    "measure_pm25",
+    "level_aqi",
+    "measure_hepa_filter",
+    "measure_hepa_filter_time",
+    "alarm_filter_replacement",
+    "alarm_filter_contact",
+    "alarm_problem",
+    "button.reset_filter"
   ],
+  "capabilitiesOptions": {
+    "fan_mode": {
+      "values": [
+        {
+          "id": "auto",
+          "title": {
+            "en": "Auto",
+            "nl": "Automatisch",
+            "de": "Automatisch",
+            "fr": "Automatique",
+            "it": "Automatico",
+            "sv": "Auto",
+            "no": "Auto",
+            "es": "Automático",
+            "da": "Automatisk",
+            "ru": "Авто",
+            "pl": "Automatyczny",
+            "ko": "자동",
+            "ar": "تلقائي"
+          }
+        },
+        {
+          "id": "sleep",
+          "title": {
+            "en": "Sleep",
+            "nl": "Slaap",
+            "de": "Schlaf",
+            "fr": "Sommeil",
+            "it": "Notte",
+            "sv": "Sovläge",
+            "no": "Hvilemodus",
+            "es": "Sueño",
+            "da": "Søvn",
+            "ru": "Сон",
+            "pl": "Sen",
+            "ko": "수면",
+            "ar": "نوم"
+          }
+        },
+        {
+          "id": "manual",
+          "title": {
+            "en": "Manual",
+            "nl": "Handmatig",
+            "de": "Manuell",
+            "fr": "Manuel",
+            "it": "Manuale",
+            "sv": "Manuell",
+            "no": "Manuell",
+            "es": "Manual",
+            "da": "Manuel",
+            "ru": "Ручной",
+            "pl": "Ręczny",
+            "ko": "수동",
+            "ar": "يدوي"
+          }
+        }
+      ]
+    },
+    "fan_speed": {
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "decimals": 0,
+      "units": ""
+    },
+    "measure_pm25": {
+      "decimals": 0
+    },
+    "measure_hepa_filter": {
+      "decimals": 0,
+      "title": {
+        "en": "Filter Life",
+        "nl": "Filterlevensduur",
+        "de": "Filterlebensdauer",
+        "fr": "Durée de vie du filtre",
+        "it": "Durata del filtro",
+        "sv": "Filterlivslängd",
+        "no": "Filterlevetid",
+        "es": "Vida útil del filtro",
+        "da": "Filterlevetid",
+        "ru": "Ресурс фильтра",
+        "pl": "Żywotność filtra",
+        "ko": "필터 수명",
+        "ar": "عمر الفلتر"
+      }
+    },
+    "alarm_problem": {
+      "title": {
+        "en": "Fault Detected",
+        "nl": "Storing gedetecteerd",
+        "de": "Fehler erkannt",
+        "fr": "Défaut détecté",
+        "it": "Guasto rilevato",
+        "sv": "Fel upptäckt",
+        "no": "Feil oppdaget",
+        "es": "Fallo detectado",
+        "da": "Fejl registreret",
+        "ru": "Обнаружена неисправность",
+        "pl": "Wykryto usterkę",
+        "ko": "고장 감지됨",
+        "ar": "تم اكتشاف عطل"
+      }
+    },
+    "button.reset_filter": {
+      "maintenanceAction": true,
+      "title": {
+        "en": "Reset Filter",
+        "nl": "Filter resetten",
+        "de": "Filter zurücksetzen",
+        "fr": "Réinitialiser le filtre",
+        "it": "Azzera il filtro",
+        "sv": "Återställ filtret",
+        "no": "Nullstill filteret",
+        "es": "Reiniciar el filtro",
+        "da": "Nulstil filteret",
+        "ru": "Сбросить фильтр",
+        "pl": "Resetuj filtr",
+        "ko": "필터 초기화",
+        "ar": "إعادة ضبط الفلتر"
+      },
+      "desc": {
+        "en": "Reset the filter counter after you replace the filter.",
+        "nl": "Zet de filterteller terug nadat je het filter hebt vervangen.",
+        "de": "Setzt den Filterzähler zurück, nachdem du den Filter gewechselt hast.",
+        "fr": "Remet le compteur du filtre à zéro après avoir remplacé le filtre.",
+        "it": "Azzera il contatore del filtro dopo averlo sostituito.",
+        "sv": "Nollställer filterräknaren efter att du har bytt filtret.",
+        "no": "Nullstiller filtertelleren etter at du har byttet filteret.",
+        "es": "Reinicia el contador del filtro después de cambiarlo.",
+        "da": "Nulstiller filtertælleren, når du har skiftet filteret.",
+        "ru": "Сбрасывает счётчик фильтра после замены.",
+        "pl": "Zeruje licznik filtra po wymianie.",
+        "ko": "필터를 교체한 뒤 필터 카운터를 초기화합니다.",
+        "ar": "يعيد عداد الفلتر إلى الصفر بعد استبداله."
+      }
+    }
+  },
   "platforms": [
     "local"
   ],
@@ -25,10 +173,7 @@
     },
     {
       "id": "configure_manual",
-      "$template": "configure_manual",
-      "navigation": {
-        "prev": "list_devices"
-      }
+      "$template": "configure_manual"
     },
     {
       "id": "loading",
