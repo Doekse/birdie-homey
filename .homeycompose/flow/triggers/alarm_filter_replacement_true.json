@@ -1,0 +1,40 @@
+{
+  "id": "alarm_filter_replacement_true",
+  "title": {
+    "en": "The filter needs replacement",
+    "nl": "Het filter moet vervangen worden",
+    "de": "Der Filter muss ausgetauscht werden",
+    "fr": "Le filtre doit être remplacé",
+    "it": "Il filtro deve essere sostituito",
+    "sv": "Filtret behöver bytas",
+    "no": "Filteret må byttes",
+    "es": "Hay que cambiar el filtro",
+    "da": "Filteret skal udskiftes",
+    "ru": "Фильтр нужно заменить",
+    "pl": "Filtr wymaga wymiany",
+    "ko": "필터를 교체해야 함",
+    "ar": "يجب استبدال الفلتر"
+  },
+  "titleFormatted": {
+    "en": "The filter needs replacement",
+    "nl": "Het filter moet vervangen worden",
+    "de": "Der Filter muss ausgetauscht werden",
+    "fr": "Le filtre doit être remplacé",
+    "it": "Il filtro deve essere sostituito",
+    "sv": "Filtret behöver bytas",
+    "no": "Filteret må byttes",
+    "es": "Hay que cambiar el filtro",
+    "da": "Filteret skal udskiftes",
+    "ru": "Фильтр нужно заменить",
+    "pl": "Filtr wymaga wymiany",
+    "ko": "필터를 교체해야 함",
+    "ar": "يجب استبدال الفلتر"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium&capabilities=alarm_filter_replacement"
+    }
+  ]
+}

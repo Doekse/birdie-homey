@@ -1,0 +1,40 @@
+{
+  "id": "reset_filter",
+  "title": {
+    "en": "Reset the filter",
+    "nl": "Reset het filter",
+    "de": "Filter zurücksetzen",
+    "fr": "Réinitialiser le filtre",
+    "it": "Azzera il filtro",
+    "sv": "Återställ filtret",
+    "no": "Nullstill filteret",
+    "es": "Reiniciar el filtro",
+    "da": "Nulstil filteret",
+    "ru": "Сбросить фильтр",
+    "pl": "Resetuj filtr",
+    "ko": "필터 초기화",
+    "ar": "إعادة ضبط الفلتر"
+  },
+  "titleFormatted": {
+    "en": "Reset the filter",
+    "nl": "Reset het filter",
+    "de": "Filter zurücksetzen",
+    "fr": "Réinitialiser le filtre",
+    "it": "Azzera il filtro",
+    "sv": "Återställ filtret",
+    "no": "Nullstill filteret",
+    "es": "Reiniciar el filtro",
+    "da": "Nulstil filteret",
+    "ru": "Сбросить фильтр",
+    "pl": "Resetuj filtr",
+    "ko": "필터 초기화",
+    "ar": "إعادة ضبط الفلتر"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium"
+    }
+  ]
+}

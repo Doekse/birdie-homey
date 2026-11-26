@@ -3,6 +3,7 @@
     "birdie_pro_connect_failed": "لا يمكن الاتصال بجهاز Birdie Pro الخاص بك. هل طار بعيدًا؟",
     "cannot_connect": "تعذّر الاتصال بجهاز Podium. تأكد من أنه على الشبكة نفسها وأن تطبيقًا آخر لا يستخدم الاتصال المحلي.",
     "invalid_local_key": "لم يقبل جهاز Podium هذا المفتاح المحلي. تحقّق منه في تطبيق Birdie ضمن Settings → Smart Home → This Podium.",
+    "local_key_repair": "يستمر جهاز Podium برفض المفتاح المحلي. استخدم إصلاح الجهاز لإدخال المفتاح الحالي من تطبيق Birdie.",
     "local_key_required": "أدخل المفتاح المحلي",
     "local_key_length": "يجب أن يتكوّن المفتاح المحلي من 16 حرفًا",
     "device_id_required": "أدخل معرّف الجهاز",
@@ -10,7 +11,6 @@
     "not_podium": "قبل الجهاز المفتاح، لكنه ليس Birdie Podium.",
     "no_device_selected": "اختر جهازًا",
     "device_not_prepared": "الجهاز غير جاهز بعد. ارجع وأعد الاتصال.",
-    "discovery_ip_update_failed": "تعذّر حفظ عنوان IP الجديد لجهاز Podium. أدخله مرة أخرى من إصلاح الجهاز.",
     "setting_whole_number": "أدخل عددًا صحيحًا"
   },
   "mold_risk": {

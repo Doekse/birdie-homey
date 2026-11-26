@@ -3,6 +3,7 @@
     "birdie_pro_connect_failed": "No se puede conectar a tu Birdie Pro. ¿Se ha ido volando?",
     "cannot_connect": "No se puede conectar con tu Podium. Comprueba que esté en la misma red y que ninguna otra app esté usando la conexión local.",
     "invalid_local_key": "Tu Podium no ha aceptado esta clave local. Compruébala en la app Birdie, en Settings → Smart Home → This Podium.",
+    "local_key_repair": "Tu Podium sigue rechazando la clave local. Usa Reparar dispositivo para introducir la clave actual de la app Birdie.",
     "local_key_required": "Introduce la clave local",
     "local_key_length": "La clave local debe tener 16 caracteres",
     "device_id_required": "Introduce el ID del dispositivo",
@@ -10,7 +11,6 @@
     "not_podium": "Este dispositivo ha aceptado la clave, pero no es un Birdie Podium.",
     "no_device_selected": "Selecciona un dispositivo",
     "device_not_prepared": "Este dispositivo aún no está listo. Vuelve atrás y conéctalo de nuevo.",
-    "discovery_ip_update_failed": "No se ha podido guardar la nueva dirección IP de tu Podium. Vuelve a introducirla con Reparar dispositivo.",
     "setting_whole_number": "Introduce un número entero"
   },
   "mold_risk": {

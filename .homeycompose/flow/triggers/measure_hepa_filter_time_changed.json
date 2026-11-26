@@ -1,0 +1,62 @@
+{
+  "id": "measure_hepa_filter_time_changed",
+  "title": {
+    "en": "The filter time left changed",
+    "nl": "De resterende filtertijd is veranderd",
+    "de": "Die Filter-Restzeit hat sich geändert",
+    "fr": "Le temps restant du filtre a changé",
+    "it": "Il tempo rimanente del filtro è cambiato",
+    "sv": "Den återstående filtertiden har ändrats",
+    "no": "Den gjenværende filtertiden er endret",
+    "es": "El tiempo restante del filtro ha cambiado",
+    "da": "Den resterende filtertid er ændret",
+    "ru": "Время до замены фильтра изменилось",
+    "pl": "Pozostały czas filtra uległ zmianie",
+    "ko": "필터 남은 시간이 변경됨",
+    "ar": "تغيّر الوقت المتبقي للفلتر"
+  },
+  "titleFormatted": {
+    "en": "The filter time left changed",
+    "nl": "De resterende filtertijd is veranderd",
+    "de": "Die Filter-Restzeit hat sich geändert",
+    "fr": "Le temps restant du filtre a changé",
+    "it": "Il tempo rimanente del filtro è cambiato",
+    "sv": "Den återstående filtertiden har ändrats",
+    "no": "Den gjenværende filtertiden er endret",
+    "es": "El tiempo restante del filtro ha cambiado",
+    "da": "Den resterende filtertid er ændret",
+    "ru": "Время до замены фильтра изменилось",
+    "pl": "Pozostały czas filtra uległ zmianie",
+    "ko": "필터 남은 시간이 변경됨",
+    "ar": "تغيّر الوقت المتبقي للفلتر"
+  },
+  "tokens": [
+    {
+      "name": "measure_hepa_filter_time",
+      "type": "number",
+      "title": {
+        "en": "Filter time left",
+        "nl": "Resterende filtertijd",
+        "de": "Filter-Restzeit",
+        "fr": "Temps restant du filtre",
+        "it": "Tempo rimanente del filtro",
+        "sv": "Återstående filtertid",
+        "no": "Gjenværende filtertid",
+        "es": "Tiempo restante del filtro",
+        "da": "Resterende filtertid",
+        "ru": "Время до замены фильтра",
+        "pl": "Pozostały czas filtra",
+        "ko": "필터 남은 시간",
+        "ar": "الوقت المتبقي للفلتر"
+      },
+      "example": 67
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium&capabilities=measure_hepa_filter_time"
+    }
+  ]
+}

@@ -181,7 +181,7 @@ function createBackend() {
       return new BirdieTuyaSession(
         {
           deviceId: DEVICE_ID,
-          host: '127.0.0.1',
+          host: typeof options.host === 'string' ? options.host : '127.0.0.1',
           localKey: typeof options.localKey === 'string' ? options.localKey : LOCAL_KEY,
           protocolVersion: typeof options.protocolVersion === 'string'
             ? options.protocolVersion
@@ -196,6 +196,7 @@ function createBackend() {
             options.onAvailability
           ),
           onError: /** @type {((error: Error) => void) | undefined} */ (options.onError),
+          translate: /** @type {((key: string) => string) | undefined} */ (options.translate),
           timings,
           createDevice: (deviceOptions) => new FakeTuyaDevice(deviceOptions, backend),
           setTimeout,
@@ -357,6 +358,30 @@ describe('BirdieTuyaSession', () => {
     await session.close();
   });
 
+  it('connects to the new host when reconfigure lands during a hanging connect', async () => {
+    const backend = createBackend();
+    let markStarted = () => undefined;
+    const started = new Promise((resolve) => {
+      markStarted = resolve;
+    });
+    const originalOnConnect = backend.onConnect.bind(backend);
+    backend.onConnect = async (device) => {
+      if (device.options.ip === '127.0.0.1') {
+        markStarted();
+        await new Promise(() => undefined);
+      }
+      return originalOnConnect(device);
+    };
+    const session = backend.createSession();
+    session.start();
+    await started;
+
+    await session.reconfigure({ host: '127.0.0.2' });
+    await waitFor(() => session.available);
+    assert.equal(backend.created.at(-1).options.ip, '127.0.0.2');
+    await session.close();
+  });
+
   it('rejects a command queued across reconfigure as not connected', async () => {
     const backend = createBackend();
     let release = () => undefined;
@@ -419,6 +444,25 @@ describe('BirdieTuyaSession', () => {
     assert.equal(session.closed, true);
   });
 
+  it('close silences every callback', async () => {
+    const backend = createBackend();
+    /** @type {string[]} */
+    const calls = [];
+    const session = backend.createSession({
+      onStatus: () => calls.push('status'),
+      onAvailability: () => calls.push('availability'),
+      onError: () => calls.push('error'),
+    });
+    await session.connect();
+    session.start();
+    calls.length = 0;
+
+    await session.close();
+    backend.created[backend.created.length - 1].emit('data', { dps: { 2: 99 } });
+    assert.deepEqual(calls, []);
+    assert.equal(session.available, false);
+  });
+
   it('close aborts an in-flight connect so the session stays unavailable', async () => {
     const backend = createBackend();
     let releaseConnect;
@@ -463,6 +507,73 @@ describe('BirdieTuyaSession', () => {
     assert.equal(isInvalidKeyError(session.lastError), true);
     assert.equal(availability.some(([up]) => up === false), true);
 
+    await session.close();
+  });
+
+  it('translates errors it hands out, keeping the type and the cause', async () => {
+    const backend = createBackend();
+    const errors = [];
+    const availability = [];
+    const session = backend.createSession({
+      localKey: 'fedcba9876543210',
+      translate: (key) => `t:${key}`,
+      onError: (error) => errors.push(error),
+      onAvailability: (up, error) => availability.push([up, error]),
+    });
+
+    await assert.rejects(() => session.setDps({ 1: true }), (error) => {
+      assert.equal(error.message, 't:errors.cannot_connect');
+      assert.equal(isUnreachableError(error), true);
+      assert.equal(error.cause.message, 'The device is not connected');
+      return true;
+    });
+
+    session.start();
+    await waitFor(() => availability.length === 1);
+    assert.equal(availability[0][0], false);
+    assert.equal(availability[0][1].message, 't:errors.invalid_local_key');
+    assert.equal(isInvalidKeyError(availability[0][1]), true);
+    assert.equal(errors[0].message, 't:errors.invalid_local_key');
+
+    await session.close();
+  });
+
+  it('reports the first failed connect as unavailable', async () => {
+    const backend = createBackend();
+    const refused = new Error('connect ECONNREFUSED');
+    refused.code = 'ECONNREFUSED';
+    backend.connectError = refused;
+    const availability = [];
+    const session = backend.createSession({ onAvailability: (up) => availability.push(up) });
+
+    session.start();
+    await waitFor(() => availability.length === 1);
+    assert.deepEqual(availability, [false]);
+    await session.close();
+  });
+
+  it('accepts unusable details, stays down without retrying, and recovers on reconfigure', async () => {
+    const backend = createBackend();
+    const availability = [];
+    const session = backend.createSession({
+      host: '',
+      translate: (key) => `t:${key}`,
+      onAvailability: (up, error) => availability.push([up, error && error.message]),
+    });
+    assert.equal(session.config, null);
+
+    session.start();
+    await waitFor(() => availability.length === 1);
+    assert.deepEqual(availability[0], [false, 't:errors.cannot_connect']);
+    await assert.rejects(() => session.setDps({ 1: true }), { message: 't:errors.cannot_connect' });
+    await new Promise((resolve) => {
+      setTimeout(resolve, 80);
+    });
+    assert.equal(backend.connectCount, 0);
+
+    await session.reconfigure({ host: '127.0.0.1' });
+    await waitFor(() => session.available);
+    assert.equal(availability[1][0], true);
     await session.close();
   });
 });

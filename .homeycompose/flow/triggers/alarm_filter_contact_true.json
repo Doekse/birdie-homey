@@ -1,0 +1,40 @@
+{
+  "id": "alarm_filter_contact_true",
+  "title": {
+    "en": "The filter cover opened",
+    "nl": "Het filterdeksel is geopend",
+    "de": "Die Filterabdeckung wurde geöffnet",
+    "fr": "Le couvercle du filtre s'est ouvert",
+    "it": "Il coperchio del filtro si è aperto",
+    "sv": "Filterlocket öppnades",
+    "no": "Filterdekselet ble åpnet",
+    "es": "La tapa del filtro se ha abierto",
+    "da": "Filterdækslet blev åbnet",
+    "ru": "Крышка фильтра открылась",
+    "pl": "Pokrywa filtra została otwarta",
+    "ko": "필터 커버가 열림",
+    "ar": "فُتح غطاء الفلتر"
+  },
+  "titleFormatted": {
+    "en": "The filter cover opened",
+    "nl": "Het filterdeksel is geopend",
+    "de": "Die Filterabdeckung wurde geöffnet",
+    "fr": "Le couvercle du filtre s'est ouvert",
+    "it": "Il coperchio del filtro si è aperto",
+    "sv": "Filterlocket öppnades",
+    "no": "Filterdekselet ble åpnet",
+    "es": "La tapa del filtro se ha abierto",
+    "da": "Filterdækslet blev åbnet",
+    "ru": "Крышка фильтра открылась",
+    "pl": "Pokrywa filtra została otwarta",
+    "ko": "필터 커버가 열림",
+    "ar": "فُتح غطاء الفلتر"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium&capabilities=alarm_filter_contact"
+    }
+  ]
+}

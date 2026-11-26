@@ -3,6 +3,7 @@
     "birdie_pro_connect_failed": "Kan ikke koble til din Birdie Pro. Fløy den av gårde?",
     "cannot_connect": "Kan ikke koble til din Podium. Sjekk at den er på samme nettverk, og at en annen app ikke allerede bruker den lokale tilkoblingen.",
     "invalid_local_key": "Din Podium godtok ikke denne lokale nøkkelen. Sjekk den i Birdie-appen under Settings → Smart Home → This Podium.",
+    "local_key_repair": "Din Podium fortsetter å avvise den lokale nøkkelen. Bruk Reparer enhet for å oppgi den gjeldende nøkkelen fra Birdie-appen.",
     "local_key_required": "Skriv inn den lokale nøkkelen",
     "local_key_length": "Den lokale nøkkelen må være på 16 tegn",
     "device_id_required": "Skriv inn enhets-ID",
@@ -10,7 +11,6 @@
     "not_podium": "Enheten godtok nøkkelen, men det er ikke en Birdie Podium.",
     "no_device_selected": "Velg en enhet",
     "device_not_prepared": "Enheten er ikke klar ennå. Gå tilbake og koble til på nytt.",
-    "discovery_ip_update_failed": "Kunne ikke lagre den nye IP-adressen til din Podium. Skriv den inn på nytt via Reparer enhet.",
     "setting_whole_number": "Skriv inn et heltall"
   },
   "mold_risk": {
