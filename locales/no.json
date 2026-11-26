@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "Kan ikke koble til din Birdie Pro. Fløy den av gårde?"
+    "birdie_pro_connect_failed": "Kan ikke koble til din Birdie Pro. Fløy den av gårde?",
+    "setting_whole_number": "Skriv inn et heltall"
   },
   "mold_risk": {
     "calculating": "Beregner…",

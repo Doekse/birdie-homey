@@ -19,6 +19,7 @@ const {
   compareRiskBands,
   hasFinishedInitializing,
   isMoldRiskAlarmActive,
+  nextMoldRisk,
 } = moldRisk;
 
 describe('scoreRh', () => {
@@ -218,5 +219,24 @@ describe('isInitializing', () => {
     const day15 = startedAt + 15 * 24 * 60 * 60 * 1000;
     assert.equal(isInitializing(startedAt, day14), false);
     assert.equal(isInitializing(startedAt, day15), false);
+  });
+});
+
+describe('nextMoldRisk', () => {
+  const inputs = { temp: 12, rh: 80, co2: 1500 };
+
+  it('holds the score and stays calculating while initializing', () => {
+    assert.deepEqual(
+      nextMoldRisk({ prevScore: 5, isInitializing: true }, inputs),
+      { score: 5, bandId: BAND_IDS.CALCULATING },
+    );
+  });
+
+  it('accumulates the base risk into the score and derives the band', () => {
+    const score = accumulateRiskScore(5, computeBaseRisk(inputs));
+    assert.deepEqual(
+      nextMoldRisk({ prevScore: 5, isInitializing: false }, inputs),
+      { score, bandId: riskBandFromScore(score) },
+    );
   });
 });

@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "No se puede conectar a tu Birdie Pro. ¿Se ha ido volando?"
+    "birdie_pro_connect_failed": "No se puede conectar a tu Birdie Pro. ¿Se ha ido volando?",
+    "setting_whole_number": "Introduce un número entero"
   },
   "mold_risk": {
     "calculating": "Calculando…",

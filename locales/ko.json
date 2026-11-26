@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "Birdie Pro에 연결할 수 없어요. 날아가 버렸나요?"
+    "birdie_pro_connect_failed": "Birdie Pro에 연결할 수 없어요. 날아가 버렸나요?",
+    "setting_whole_number": "정수를 입력해 주세요"
   },
   "mold_risk": {
     "calculating": "계산 중…",
