@@ -99,6 +99,28 @@ describe('parseBroadcast', () => {
   });
 });
 
+/**
+ * @param {Buffer} packet
+ * @returns {Record<string, unknown>}
+ */
+function requestBody(packet) {
+  const packets = new MessageParser({ key: UDP_KEY, version: '3.5' }).parse(packet);
+  const payload = packets && packets[0] && packets[0].payload;
+  const text = Buffer.isBuffer(payload) ? payload.toString('utf8') : '';
+  const start = text.indexOf('{');
+  assert.ok(start >= 0);
+  return JSON.parse(text.slice(start));
+}
+
+describe('requestPayload', () => {
+  it('names the sender when its address is known', () => {
+    assert.deepEqual(requestBody(requestPayload('10.0.0.2')), {
+      from: 'app',
+      ip: '10.0.0.2',
+    });
+  });
+});
+
 describe('BirdieTuyaDiscovery', () => {
   it('keeps only Podium product keys', () => {
     const discovery = new BirdieTuyaDiscovery();
