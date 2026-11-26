@@ -13,6 +13,25 @@
     color: var(--homey-color-mono-400, #8a8a8a);
   }
 
+  #login-credentials-logo {
+    display: block;
+    width: 66%;
+    max-width: 280px;
+    max-height: 100px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: var(--homey-su-4);
+    object-fit: contain;
+  }
+
+  .homey-form-input-large.read-only-input {
+    background-color: #e9ecef !important;
+    color: #6c757d !important;
+    border-color: #ced4da !important;
+    pointer-events: none !important;
+  }
+
   html {
     height: 100%;
   }
@@ -69,29 +88,16 @@
     method="post"
   >
     <div class="__private__homey-login-credentials__center">
+      <img
+        id="login-credentials-logo"
+        src="configure_manual.assets/logo.png"
+        alt=""
+      />
       <h1
         id="login-credentials-title"
         class="homey-title homey-text-align-center"
         data-i18n="pair.configure_manual.title"
       ></h1>
-
-      <div class="homey-form-group-large">
-        <label
-          class="homey-form-label"
-          for="device-id"
-          data-i18n="pair.configure_manual.deviceIdLabel"
-        ></label>
-        <input
-          class="homey-form-input-large"
-          id="device-id"
-          type="text"
-          value=""
-          autocomplete="off"
-          autocapitalize="off"
-          spellcheck="false"
-          data-i18n-placeholder="pair.configure_manual.deviceIdPlaceholder"
-        />
-      </div>
 
       <div class="homey-form-group-large">
         <label
@@ -108,6 +114,24 @@
           autocapitalize="off"
           spellcheck="false"
           data-i18n-placeholder="pair.configure_manual.hostPlaceholder"
+        />
+      </div>
+
+      <div class="homey-form-group-large">
+        <label
+          class="homey-form-label"
+          for="device-id"
+          data-i18n="pair.configure_manual.deviceIdLabel"
+        ></label>
+        <input
+          class="homey-form-input-large"
+          id="device-id"
+          type="text"
+          value=""
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          data-i18n-placeholder="pair.configure_manual.deviceIdPlaceholder"
         />
       </div>
 
@@ -153,10 +177,19 @@
 
     Homey.setTitle(null);
 
+    // A discovered Podium fills in its id and address; those stay read-only.
+    function setValue($input, value) {
+      $input.value = value || '';
+      var locked = $input.value !== '';
+      $input.readOnly = locked;
+      $input.tabIndex = locked ? -1 : 0;
+      $input.classList.toggle('read-only-input', locked);
+    }
+
     function applyPrefill(data) {
       if (!data) return;
-      $deviceId.value = data.device_id || '';
-      $host.value = data.host || '';
+      setValue($host, data.host);
+      setValue($deviceId, data.device_id);
       $key.value = '';
     }
 
