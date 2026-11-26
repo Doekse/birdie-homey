@@ -3,7 +3,7 @@
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 
-const moldRisk = require('../lib/Utils/moldRisk');
+const moldRisk = require('../lib/BLE/moldRisk');
 
 const {
   BAND_IDS,
