@@ -21,8 +21,8 @@ describe('decodeCo2', () => {
     assert.equal(decodeCo2(Buffer.from([0xE8, 0x03])), 1000);
   });
 
-  it('throws when the buffer is shorter than 2 bytes', () => {
-    assert.throws(() => decodeCo2(Buffer.from([0xE8])), RangeError);
+  it('returns null when the buffer is shorter than 2 bytes', () => {
+    assert.equal(decodeCo2(Buffer.from([0xE8])), null);
   });
 });
 
@@ -39,8 +39,9 @@ describe('decodeTemperature', () => {
     assert.equal(decodeTemperature(buf), -1.5);
   });
 
-  it('throws when the buffer is shorter than 2 bytes', () => {
-    assert.throws(() => decodeTemperature(Buffer.from([0x01])), RangeError);
+  it('returns null when the buffer is shorter than 2 bytes', () => {
+    assert.equal(decodeTemperature(Buffer.from([0x01])), null);
+    assert.equal(decodeTemperature(Buffer.alloc(0)), null);
   });
 });
 
@@ -51,8 +52,9 @@ describe('decodeHumidity', () => {
     assert.equal(decodeHumidity(buf), 45.5);
   });
 
-  it('throws when the buffer is shorter than 2 bytes', () => {
-    assert.throws(() => decodeHumidity(Buffer.alloc(0)), RangeError);
+  it('returns null when the buffer is shorter than 2 bytes', () => {
+    assert.equal(decodeHumidity(Buffer.from([0x01])), null);
+    assert.equal(decodeHumidity(Buffer.alloc(0)), null);
   });
 });
 
@@ -63,8 +65,8 @@ describe('decodeBirdieState', () => {
     assert.equal(decodeBirdieState(Buffer.from([2])), false);
   });
 
-  it('throws when the buffer is empty', () => {
-    assert.throws(() => decodeBirdieState(Buffer.alloc(0)), RangeError);
+  it('returns null when the buffer is empty', () => {
+    assert.equal(decodeBirdieState(Buffer.alloc(0)), null);
   });
 });
 
@@ -81,8 +83,8 @@ describe('decodeBatteryLevel', () => {
     assert.equal(decodeBatteryLevel(Buffer.from([5])), null);
   });
 
-  it('throws when the buffer is empty', () => {
-    assert.throws(() => decodeBatteryLevel(Buffer.alloc(0)), RangeError);
+  it('returns null when the buffer is empty', () => {
+    assert.equal(decodeBatteryLevel(Buffer.alloc(0)), null);
   });
 });
 
@@ -93,8 +95,8 @@ describe('configuration values', () => {
     assert.equal(decodeCo2Threshold(encoded), 1000);
   });
 
-  it('throws when a CO₂ threshold payload is short', () => {
-    assert.throws(() => decodeCo2Threshold(Buffer.alloc(1)), RangeError);
+  it('returns null when a CO₂ threshold payload is short', () => {
+    assert.equal(decodeCo2Threshold(Buffer.alloc(1)), null);
   });
 
   it('round-trips the cool-down period as uint8 minutes', () => {
@@ -103,8 +105,8 @@ describe('configuration values', () => {
     assert.equal(decodeCoolDownPeriod(encoded), 5);
   });
 
-  it('throws when a cool-down payload is empty', () => {
-    assert.throws(() => decodeCoolDownPeriod(Buffer.alloc(0)), RangeError);
+  it('returns null when a cool-down payload is empty', () => {
+    assert.equal(decodeCoolDownPeriod(Buffer.alloc(0)), null);
   });
 });
 
