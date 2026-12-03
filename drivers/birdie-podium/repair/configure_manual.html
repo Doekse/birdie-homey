@@ -65,6 +65,22 @@
     margin-bottom: var(--homey-su-4);
   }
 
+  .key-hint {
+    margin: var(--homey-su-1) 0 0;
+    font-size: 13px;
+    line-height: 1.35;
+    color: var(--homey-color-mono-400, #8a8a8a);
+  }
+
+  #searching {
+    margin: 0;
+    text-align: center;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
   .homey-form-input-large.read-only-input {
     background-color: #e9ecef !important;
     color: #6c757d !important;
@@ -123,6 +139,7 @@
           spellcheck="false"
           data-i18n-placeholder="pair.configure_manual.hostPlaceholder"
         />
+        <p class="key-hint" data-i18n="pair.configure_manual.hostHint"></p>
       </div>
 
       <div class="homey-form-group-large">
@@ -147,6 +164,7 @@
     <div class="pair-view-flex-spacer" aria-hidden="true"></div>
 
     <div class="__private__homey-login-credentials__footer">
+      <p id="searching" class="key-hint" data-i18n="pair.configure_manual.searching" hidden></p>
       <button
         tabindex="0"
         class="homey-button-primary-shadow-full __private__homey-login-credentials__button"
@@ -169,6 +187,7 @@
     var $deviceId = document.getElementById('device-id');
     var $host = document.getElementById('device-host');
     var $key = document.getElementById('local-key');
+    var $searching = document.getElementById('searching');
 
     Homey.setTitle(null);
 
@@ -194,6 +213,8 @@
         var btn = document.getElementById('next');
         if (btn.classList.contains('is-loading')) return;
         btn.classList.add('is-loading');
+        // An empty address searches the network, which takes a while.
+        $searching.hidden = $host.value.trim() !== '';
 
         Homey.emit('configure_manual', {
           device_id: $deviceId.value,
@@ -209,6 +230,7 @@
           })
           .catch(function (err) {
             btn.classList.remove('is-loading');
+            $searching.hidden = true;
             Homey.alert(err);
           });
 
