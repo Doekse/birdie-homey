@@ -95,20 +95,6 @@ const NON_BOOL_SWITCH_DPS = {
   111: 'pm25',
 };
 
-const WITH_UNKNOWN_DP = {
-  1: true,
-  2: 12,
-  3: 'auto',
-  21: 'good',
-  105: 129600,
-  106: 32400,
-  107: false,
-  109: true,
-  110: '1.2',
-  111: 'normal',
-  150: 7,
-};
-
 const LIGHT_DPS = {
   20: true, 21: 'white', 22: 1000, 23: 0, 24: '000003e803e8',
 };
@@ -144,8 +130,6 @@ describe('BirdieTuyaState.fromDps', () => {
     assert.equal(state.hardwareVersion, '1.2');
     assert.equal(state.fault, 'none');
     assert.equal(state.hasFault, false);
-    assert.equal(state.reported('1', '3'), true);
-    assert.equal(state.reported('999'), false);
   });
 
   it('keeps PM2.5 and air quality when the sensor is healthy', () => {
@@ -168,12 +152,6 @@ describe('BirdieTuyaState.fromDps', () => {
     assert.equal(state.filterCoverOpen, false);
     assert.equal(state.hardwareVersion, 'HW1.0.0');
     assert.equal(state.fault, 'pm25_sensor');
-    assert.equal(state.reported('108'), false);
-  });
-
-  it('keeps unknown DPs as reported', () => {
-    const state = BirdieTuyaState.fromDps(WITH_UNKNOWN_DP);
-    assert.equal(state.dps['150'], 7);
   });
 });
 

@@ -131,7 +131,7 @@ describe('BirdieTuyaDiscovery', () => {
       '192.168.1.41',
     );
 
-    const devices = discovery.podiumDevices();
+    const devices = [...discovery.devices.values()];
     assert.equal(devices.length, 1);
     assert.equal(devices[0].deviceId, DEVICE_ID);
   });
@@ -144,7 +144,6 @@ describe('BirdieTuyaDiscovery', () => {
       host: '10.0.0.1',
       protocolVersion: '3.3',
       productKey: PRODUCT_KEY,
-      seenAt: 0,
     });
     discovery.request = async () => {
       discovery.emit('device', {
@@ -152,7 +151,6 @@ describe('BirdieTuyaDiscovery', () => {
         host: HOST,
         protocolVersion: '3.3',
         productKey: PRODUCT_KEY,
-        seenAt: Date.now(),
       });
     };
 

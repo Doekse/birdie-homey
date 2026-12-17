@@ -50,7 +50,6 @@ function pairingWith({
     getDevices: () => [],
     getDiscovery: () => ({
       devices: new Map(heard.map((device) => [device.deviceId, device])),
-      podiumDevices: () => heard,
       scan: async () => {
         if (scanError) throw scanError;
         return scanned;
