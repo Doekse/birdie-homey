@@ -13,5 +13,8 @@
   },
   "0.3.0": {
     "en": "Show hardware and software version in device settings, and improved BLE connection handling"
+  },
+  "1.0.0": {
+    "en": "First stable release"
   }
 }
