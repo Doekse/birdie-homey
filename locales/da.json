@@ -9,8 +9,6 @@
     "device_id_required": "Indtast enheds-id",
     "podium_not_found": "Kan ikke finde din Podium på netværket. Tjek enheds-id og lokal nøgle, eller indtast IP-adressen.",
     "not_podium": "Enheden accepterede nøglen, men det er ikke en Birdie Podium.",
-    "no_device_selected": "Vælg en enhed",
-    "device_not_prepared": "Enheden er ikke klar endnu. Gå tilbage, og opret forbindelse igen.",
     "setting_whole_number": "Indtast et heltal"
   },
   "mold_risk": {

@@ -9,8 +9,6 @@
     "device_id_required": "Vul het apparaat-ID in",
     "podium_not_found": "Kan je Podium niet vinden op je netwerk. Controleer het apparaat-ID en de lokale sleutel, of vul het IP-adres in.",
     "not_podium": "Dit apparaat heeft de sleutel geaccepteerd, maar het is geen Birdie Podium.",
-    "no_device_selected": "Selecteer een apparaat",
-    "device_not_prepared": "Dit apparaat is nog niet klaar. Ga terug en maak opnieuw verbinding.",
     "setting_whole_number": "Vul een heel getal in"
   },
   "mold_risk": {

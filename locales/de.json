@@ -9,8 +9,6 @@
     "device_id_required": "Gib die Geräte-ID ein",
     "podium_not_found": "Dein Podium wurde in deinem Netzwerk nicht gefunden. Prüfe die Geräte-ID und den lokalen Schlüssel oder gib die IP-Adresse ein.",
     "not_podium": "Dieses Gerät hat den Schlüssel akzeptiert, ist aber kein Birdie Podium.",
-    "no_device_selected": "Wähle ein Gerät aus",
-    "device_not_prepared": "Das Gerät ist noch nicht bereit. Geh zurück und verbinde es erneut.",
     "setting_whole_number": "Gib eine ganze Zahl ein"
   },
   "mold_risk": {

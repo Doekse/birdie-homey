@@ -9,8 +9,6 @@
     "device_id_required": "Inserisci l’ID del dispositivo",
     "podium_not_found": "Impossibile trovare il tuo Podium nella rete. Controlla l’ID dispositivo e la chiave locale, oppure inserisci il suo indirizzo IP.",
     "not_podium": "Questo dispositivo ha accettato la chiave, ma non è un Birdie Podium.",
-    "no_device_selected": "Seleziona un dispositivo",
-    "device_not_prepared": "Questo dispositivo non è ancora pronto. Torna indietro e connettilo di nuovo.",
     "setting_whole_number": "Inserisci un numero intero"
   },
   "mold_risk": {
