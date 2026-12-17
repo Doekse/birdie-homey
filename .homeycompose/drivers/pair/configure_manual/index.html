@@ -204,10 +204,8 @@
       setValue($host, data.host);
       setValue($deviceId, data.device_id);
       $hostHint.hidden = $host.readOnly;
-      $key.value = '';
     }
 
-    Homey.on('prefill', applyPrefill);
     Homey.emit('get_connection').then(applyPrefill);
 
     document

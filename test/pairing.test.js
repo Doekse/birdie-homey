@@ -11,19 +11,23 @@ const DEVICE_ID = 'bf3a9c71d2e04b58f6qz1x';
 
 describe('resolveLocalKey', () => {
   it('requires a key when pairing', () => {
-    assert.throws(() => resolveLocalKey('', '', true), { code: 'local_key_required' });
+    assert.deepEqual(resolveLocalKey('', SAVED, true), { error: 'errors.local_key_required' });
+  });
+
+  it('requires a key when the device has none saved', () => {
+    assert.deepEqual(resolveLocalKey('', '', false), { error: 'errors.local_key_required' });
   });
 
   it('uses the key saved on the device when the repair field is empty', () => {
-    assert.equal(resolveLocalKey('', SAVED, false), SAVED);
+    assert.deepEqual(resolveLocalKey('', SAVED, false), { localKey: SAVED });
   });
 
   it('uses a typed key for this attempt', () => {
-    assert.equal(resolveLocalKey('abcdef0123456789', SAVED, false), 'abcdef0123456789');
+    assert.deepEqual(resolveLocalKey('abcdef0123456789', SAVED, false), { localKey: 'abcdef0123456789' });
   });
 
   it('rejects a key that is not 16 characters', () => {
-    assert.throws(() => resolveLocalKey('short', SAVED, false), { code: 'local_key_length' });
+    assert.deepEqual(resolveLocalKey('short', SAVED, false), { error: 'errors.local_key_length' });
   });
 });
 

@@ -199,10 +199,8 @@
       if (!data) return;
       $deviceId.value = data.device_id || '';
       $host.value = data.host || '';
-      $key.value = '';
     }
 
-    Homey.on('prefill', applyPrefill);
     Homey.emit('get_connection').then(applyPrefill);
 
     document
