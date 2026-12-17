@@ -9,8 +9,14 @@
     "high": "Riesgo alto",
     "very_high": "Riesgo muy alto",
     "notification": {
-      "initializing": "Birdie Pro está calculando el riesgo de moho, esto tarda 14 días.\n\nEl riesgo de moho se calcula según la temperatura, la humedad y el nivel de CO₂. Esto es solo una estimación y no una garantía; consulte a un profesional si sospecha de moho 🍄",
+      "initializing": "Birdie Pro está calculando el riesgo de moho, esto tarda 24 horas.\n\nEl riesgo de moho se calcula a partir de la humedad y la temperatura de los últimos 7 días, igual que en la app de Birdie. Esto es solo una estimación y no una garantía; consulte a un profesional si sospecha de moho 🍄",
       "initialized": "Birdie Pro ha calculado el riesgo de moho, ya puede consultarlo en el dispositivo 🍄"
     }
+  },
+  "room_health": {
+    "excellent": "¡Excelente!",
+    "pretty_good": "Bastante bien",
+    "not_great": "No muy bien",
+    "act_now": "Actúa ya"
   }
 }

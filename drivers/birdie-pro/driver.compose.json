@@ -10,7 +10,9 @@
     "measure_co2",
     "alarm_co2",
     "measure_mold_risk",
-    "alarm_mold_risk"
+    "alarm_mold_risk",
+    "measure_room_health",
+    "room_health_label"
   ],
   "platforms": [
     "local",

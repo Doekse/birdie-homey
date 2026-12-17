@@ -311,6 +311,102 @@
             "filter": "driver_id=birdie-pro&capabilities=measure_mold_risk"
           }
         ]
+      },
+      {
+        "id": "measure_room_health_changed",
+        "title": {
+          "en": "The room health changed",
+          "nl": "De kamergezondheid is veranderd",
+          "de": "Die Raumgesundheit hat sich geändert",
+          "fr": "La santé de la pièce a changé",
+          "it": "La salute della stanza è cambiata",
+          "sv": "Rumshälsan ändrades",
+          "no": "Romhelsen endret seg",
+          "es": "La salud de la habitación cambió",
+          "da": "Rumsundheden ændrede sig",
+          "ru": "Здоровье помещения изменилось",
+          "pl": "Zdrowie pomieszczenia zmieniło się",
+          "ko": "방 건강이 변경됨",
+          "ar": "تغيّرت صحة الغرفة"
+        },
+        "titleFormatted": {
+          "en": "The room health changed",
+          "nl": "De kamergezondheid is veranderd",
+          "de": "Die Raumgesundheit hat sich geändert",
+          "fr": "La santé de la pièce a changé",
+          "it": "La salute della stanza è cambiata",
+          "sv": "Rumshälsan ändrades",
+          "no": "Romhelsen endret seg",
+          "es": "La salud de la habitación cambió",
+          "da": "Rumsundheden ændrede sig",
+          "ru": "Здоровье помещения изменилось",
+          "pl": "Zdrowie pomieszczenia zmieniło się",
+          "ko": "방 건강이 변경됨",
+          "ar": "تغيّرت صحة الغرفة"
+        },
+        "tokens": [
+          {
+            "name": "score",
+            "type": "number",
+            "title": {
+              "en": "Room Health",
+              "nl": "Kamergezondheid",
+              "de": "Raumgesundheit",
+              "fr": "Santé de la pièce",
+              "it": "Salute della stanza",
+              "sv": "Rumshälsa",
+              "no": "Romhelse",
+              "es": "Salud de la habitación",
+              "da": "Rumsundhed",
+              "ru": "Здоровье помещения",
+              "pl": "Zdrowie pomieszczenia",
+              "ko": "방 건강",
+              "ar": "صحة الغرفة"
+            },
+            "example": 82
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "title": {
+              "en": "Room Health Status",
+              "nl": "Status kamergezondheid",
+              "de": "Raumgesundheit-Status",
+              "fr": "État de santé de la pièce",
+              "it": "Stato salute della stanza",
+              "sv": "Rumshälsostatus",
+              "no": "Romhelsestatus",
+              "es": "Estado de salud de la habitación",
+              "da": "Rumsundhedsstatus",
+              "ru": "Статус здоровья помещения",
+              "pl": "Stan zdrowia pomieszczenia",
+              "ko": "방 건강 상태",
+              "ar": "حالة صحة الغرفة"
+            },
+            "example": {
+              "en": "Pretty good",
+              "nl": "Best goed",
+              "de": "Ziemlich gut",
+              "fr": "Plutôt bien",
+              "it": "Abbastanza buono",
+              "sv": "Ganska bra",
+              "no": "Ganske bra",
+              "es": "Bastante bien",
+              "da": "Ret godt",
+              "ru": "Довольно хорошо",
+              "pl": "Całkiem dobrze",
+              "ko": "꽤 좋아요",
+              "ar": "جيد إلى حد ما"
+            }
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=measure_room_health"
+          }
+        ]
       }
     ],
     "conditions": [
@@ -486,6 +582,83 @@
             ]
           }
         ]
+      },
+      {
+        "id": "measure_room_health_below",
+        "title": {
+          "en": "The room health is below a score",
+          "nl": "De kamergezondheid is lager dan een score",
+          "de": "Die Raumgesundheit liegt unter einem Wert",
+          "fr": "La santé de la pièce est inférieure à un score",
+          "it": "La salute della stanza è sotto un punteggio",
+          "sv": "Rumshälsan är under ett värde",
+          "no": "Romhelsen er under en poengsum",
+          "es": "La salud de la habitación está por debajo de una puntuación",
+          "da": "Rumsundheden er under en score",
+          "ru": "Здоровье помещения ниже оценки",
+          "pl": "Zdrowie pomieszczenia jest poniżej oceny",
+          "ko": "방 건강이 점수 미만임",
+          "ar": "صحة الغرفة أقل من درجة"
+        },
+        "titleFormatted": {
+          "en": "The room health !{{is|is not}} below [[score]]",
+          "nl": "De kamergezondheid !{{is|is niet}} lager dan [[score]]",
+          "de": "Die Raumgesundheit !{{liegt|liegt nicht}} unter [[score]]",
+          "fr": "La santé de la pièce !{{est|n'est pas}} inférieure à [[score]]",
+          "it": "La salute della stanza !{{è|non è}} sotto [[score]]",
+          "sv": "Rumshälsan !{{är|är inte}} under [[score]]",
+          "no": "Romhelsen !{{er|er ikke}} under [[score]]",
+          "es": "La salud de la habitación !{{está|no está}} por debajo de [[score]]",
+          "da": "Rumsundheden !{{er|er ikke}} under [[score]]",
+          "ru": "Здоровье помещения !{{ниже|не ниже}} [[score]]",
+          "pl": "Zdrowie pomieszczenia !{{jest|nie jest}} poniżej [[score]]",
+          "ko": "방 건강이 [[score]] !{{미만임|미만이 아님}}",
+          "ar": "صحة الغرفة !{{أقل|ليست أقل}} من [[score]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=measure_room_health"
+          },
+          {
+            "type": "number",
+            "name": "score",
+            "title": {
+              "en": "Score",
+              "nl": "Score",
+              "de": "Wert",
+              "fr": "Score",
+              "it": "Punteggio",
+              "sv": "Värde",
+              "no": "Poengsum",
+              "es": "Puntuación",
+              "da": "Score",
+              "ru": "Оценка",
+              "pl": "Ocena",
+              "ko": "점수",
+              "ar": "الدرجة"
+            },
+            "placeholder": {
+              "en": "75",
+              "nl": "75",
+              "de": "75",
+              "fr": "75",
+              "it": "75",
+              "sv": "75",
+              "no": "75",
+              "es": "75",
+              "da": "75",
+              "ru": "75",
+              "pl": "75",
+              "ko": "75",
+              "ar": "75"
+            },
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        ]
       }
     ]
   },
@@ -502,7 +675,9 @@
         "measure_co2",
         "alarm_co2",
         "measure_mold_risk",
-        "alarm_mold_risk"
+        "alarm_mold_risk",
+        "measure_room_health",
+        "room_health_label"
       ],
       "platforms": [
         "local",
@@ -840,6 +1015,84 @@
       "setable": false,
       "uiComponent": "sensor",
       "icon": "/assets/capabilities/measure_mold_risk.svg"
+    },
+    "measure_room_health": {
+      "type": "number",
+      "title": {
+        "en": "Room Health",
+        "nl": "Kamergezondheid",
+        "de": "Raumgesundheit",
+        "fr": "Santé de la pièce",
+        "it": "Salute della stanza",
+        "sv": "Rumshälsa",
+        "no": "Romhelse",
+        "es": "Salud de la habitación",
+        "da": "Rumsundhed",
+        "ru": "Здоровье помещения",
+        "pl": "Zdrowie pomieszczenia",
+        "ko": "방 건강",
+        "ar": "صحة الغرفة"
+      },
+      "desc": {
+        "en": "One score from 0 to 100 for CO₂, temperature and humidity over the last 7 days, as in the Birdie app. 75 or above is good.",
+        "nl": "Eén score van 0 tot 100 voor CO₂, temperatuur en luchtvochtigheid over de afgelopen 7 dagen, zoals in de Birdie-app. 75 of hoger is goed.",
+        "de": "Ein Wert von 0 bis 100 für CO₂, Temperatur und Luftfeuchtigkeit der letzten 7 Tage, wie in der Birdie-App. Ab 75 ist gut.",
+        "fr": "Un score de 0 à 100 pour le CO₂, la température et l'humidité des 7 derniers jours, comme dans l'application Birdie. 75 ou plus, c'est bien.",
+        "it": "Un punteggio da 0 a 100 per CO₂, temperatura e umidità degli ultimi 7 giorni, come nell'app Birdie. 75 o più è buono.",
+        "sv": "Ett värde från 0 till 100 för CO₂, temperatur och luftfuktighet under de senaste 7 dagarna, som i Birdie-appen. 75 eller mer är bra.",
+        "no": "Én poengsum fra 0 til 100 for CO₂, temperatur og luftfuktighet de siste 7 dagene, som i Birdie-appen. 75 eller mer er bra.",
+        "es": "Una puntuación de 0 a 100 para CO₂, temperatura y humedad de los últimos 7 días, como en la app de Birdie. 75 o más es bueno.",
+        "da": "Én score fra 0 til 100 for CO₂, temperatur og luftfugtighed over de seneste 7 dage, som i Birdie-appen. 75 eller derover er godt.",
+        "ru": "Единая оценка от 0 до 100 по CO₂, температуре и влажности за последние 7 дней, как в приложении Birdie. 75 и выше — хорошо.",
+        "pl": "Jedna ocena od 0 do 100 dla CO₂, temperatury i wilgotności z ostatnich 7 dni, jak w aplikacji Birdie. 75 lub więcej to dobrze.",
+        "ko": "Birdie 앱과 같이 최근 7일간의 CO₂, 온도, 습도를 0~100점으로 나타낸 점수입니다. 75점 이상이면 좋습니다.",
+        "ar": "درجة واحدة من 0 إلى 100 لثاني أكسيد الكربون ودرجة الحرارة والرطوبة خلال آخر 7 أيام، كما في تطبيق Birdie. ‏75 أو أكثر جيد."
+      },
+      "units": {
+        "en": "/100",
+        "nl": "/100",
+        "de": "/100",
+        "fr": "/100",
+        "it": "/100",
+        "sv": "/100",
+        "no": "/100",
+        "es": "/100",
+        "da": "/100",
+        "ru": "/100",
+        "pl": "/100",
+        "ko": "/100",
+        "ar": "/100"
+      },
+      "decimals": 0,
+      "min": 0,
+      "max": 100,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/measure_room_health.svg"
+    },
+    "room_health_label": {
+      "type": "string",
+      "title": {
+        "en": "Room Health Status",
+        "nl": "Status kamergezondheid",
+        "de": "Raumgesundheit-Status",
+        "fr": "État de santé de la pièce",
+        "it": "Stato salute della stanza",
+        "sv": "Rumshälsostatus",
+        "no": "Romhelsestatus",
+        "es": "Estado de salud de la habitación",
+        "da": "Rumsundhedsstatus",
+        "ru": "Статус здоровья помещения",
+        "pl": "Stan zdrowia pomieszczenia",
+        "ko": "방 건강 상태",
+        "ar": "حالة صحة الغرفة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/measure_room_health.svg"
     }
   }
 }

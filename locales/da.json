@@ -9,8 +9,14 @@
     "high": "Høj risiko",
     "very_high": "Meget høj risiko",
     "notification": {
-      "initializing": "Birdie Pro beregner skimmelrisikoen, det tager 14 dage.\n\nSkimmelrisikoen beregnes ud fra temperatur, luftfugtighed og CO₂-niveau. Dette er kun et skøn og ikke en garanti; kontakt en fagperson, hvis du mistænker skimmel 🍄",
+      "initializing": "Birdie Pro beregner skimmelrisikoen, det tager 24 timer.\n\nSkimmelrisikoen beregnes ud fra luftfugtighed og temperatur over de seneste 7 dage, på samme måde som i Birdie-appen. Dette er kun et skøn og ikke en garanti; kontakt en fagperson, hvis du mistænker skimmel 🍄",
       "initialized": "Birdie Pro har beregnet skimmelrisikoen, du kan nu se den på enheden 🍄"
     }
+  },
+  "room_health": {
+    "excellent": "Fremragende!",
+    "pretty_good": "Ret godt",
+    "not_great": "Ikke så godt",
+    "act_now": "Gør noget nu"
   }
 }
