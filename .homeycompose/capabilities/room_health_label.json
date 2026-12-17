@@ -1,0 +1,24 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Room Health Status",
+    "nl": "Status kamergezondheid",
+    "de": "Raumgesundheit-Status",
+    "fr": "État de santé de la pièce",
+    "it": "Stato salute della stanza",
+    "sv": "Rumshälsostatus",
+    "no": "Romhelsestatus",
+    "es": "Estado de salud de la habitación",
+    "da": "Rumsundhedsstatus",
+    "ru": "Статус здоровья помещения",
+    "pl": "Stan zdrowia pomieszczenia",
+    "ko": "방 건강 상태",
+    "ar": "حالة صحة الغرفة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": null,
+  "icon": "/assets/capabilities/measure_room_health.svg",
+  "uiQuickAction": false,
+  "insights": false
+}

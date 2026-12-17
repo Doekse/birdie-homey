@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64px" height="64px" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title>measure_room_health</title>
+    <g id="measure_room_health" stroke="none" fill="none" fill-rule="evenodd">
+        <path d="M32,8 L58,30 L52,30 L52,56 L12,56 L12,30 L6,30 Z M32,48 C32,48 44,40.5 44,32.5 C44,28.9 41.3,26.5 38.2,26.5 C35.6,26.5 33.6,28 32,30.2 C30.4,28 28.4,26.5 25.8,26.5 C22.7,26.5 20,28.9 20,32.5 C20,40.5 32,48 32,48 Z" fill="#000000"></path>
+    </g>
+</svg>

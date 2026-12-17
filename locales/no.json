@@ -9,8 +9,14 @@
     "high": "Høy risiko",
     "very_high": "Svært høy risiko",
     "notification": {
-      "initializing": "Birdie Pro beregner moldrisikoen, dette tar 14 dager.\n\nMoldrisikoen beregnes basert på temperatur, luftfuktighet og CO₂-nivå. Dette er kun et estimat og ingen garanti; kontakt en fagperson hvis du mistenker mugg 🍄",
+      "initializing": "Birdie Pro beregner muggrisikoen, dette tar 24 timer.\n\nMuggrisikoen beregnes ut fra luftfuktighet og temperatur de siste 7 dagene, på samme måte som i Birdie-appen. Dette er kun et estimat og ingen garanti; kontakt en fagperson hvis du mistenker mugg 🍄",
       "initialized": "Birdie Pro har beregnet moldrisikoen, du kan nå se den på enheten 🍄"
     }
+  },
+  "room_health": {
+    "excellent": "Utmerket!",
+    "pretty_good": "Ganske bra",
+    "not_great": "Ikke så bra",
+    "act_now": "Gjør noe nå"
   }
 }
