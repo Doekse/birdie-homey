@@ -3,7 +3,7 @@
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 
-const { listPodiums, readForm, connectPodium } = require('../lib/Utils/pairing');
+const { listPodiums, readForm, connectPodium } = require('../lib/Tuya/pairing');
 const { DeviceUnreachableError, InvalidLocalKeyError } = require('../lib/Tuya/errors');
 
 const SAVED = '0123456789abcdef';
