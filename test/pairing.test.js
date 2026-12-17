@@ -4,7 +4,7 @@ const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 
 const { resolveLocalKey, BirdieTuyaPairing } = require('../lib/Tuya/pairing');
-const { unreachableError, invalidKeyError } = require('../lib/Tuya/session');
+const { DeviceUnreachableError, InvalidLocalKeyError } = require('../lib/Tuya/errors');
 
 const SAVED = '0123456789abcdef';
 const DEVICE_ID = 'bf3a9c71d2e04b58f6qz1x';
@@ -125,7 +125,7 @@ describe('connecting without an IP address', () => {
   it('searches the network when a heard address no longer answers', async () => {
     const pairing = pairingWith({
       heard: [{ deviceId: DEVICE_ID, host: '192.168.1.40', protocolVersion: '3.5' }],
-      probeError: unreachableError('connection timed out'),
+      probeError: new DeviceUnreachableError('connection timed out'),
     });
     await assert.rejects(pairing._connect(ATTEMPT), { message: 'errors.podium_not_found' });
     assert.equal(pairing.probed.length, 1);
@@ -135,7 +135,7 @@ describe('connecting without an IP address', () => {
   it('reports a rejected key at a heard address without searching', async () => {
     const pairing = pairingWith({
       heard: [{ deviceId: DEVICE_ID, host: '192.168.1.40', protocolVersion: '3.5' }],
-      probeError: invalidKeyError('errors.invalid_local_key'),
+      probeError: new InvalidLocalKeyError('errors.invalid_local_key'),
     });
     await assert.rejects(pairing._connect(ATTEMPT), { message: 'errors.invalid_local_key' });
     assert.equal(pairing.searched, 0);

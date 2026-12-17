@@ -4,11 +4,8 @@ const { EventEmitter } = require('events');
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 
-const {
-  BirdieTuyaSession,
-  isInvalidKeyError,
-  isUnreachableError,
-} = require('../lib/Tuya/session');
+const { BirdieTuyaSession } = require('../lib/Tuya/session');
+const { InvalidLocalKeyError, DeviceUnreachableError } = require('../lib/Tuya/errors');
 
 const DEVICE_ID = 'bf3a9c71d2e04b58f6qz1x';
 const LOCAL_KEY = '0123456789abcdef';
@@ -333,7 +330,7 @@ describe('BirdieTuyaSession', () => {
     const session = backend.createSession({ localKey: 'fedcba9876543210' });
 
     await assert.rejects(() => session.connect(), (error) => {
-      assert.equal(isInvalidKeyError(error), true);
+      assert.equal(error instanceof InvalidLocalKeyError, true);
       return true;
     });
     assert.equal(session.available, false);
@@ -348,7 +345,7 @@ describe('BirdieTuyaSession', () => {
     const session = backend.createSession();
 
     await assert.rejects(() => session.connect(), (error) => {
-      assert.equal(isUnreachableError(error), true);
+      assert.equal(error instanceof DeviceUnreachableError, true);
       return true;
     });
     await session.close();
@@ -362,7 +359,7 @@ describe('BirdieTuyaSession', () => {
 
     backend.localKey = 'fedcba9876543210';
     backend.drop(backend.created[0]);
-    await waitFor(() => isInvalidKeyError(session.lastError));
+    await waitFor(() => session.lastError instanceof InvalidLocalKeyError);
 
     await session.reconfigure({ localKey: 'fedcba9876543210' });
     await waitFor(() => session.available);
@@ -421,7 +418,7 @@ describe('BirdieTuyaSession', () => {
 
     await first;
     await assert.rejects(() => second, (error) => {
-      assert.equal(isUnreachableError(error), true);
+      assert.equal(error instanceof DeviceUnreachableError, true);
       assert.equal(error.message, 'The device is not connected');
       return true;
     });
@@ -434,7 +431,7 @@ describe('BirdieTuyaSession', () => {
     const session = backend.createSession();
 
     await assert.rejects(() => session.setDps({ 1: true }), (error) => {
-      assert.equal(isUnreachableError(error), true);
+      assert.equal(error instanceof DeviceUnreachableError, true);
       return true;
     });
     await session.close();
@@ -496,7 +493,7 @@ describe('BirdieTuyaSession', () => {
     releaseConnect();
 
     await assert.rejects(() => connecting, (error) => {
-      assert.equal(isUnreachableError(error), true);
+      assert.equal(error instanceof DeviceUnreachableError, true);
       return true;
     });
     assert.equal(session.available, false);
@@ -516,7 +513,7 @@ describe('BirdieTuyaSession', () => {
     const device = backend.created[backend.created.length - 1];
     device.emit('error', new Error('HMAC mismatch(keys): expected a, was b'));
     await waitFor(() => !session.available);
-    assert.equal(isInvalidKeyError(session.lastError), true);
+    assert.equal(session.lastError instanceof InvalidLocalKeyError, true);
     assert.equal(availability.some(([up]) => up === false), true);
 
     await session.close();
@@ -535,7 +532,7 @@ describe('BirdieTuyaSession', () => {
 
     await assert.rejects(() => session.setDps({ 1: true }), (error) => {
       assert.equal(error.message, 't:errors.cannot_connect');
-      assert.equal(isUnreachableError(error), true);
+      assert.equal(error instanceof DeviceUnreachableError, true);
       assert.equal(error.cause.message, 'The device is not connected');
       return true;
     });
@@ -544,7 +541,7 @@ describe('BirdieTuyaSession', () => {
     await waitFor(() => availability.length === 1);
     assert.equal(availability[0][0], false);
     assert.equal(availability[0][1].message, 't:errors.invalid_local_key');
-    assert.equal(isInvalidKeyError(availability[0][1]), true);
+    assert.equal(availability[0][1] instanceof InvalidLocalKeyError, true);
     assert.equal(errors[0].message, 't:errors.invalid_local_key');
 
     await session.close();
