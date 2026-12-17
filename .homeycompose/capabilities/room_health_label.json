@@ -17,6 +17,8 @@
   },
   "getable": true,
   "setable": false,
-  "uiComponent": "sensor",
-  "icon": "/assets/capabilities/measure_room_health.svg"
+  "uiComponent": null,
+  "icon": "/assets/capabilities/measure_room_health.svg",
+  "uiQuickAction": false,
+  "insights": false
 }
