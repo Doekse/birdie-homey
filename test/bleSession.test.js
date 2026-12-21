@@ -75,6 +75,10 @@ function createBle() {
           new FakeCharacteristic(CHARACTERISTICS.IAQ_THRESHOLD, Buffer.from([0xe8, 0x03])),
         ],
         time: [new FakeCharacteristic(CHARACTERISTICS.CURRENT_TIME, Buffer.alloc(4))],
+        log: [
+          new FakeCharacteristic(CHARACTERISTICS.LOG_DATA, Buffer.alloc(14)),
+          new FakeCharacteristic(CHARACTERISTICS.LOG_INDEX, Buffer.alloc(2)),
+        ],
       };
       const peripheral = new EventEmitter();
       peripheral.disconnected = false;
@@ -82,6 +86,7 @@ function createBle() {
         { uuid: SERVICES.ENVIRONMENTAL.toUpperCase(), discoverCharacteristics: async () => ble.chars.env },
         { uuid: SERVICES.CONFIGURATION, discoverCharacteristics: async () => ble.chars.config },
         { uuid: SERVICES.CURRENT_TIME, discoverCharacteristics: async () => ble.chars.time },
+        { uuid: SERVICES.DATA_LOG, discoverCharacteristics: async () => ble.chars.log },
       ];
       peripheral.disconnect = async () => {
         peripheral.disconnected = true;
@@ -186,6 +191,126 @@ describe('BirdieBLESession', () => {
     await assert.rejects(() => session.read(CHARACTERISTICS.CO2), /No answer within 10 ms/);
 
     await session.close();
+  });
+
+  it('runs reads and writes one at a time, in the order asked', async () => {
+    const ble = createBle();
+    const session = createSession(ble);
+    session.start();
+    await waitFor(() => session.connected);
+
+    let inFlight = 0;
+    let most = 0;
+    const order = [];
+    const slow = (char, name, op) => {
+      const original = char[op].bind(char);
+      char[op] = async (...args) => {
+        inFlight += 1;
+        most = Math.max(most, inFlight);
+        order.push(name);
+        await new Promise((resolve) => {
+          setTimeout(resolve, 5);
+        });
+        inFlight -= 1;
+        return original(...args);
+      };
+    };
+    slow(ble.char(CHARACTERISTICS.CO2), 'read co2', 'read');
+    slow(ble.char(CHARACTERISTICS.IAQ_THRESHOLD), 'write threshold', 'write');
+    slow(ble.char(CHARACTERISTICS.TEMPERATURE), 'read temp', 'read');
+
+    await Promise.all([
+      session.read(CHARACTERISTICS.CO2),
+      session.write(CHARACTERISTICS.IAQ_THRESHOLD, Buffer.from([1, 0])),
+      session.read(CHARACTERISTICS.TEMPERATURE),
+    ]);
+    assert.equal(most, 1);
+    assert.deepEqual(order, ['read co2', 'write threshold', 'read temp']);
+
+    ble.char(CHARACTERISTICS.CO2).read = async () => {
+      throw new Error('boom');
+    };
+    await assert.rejects(() => session.read(CHARACTERISTICS.CO2), /boom/);
+    assert.deepEqual(await session.read(CHARACTERISTICS.TEMPERATURE), Buffer.from([0x10, 0x52]));
+
+    await session.close();
+  });
+
+  describe('stream', () => {
+    const { LOG_DATA, LOG_INDEX } = CHARACTERISTICS;
+    const startSession = async () => {
+      const ble = createBle();
+      const session = new BirdieBLESession(PERIPHERAL_UUID, { ble, timings: { silenceMs: 30 } });
+      session.start();
+      await waitFor(() => session.connected);
+      return { ble, session };
+    };
+    /** Makes writing the index start a stream of these packets, one per 2 ms. */
+    const streams = (ble, packets) => {
+      ble.char(LOG_INDEX).write = async (data) => {
+        ble.char(LOG_INDEX).writes.push(data);
+        packets.forEach((packet, i) => setTimeout(() => ble.char(LOG_DATA).listener?.(packet), 2 * (i + 1)));
+      };
+    };
+
+    it('subscribes, writes the index, and hands over packets until told to stop', async () => {
+      const { ble, session } = await startSession();
+      streams(ble, [Buffer.from([1]), Buffer.from([2]), Buffer.from([3]), Buffer.from([4])]);
+      const got = [];
+
+      await session.stream(LOG_DATA, LOG_INDEX, Buffer.from([0, 0]), (packet) => {
+        got.push(packet[0]);
+        return packet[0] === 3;
+      });
+
+      assert.deepEqual(got, [1, 2, 3]);
+      assert.deepEqual(ble.char(LOG_INDEX).writes, [Buffer.from([0, 0])]);
+      assert.equal(ble.char(LOG_DATA).unsubscribed, true);
+      await new Promise((resolve) => {
+        setTimeout(resolve, 20);
+      });
+      assert.deepEqual(got, [1, 2, 3]); // the fourth, after the end, is not handed over
+      await session.close();
+    });
+
+    it('ends when the Birdie goes quiet, also when it never says anything', async () => {
+      const { ble, session } = await startSession();
+      streams(ble, [Buffer.from([1]), Buffer.from([2])]);
+      const got = [];
+      await session.stream(LOG_DATA, LOG_INDEX, Buffer.from([0, 0]), (packet) => got.push(packet[0]) && false);
+      assert.deepEqual(got, [1, 2]);
+
+      streams(ble, []);
+      await session.stream(LOG_DATA, LOG_INDEX, Buffer.from([0, 0]), () => assert.fail('no packet expected'));
+      await session.close();
+    });
+
+    it('rejects while disconnected, or when the Birdie drops out during it', async () => {
+      const { ble, session } = await startSession();
+      streams(ble, [Buffer.from([1])]);
+      const during = session.stream(LOG_DATA, LOG_INDEX, Buffer.from([0, 0]), () => {
+        ble.peripherals[0].emit('disconnect');
+        return true;
+      });
+      await assert.rejects(during, /disconnected during the stream/);
+
+      await assert.rejects(() => session.stream(LOG_DATA, LOG_INDEX, Buffer.from([0, 0]), () => true), /not connected/);
+      await session.close();
+    });
+
+    it('keeps a read asked for meanwhile waiting until the stream is over', async () => {
+      const { ble, session } = await startSession();
+      streams(ble, [Buffer.from([1]), Buffer.from([2])]);
+      const order = [];
+      const stream = session.stream(LOG_DATA, LOG_INDEX, Buffer.from([0, 0]), (packet) => {
+        order.push(`packet ${packet[0]}`);
+        return packet[0] === 2;
+      }).then(() => order.push('stream over'));
+      const read = session.read(CHARACTERISTICS.CO2).then(() => order.push('read'));
+      await Promise.all([stream, read]);
+      assert.deepEqual(order, ['packet 1', 'packet 2', 'stream over', 'read']);
+      await session.close();
+    });
   });
 
   it('reconnects after the peripheral disconnects, staying available', async () => {

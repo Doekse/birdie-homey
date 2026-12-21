@@ -17,7 +17,7 @@
     "high": "Wysokie ryzyko",
     "very_high": "Bardzo wysokie ryzyko",
     "notification": {
-      "initializing": "Birdie Pro oblicza ryzyko pleśni, zajmuje to 24 godziny.\n\nRyzyko pleśni jest obliczane na podstawie wilgotności i temperatury z ostatnich 7 dni, tak samo jak w aplikacji Birdie. To tylko szacunek, a nie gwarancja; skonsultuj się ze specjalistą, jeśli podejrzewasz pleśń 🍄",
+      "initializing": "Birdie Pro oblicza ryzyko pleśni, zajmuje to do 24 godzin.\n\nRyzyko pleśni jest obliczane na podstawie wilgotności i temperatury z ostatnich 7 dni. To tylko szacunek, a nie gwarancja; skonsultuj się ze specjalistą, jeśli podejrzewasz pleśń 🍄",
       "initialized": "Birdie Pro obliczył ryzyko pleśni, możesz je teraz sprawdzić na urządzeniu 🍄"
     }
   },

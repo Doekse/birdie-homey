@@ -17,7 +17,7 @@
     "high": "Hög risk",
     "very_high": "Mycket hög risk",
     "notification": {
-      "initializing": "Birdie Pro beräknar mögelrisken, det tar 24 timmar.\n\nMögelrisken beräknas utifrån luftfuktighet och temperatur under de senaste 7 dagarna, på samma sätt som i Birdie-appen. Detta är endast en uppskattning och ingen garanti; kontakta en fackman om du misstänker mögel 🍄",
+      "initializing": "Birdie Pro beräknar mögelrisken, det tar upp till 24 timmar.\n\nMögelrisken beräknas utifrån luftfuktighet och temperatur under de senaste 7 dagarna. Detta är endast en uppskattning och ingen garanti; kontakta en fackman om du misstänker mögel 🍄",
       "initialized": "Birdie Pro har beräknat mögelrisken, du kan nu se den på enheten 🍄"
     }
   },

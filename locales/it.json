@@ -17,7 +17,7 @@
     "high": "Rischio alto",
     "very_high": "Rischio molto alto",
     "notification": {
-      "initializing": "Birdie Pro sta calcolando il rischio di muffa, ci vogliono 24 ore.\n\nIl rischio di muffa viene calcolato in base a umidità e temperatura degli ultimi 7 giorni, come nell'app Birdie. Questa è solo una stima e non una garanzia; consulta un professionista se sospetti la muffa 🍄",
+      "initializing": "Birdie Pro sta calcolando il rischio di muffa, ci vogliono fino a 24 ore.\n\nIl rischio di muffa viene calcolato in base a umidità e temperatura degli ultimi 7 giorni. Questa è solo una stima e non una garanzia; consulta un professionista se sospetti la muffa 🍄",
       "initialized": "Birdie Pro ha calcolato il rischio di muffa, puoi controllarlo ora sul dispositivo 🍄"
     }
   },
