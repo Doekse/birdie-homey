@@ -1,6 +1,18 @@
 {
   "name": {
-    "en": "Birdie Podium"
+    "en": "Birdie Podium",
+    "nl": "Birdie Podium",
+    "de": "Birdie Podium",
+    "fr": "Birdie Podium",
+    "it": "Birdie Podium",
+    "sv": "Birdie Podium",
+    "no": "Birdie Podium",
+    "es": "Birdie Podium",
+    "da": "Birdie Podium",
+    "ru": "Birdie Podium",
+    "pl": "Birdie Podium",
+    "ko": "Birdie Podium",
+    "ar": "Birdie Podium"
   },
   "class": "fan",
   "capabilities": [
@@ -172,27 +184,23 @@
       }
     },
     {
-      "id": "configure_manual",
-      "$template": "configure_manual"
+      "id": "configure_manual"
     },
     {
       "id": "loading",
       "template": "loading"
     },
     {
-      "id": "add_device",
-      "$template": "add_device"
+      "id": "add_device"
     }
   ],
   "repair": [
     {
       "id": "maintenance",
-      "$template": "maintenance",
       "navigation": false
     },
     {
       "id": "configure_manual",
-      "$template": "configure_manual",
       "navigation": false
     }
   ],

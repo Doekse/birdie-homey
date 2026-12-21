@@ -836,7 +836,19 @@
   "drivers": [
     {
       "name": {
-        "en": "Birdie Podium"
+        "en": "Birdie Podium",
+        "nl": "Birdie Podium",
+        "de": "Birdie Podium",
+        "fr": "Birdie Podium",
+        "it": "Birdie Podium",
+        "sv": "Birdie Podium",
+        "no": "Birdie Podium",
+        "es": "Birdie Podium",
+        "da": "Birdie Podium",
+        "ru": "Birdie Podium",
+        "pl": "Birdie Podium",
+        "ko": "Birdie Podium",
+        "ar": "Birdie Podium"
       },
       "class": "fan",
       "capabilities": [

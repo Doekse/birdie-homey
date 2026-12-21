@@ -12,6 +12,6 @@
     "eslint-config-athom": "^3.1.5"
   },
   "dependencies": {
-    "tuyapi": "^7.7.1"
+    "tuyapi": "7.7.1"
   }
 }
