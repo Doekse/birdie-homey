@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "Nie można połączyć się z Twoim Birdie Pro. Czy odleciał?"
+    "birdie_pro_connect_failed": "Nie można połączyć się z Twoim Birdie Pro. Czy odleciał?",
+    "setting_whole_number": "Wpisz liczbę całkowitą"
   },
   "mold_risk": {
     "calculating": "Obliczanie…",

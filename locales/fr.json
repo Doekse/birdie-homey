@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "Impossible de se connecter à votre Birdie Pro. S’est-il envolé ?"
+    "birdie_pro_connect_failed": "Impossible de se connecter à votre Birdie Pro. S’est-il envolé ?",
+    "setting_whole_number": "Saisissez un nombre entier"
   },
   "mold_risk": {
     "calculating": "Calcul en cours…",

@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "Не удаётся подключиться к вашему Birdie Pro. Он улетел?"
+    "birdie_pro_connect_failed": "Не удаётся подключиться к вашему Birdie Pro. Он улетел?",
+    "setting_whole_number": "Введите целое число"
   },
   "mold_risk": {
     "calculating": "Расчёт…",

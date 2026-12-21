@@ -1,6 +1,7 @@
 {
   "errors": {
-    "birdie_pro_connect_failed": "Kan inte ansluta till din Birdie Pro. Flög den iväg?"
+    "birdie_pro_connect_failed": "Kan inte ansluta till din Birdie Pro. Flög den iväg?",
+    "setting_whole_number": "Ange ett heltal"
   },
   "mold_risk": {
     "calculating": "Beräknar…",
