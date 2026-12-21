@@ -1,0 +1,46 @@
+{
+  "name": {
+    "en": "Humidity",
+    "nl": "Luchtvochtigheid",
+    "de": "Luftfeuchtigkeit",
+    "fr": "Humidité",
+    "it": "Umidità",
+    "sv": "Luftfuktighet",
+    "no": "Luftfuktighet",
+    "es": "Humedad",
+    "da": "Luftfugtighed",
+    "ru": "Влажность",
+    "pl": "Wilgotność",
+    "ko": "습도",
+    "ar": "الرطوبة"
+  },
+  "settings": [
+    {
+      "id": "device",
+      "type": "autocomplete",
+      "title": {
+        "en": "Birdie Pro",
+        "nl": "Birdie Pro",
+        "de": "Birdie Pro",
+        "fr": "Birdie Pro",
+        "it": "Birdie Pro",
+        "sv": "Birdie Pro",
+        "no": "Birdie Pro",
+        "es": "Birdie Pro",
+        "da": "Birdie Pro",
+        "ru": "Birdie Pro",
+        "pl": "Birdie Pro",
+        "ko": "Birdie Pro",
+        "ar": "Birdie Pro"
+      }
+    }
+  ],
+  "height": 182,
+  "transparent": true,
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/"
+    }
+  }
+}

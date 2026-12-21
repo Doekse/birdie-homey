@@ -55,5 +55,85 @@
       "repair": "Ripara dispositivo",
       "repair_hint": "Indirizzo IP o chiave locale"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Disconnesso",
+      "text": "Il tuo Birdie Pro non si trova. È volato via?"
+    },
+    "no_device": {
+      "title": "Nessun Birdie selezionato",
+      "text": "Scegli un Birdie Pro nelle impostazioni del widget."
+    },
+    "not_found": {
+      "title": "Birdie Pro non trovato",
+      "text": "È stato rimosso da Homey. Scegli un altro Birdie Pro nelle impostazioni del widget."
+    },
+    "co2": {
+      "keep_calm": "Calma",
+      "getting_stuffy": "Inizia a mancare l’aria",
+      "open_windows": "Apri le finestre",
+      "cooldown": "Birdie è in modalità raffreddamento.",
+      "unit": "ppm",
+      "bird_up": "Birdie è in piedi",
+      "bird_down": "Birdie è caduto",
+      "bird_cooldown": "Birdie si sta riprendendo"
+    },
+    "temperature": {
+      "out_low": "Ma è un frigorifero?",
+      "ok_low": "Un po’ freddo",
+      "ideal": "Perfetto!",
+      "ok_high": "Un po’ caldo",
+      "out_high": "Ma è una sauna?"
+    },
+    "humidity": {
+      "out_low": "Secco come il deserto",
+      "ok_low": "Un po’ secco",
+      "ideal": "Perfetto!",
+      "ok_high": "Un po’ umido",
+      "out_high": "Atmosfera tropicale"
+    },
+    "room_health": {
+      "calculating": "Calcolo in corso…",
+      "excellent": "Eccellente!",
+      "pretty_good": "Abbastanza buono",
+      "not_great": "Non un granché",
+      "act_now": "Agisci ora",
+      "out_of": "/ 100",
+      "no_score": "La salute della stanza non è ancora disponibile",
+      "change": {
+        "same": "Come ieri",
+        "up": "+__n__ rispetto a ieri",
+        "down": "−__n__ rispetto a ieri"
+      },
+      "advice": {
+        "on_track": "Tutti e tre vanno bene",
+        "focus_co2": "Concentrati sulla CO₂",
+        "focus_temperature": "Concentrati sulla temperatura",
+        "focus_humidity": "Concentrati sull’umidità"
+      },
+      "advice_title": {
+        "on_track": "Continua così",
+        "air_out_more": "Arieggia più spesso",
+        "cooler": "Tieni la stanza un po’ più fresca",
+        "warmer": "Tieni la stanza un po’ più calda",
+        "add_moisture": "Aggiungi umidità all’aria",
+        "air_out_cooking": "Arieggia dopo la doccia e dopo aver cucinato"
+      }
+    },
+    "ago": {
+      "now": "Proprio ora",
+      "minutes": "__n__ min fa",
+      "hour": "1 h fa",
+      "hours": "__n__ h fa",
+      "days": "__n__ giorni fa"
+    },
+    "mold": {
+      "calculating": "Calcolo in corso…",
+      "no_worries": "Nessun problema",
+      "moving_in": "La muffa potrebbe arrivare presto",
+      "dream_destination": "Il paradiso della muffa",
+      "out_of": "__n__ su 12"
+    }
   }
 }

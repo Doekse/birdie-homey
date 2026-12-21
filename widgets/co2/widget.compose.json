@@ -1,0 +1,45 @@
+{
+  "name": {
+    "en": "CO₂",
+    "nl": "CO₂",
+    "de": "CO₂",
+    "fr": "CO₂",
+    "it": "CO₂",
+    "sv": "CO₂",
+    "no": "CO₂",
+    "es": "CO₂",
+    "da": "CO₂",
+    "ru": "CO₂",
+    "pl": "CO₂",
+    "ko": "CO₂",
+    "ar": "CO₂"
+  },
+  "settings": [
+    {
+      "id": "device",
+      "type": "autocomplete",
+      "title": {
+        "en": "Birdie Pro",
+        "nl": "Birdie Pro",
+        "de": "Birdie Pro",
+        "fr": "Birdie Pro",
+        "it": "Birdie Pro",
+        "sv": "Birdie Pro",
+        "no": "Birdie Pro",
+        "es": "Birdie Pro",
+        "da": "Birdie Pro",
+        "ru": "Birdie Pro",
+        "pl": "Birdie Pro",
+        "ko": "Birdie Pro",
+        "ar": "Birdie Pro"
+      }
+    }
+  ],
+  "height": 208,
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/"
+    }
+  }
+}

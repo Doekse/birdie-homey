@@ -55,5 +55,85 @@
       "repair": "Réparer l’appareil",
       "repair_hint": "Adresse IP ou clé locale"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Déconnecté",
+      "text": "Votre Birdie Pro est introuvable. S’est-il envolé ?"
+    },
+    "no_device": {
+      "title": "Aucun Birdie sélectionné",
+      "text": "Choisissez un Birdie Pro dans les paramètres du widget."
+    },
+    "not_found": {
+      "title": "Birdie Pro introuvable",
+      "text": "Il a été supprimé de Homey. Choisissez un autre Birdie Pro dans les paramètres du widget."
+    },
+    "co2": {
+      "keep_calm": "Pas de panique",
+      "getting_stuffy": "Ça commence à sentir le renfermé",
+      "open_windows": "Ouvrez les fenêtres",
+      "cooldown": "Birdie est en mode refroidissement.",
+      "unit": "ppm",
+      "bird_up": "Birdie est debout",
+      "bird_down": "Birdie est tombé",
+      "bird_cooldown": "Birdie se remet"
+    },
+    "temperature": {
+      "out_low": "C’est un frigo ici ?",
+      "ok_low": "Un peu froid",
+      "ideal": "Juste ce qu’il faut !",
+      "ok_high": "Un peu chaud",
+      "out_high": "C’est un sauna ici ?"
+    },
+    "humidity": {
+      "out_low": "Sec comme le désert",
+      "ok_low": "Un peu sec",
+      "ideal": "Juste ce qu’il faut !",
+      "ok_high": "Un peu humide",
+      "out_high": "Ambiance tropicale"
+    },
+    "room_health": {
+      "calculating": "Calcul en cours…",
+      "excellent": "Excellent !",
+      "pretty_good": "Plutôt bien",
+      "not_great": "Pas terrible",
+      "act_now": "Agissez maintenant",
+      "out_of": "/ 100",
+      "no_score": "La santé de la pièce n’est pas encore disponible",
+      "change": {
+        "same": "Comme hier",
+        "up": "+__n__ depuis hier",
+        "down": "−__n__ depuis hier"
+      },
+      "advice": {
+        "on_track": "Les trois sont au beau fixe",
+        "focus_co2": "Concentrez-vous sur le CO₂",
+        "focus_temperature": "Concentrez-vous sur la température",
+        "focus_humidity": "Concentrez-vous sur l’humidité"
+      },
+      "advice_title": {
+        "on_track": "Continuez comme ça",
+        "air_out_more": "Aérez plus souvent",
+        "cooler": "Gardez la pièce un peu plus fraîche",
+        "warmer": "Gardez la pièce un peu plus chaude",
+        "add_moisture": "Ajoutez de l’humidité à l’air",
+        "air_out_cooking": "Aérez après la douche et la cuisine"
+      }
+    },
+    "ago": {
+      "now": "À l’instant",
+      "minutes": "il y a __n__ min",
+      "hour": "il y a 1 h",
+      "hours": "il y a __n__ h",
+      "days": "il y a __n__ jours"
+    },
+    "mold": {
+      "calculating": "Calcul en cours…",
+      "no_worries": "Aucun souci",
+      "moving_in": "La moisissure pourrait bientôt s’installer",
+      "dream_destination": "Le paradis de la moisissure",
+      "out_of": "__n__ sur 12"
+    }
   }
 }

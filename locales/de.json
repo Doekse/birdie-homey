@@ -55,5 +55,85 @@
       "repair": "Gerät reparieren",
       "repair_hint": "IP-Adresse oder lokaler Schlüssel"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Nicht verbunden",
+      "text": "Dein Birdie Pro wurde nicht gefunden. Ist er weggeflogen?"
+    },
+    "no_device": {
+      "title": "Kein Birdie ausgewählt",
+      "text": "Wähle in den Widget-Einstellungen einen Birdie Pro aus."
+    },
+    "not_found": {
+      "title": "Birdie Pro nicht gefunden",
+      "text": "Er wurde aus Homey entfernt. Wähle in den Widget-Einstellungen einen anderen Birdie Pro aus."
+    },
+    "co2": {
+      "keep_calm": "Ruhe bewahren",
+      "getting_stuffy": "Die Luft wird stickig",
+      "open_windows": "Mach die Fenster auf",
+      "cooldown": "Birdie ist im Abkühlmodus.",
+      "unit": "ppm",
+      "bird_up": "Birdie steht",
+      "bird_down": "Birdie ist umgefallen",
+      "bird_cooldown": "Birdie erholt sich"
+    },
+    "temperature": {
+      "out_low": "Ist das ein Kühlschrank?",
+      "ok_low": "Etwas kühl",
+      "ideal": "Genau richtig!",
+      "ok_high": "Etwas warm",
+      "out_high": "Ist das eine Sauna?"
+    },
+    "humidity": {
+      "out_low": "Wüstentrocken",
+      "ok_low": "Etwas trocken",
+      "ideal": "Genau richtig!",
+      "ok_high": "Etwas feucht",
+      "out_high": "Tropenfeeling"
+    },
+    "room_health": {
+      "calculating": "Berechnung…",
+      "excellent": "Ausgezeichnet!",
+      "pretty_good": "Ziemlich gut",
+      "not_great": "Nicht so gut",
+      "act_now": "Jetzt handeln",
+      "out_of": "/ 100",
+      "no_score": "Die Raumgesundheit ist noch nicht verfügbar",
+      "change": {
+        "same": "Wie gestern",
+        "up": "__n__ mehr als gestern",
+        "down": "__n__ weniger als gestern"
+      },
+      "advice": {
+        "on_track": "Alle drei im grünen Bereich",
+        "focus_co2": "Fokus auf CO₂",
+        "focus_temperature": "Fokus auf die Temperatur",
+        "focus_humidity": "Fokus auf die Luftfeuchtigkeit"
+      },
+      "advice_title": {
+        "on_track": "Weiter so",
+        "air_out_more": "Lüfte öfter",
+        "cooler": "Halte den Raum etwas kühler",
+        "warmer": "Halte den Raum etwas wärmer",
+        "add_moisture": "Bring mehr Feuchtigkeit in die Luft",
+        "air_out_cooking": "Lüfte nach dem Duschen und Kochen"
+      }
+    },
+    "ago": {
+      "now": "Gerade eben",
+      "minutes": "vor __n__ Min.",
+      "hour": "vor 1 Std.",
+      "hours": "vor __n__ Std.",
+      "days": "vor __n__ Tagen"
+    },
+    "mold": {
+      "calculating": "Berechnung…",
+      "no_worries": "Keine Sorge",
+      "moving_in": "Schimmel könnte bald einziehen",
+      "dream_destination": "Das Traumziel für Schimmel",
+      "out_of": "__n__ von 12"
+    }
   }
 }

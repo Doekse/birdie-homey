@@ -55,5 +55,85 @@
       "repair": "إصلاح الجهاز",
       "repair_hint": "عنوان IP أو المفتاح المحلي"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "غير متصل",
+      "text": "تعذّر العثور على جهاز Birdie Pro الخاص بك. هل طار بعيدًا؟"
+    },
+    "no_device": {
+      "title": "لم يتم اختيار Birdie",
+      "text": "اختر جهاز Birdie Pro من إعدادات الودجت."
+    },
+    "not_found": {
+      "title": "لم يتم العثور على Birdie Pro",
+      "text": "تمت إزالته من Homey. اختر جهاز Birdie Pro آخر من إعدادات الودجت."
+    },
+    "co2": {
+      "keep_calm": "اهدأ",
+      "getting_stuffy": "الجو بدأ يصبح خانقًا",
+      "open_windows": "افتح النوافذ",
+      "cooldown": "Birdie في وضع التبريد.",
+      "unit": "ppm",
+      "bird_up": "Birdie في أعلى نشاطه",
+      "bird_down": "Birdie سقط",
+      "bird_cooldown": "Birdie يتعافى"
+    },
+    "temperature": {
+      "out_low": "هل هذه ثلاجة؟",
+      "ok_low": "بارد قليلًا",
+      "ideal": "مثالي تمامًا!",
+      "ok_high": "حار قليلًا",
+      "out_high": "هل هذا ساونا؟"
+    },
+    "humidity": {
+      "out_low": "جاف كالصحراء",
+      "ok_low": "جاف قليلًا",
+      "ideal": "مثالي تمامًا!",
+      "ok_high": "رطب قليلًا",
+      "out_high": "أجواء استوائية"
+    },
+    "room_health": {
+      "calculating": "جارٍ الحساب…",
+      "excellent": "ممتاز!",
+      "pretty_good": "جيد جدًا",
+      "not_great": "ليس جيدًا",
+      "act_now": "تصرّف الآن",
+      "out_of": "/ 100",
+      "no_score": "صحة الغرفة غير متاحة بعد",
+      "change": {
+        "same": "مثل الأمس",
+        "up": "ارتفع بمقدار __n__ منذ الأمس",
+        "down": "انخفض بمقدار __n__ منذ الأمس"
+      },
+      "advice": {
+        "on_track": "المؤشرات الثلاثة على المسار الصحيح",
+        "focus_co2": "ركّز على CO₂",
+        "focus_temperature": "ركّز على درجة الحرارة",
+        "focus_humidity": "ركّز على الرطوبة"
+      },
+      "advice_title": {
+        "on_track": "واصل ما تفعله",
+        "air_out_more": "هوِّ الغرفة أكثر",
+        "cooler": "اجعل الغرفة أبرد قليلًا",
+        "warmer": "اجعل الغرفة أدفأ قليلًا",
+        "add_moisture": "أضف رطوبة إلى الهواء",
+        "air_out_cooking": "هوِّ الغرفة بعد الاستحمام والطبخ"
+      }
+    },
+    "ago": {
+      "now": "الآن",
+      "minutes": "منذ __n__ د",
+      "hour": "منذ ساعة",
+      "hours": "منذ __n__ ساعات",
+      "days": "منذ __n__ أيام"
+    },
+    "mold": {
+      "calculating": "جارٍ الحساب…",
+      "no_worries": "لا داعي للقلق",
+      "moving_in": "قد يبدأ العفن بالظهور قريبًا",
+      "dream_destination": "وجهة أحلام العفن",
+      "out_of": "__n__ من 12"
+    }
   }
 }

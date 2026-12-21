@@ -55,5 +55,85 @@
       "repair": "Reparera enhet",
       "repair_hint": "IP-adress eller lokal nyckel"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Frånkopplad",
+      "text": "Din Birdie Pro går inte att hitta. Flög den iväg?"
+    },
+    "no_device": {
+      "title": "Ingen Birdie vald",
+      "text": "Välj en Birdie Pro i widgetinställningarna."
+    },
+    "not_found": {
+      "title": "Birdie Pro hittades inte",
+      "text": "Den har tagits bort från Homey. Välj en annan Birdie Pro i widgetinställningarna."
+    },
+    "co2": {
+      "keep_calm": "Ingen panik",
+      "getting_stuffy": "Det börjar bli kvavt",
+      "open_windows": "Öppna fönstren",
+      "cooldown": "Birdie är i nedkylningsläge.",
+      "unit": "ppm",
+      "bird_up": "Birdie är uppe",
+      "bird_down": "Birdie har ramlat",
+      "bird_cooldown": "Birdie återhämtar sig"
+    },
+    "temperature": {
+      "out_low": "Är det här ett kylskåp?",
+      "ok_low": "Lite kallt",
+      "ideal": "Precis lagom!",
+      "ok_high": "Lite varmt",
+      "out_high": "Är det här en bastu?"
+    },
+    "humidity": {
+      "out_low": "Öknentorrt",
+      "ok_low": "Lite torrt",
+      "ideal": "Precis lagom!",
+      "ok_high": "Lite fuktigt",
+      "out_high": "Tropisk känsla"
+    },
+    "room_health": {
+      "calculating": "Beräknar…",
+      "excellent": "Utmärkt!",
+      "pretty_good": "Ganska bra",
+      "not_great": "Inte så bra",
+      "act_now": "Agera nu",
+      "out_of": "/ 100",
+      "no_score": "Rumshälsa är inte tillgänglig ännu",
+      "change": {
+        "same": "Samma som i går",
+        "up": "Upp __n__ sedan i går",
+        "down": "Ner __n__ sedan i går"
+      },
+      "advice": {
+        "on_track": "Alla tre ligger rätt",
+        "focus_co2": "Fokusera på CO₂",
+        "focus_temperature": "Fokusera på temperaturen",
+        "focus_humidity": "Fokusera på luftfuktigheten"
+      },
+      "advice_title": {
+        "on_track": "Fortsätt som du gör",
+        "air_out_more": "Vädra oftare",
+        "cooler": "Håll rummet lite svalare",
+        "warmer": "Håll rummet lite varmare",
+        "add_moisture": "Tillför fukt i luften",
+        "air_out_cooking": "Vädra efter duschning och matlagning"
+      }
+    },
+    "ago": {
+      "now": "Just nu",
+      "minutes": "för __n__ min sedan",
+      "hour": "för 1 timme sedan",
+      "hours": "för __n__ timmar sedan",
+      "days": "för __n__ dagar sedan"
+    },
+    "mold": {
+      "calculating": "Beräknar…",
+      "no_worries": "Ingen fara",
+      "moving_in": "Mögel kan snart flytta in",
+      "dream_destination": "Mögelns drömresmål",
+      "out_of": "__n__ av 12"
+    }
   }
 }

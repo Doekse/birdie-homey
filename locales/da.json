@@ -55,5 +55,85 @@
       "repair": "Reparer enhed",
       "repair_hint": "IP-adresse eller lokal nøgle"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Afbrudt",
+      "text": "Din Birdie Pro kan ikke findes. Fløj den væk?"
+    },
+    "no_device": {
+      "title": "Ingen Birdie valgt",
+      "text": "Vælg en Birdie Pro i widgetindstillingerne."
+    },
+    "not_found": {
+      "title": "Birdie Pro blev ikke fundet",
+      "text": "Den er fjernet fra Homey. Vælg en anden Birdie Pro i widgetindstillingerne."
+    },
+    "co2": {
+      "keep_calm": "Bare rolig",
+      "getting_stuffy": "Det bliver lummert",
+      "open_windows": "Åbn vinduerne",
+      "cooldown": "Birdie er i afkølingstilstand.",
+      "unit": "ppm",
+      "bird_up": "Birdie er oppe",
+      "bird_down": "Birdie er faldet",
+      "bird_cooldown": "Birdie er ved at komme sig"
+    },
+    "temperature": {
+      "out_low": "Er det et køleskab?",
+      "ok_low": "Lidt koldt",
+      "ideal": "Helt perfekt!",
+      "ok_high": "Lidt varmt",
+      "out_high": "Er det en sauna?"
+    },
+    "humidity": {
+      "out_low": "Ørkentørt",
+      "ok_low": "Lidt tørt",
+      "ideal": "Helt perfekt!",
+      "ok_high": "Lidt fugtigt",
+      "out_high": "Tropisk stemning"
+    },
+    "room_health": {
+      "calculating": "Beregner…",
+      "excellent": "Fremragende!",
+      "pretty_good": "Ret godt",
+      "not_great": "Ikke så godt",
+      "act_now": "Gør noget nu",
+      "out_of": "/ 100",
+      "no_score": "Rumsundhed er ikke tilgængelig endnu",
+      "change": {
+        "same": "Det samme som i går",
+        "up": "Op __n__ siden i går",
+        "down": "Ned __n__ siden i går"
+      },
+      "advice": {
+        "on_track": "Alle tre er på rette spor",
+        "focus_co2": "Fokusér på CO₂",
+        "focus_temperature": "Fokusér på temperaturen",
+        "focus_humidity": "Fokusér på luftfugtigheden"
+      },
+      "advice_title": {
+        "on_track": "Bliv ved med det, du gør",
+        "air_out_more": "Luft ud oftere",
+        "cooler": "Hold rummet lidt køligere",
+        "warmer": "Hold rummet lidt varmere",
+        "add_moisture": "Tilfør fugt til luften",
+        "air_out_cooking": "Luft ud efter badning og madlavning"
+      }
+    },
+    "ago": {
+      "now": "Lige nu",
+      "minutes": "for __n__ min. siden",
+      "hour": "for 1 time siden",
+      "hours": "for __n__ timer siden",
+      "days": "for __n__ dage siden"
+    },
+    "mold": {
+      "calculating": "Beregner…",
+      "no_worries": "Ingen bekymringer",
+      "moving_in": "Skimmel kan snart flytte ind",
+      "dream_destination": "Skimlens drømmedestination",
+      "out_of": "__n__ ud af 12"
+    }
   }
 }

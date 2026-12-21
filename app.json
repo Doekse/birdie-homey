@@ -1959,6 +1959,240 @@
       ]
     }
   ],
+  "widgets": {
+    "co2": {
+      "name": {
+        "en": "CO₂",
+        "nl": "CO₂",
+        "de": "CO₂",
+        "fr": "CO₂",
+        "it": "CO₂",
+        "sv": "CO₂",
+        "no": "CO₂",
+        "es": "CO₂",
+        "da": "CO₂",
+        "ru": "CO₂",
+        "pl": "CO₂",
+        "ko": "CO₂",
+        "ar": "CO₂"
+      },
+      "settings": [
+        {
+          "id": "device",
+          "type": "autocomplete",
+          "title": {
+            "en": "Birdie Pro",
+            "nl": "Birdie Pro",
+            "de": "Birdie Pro",
+            "fr": "Birdie Pro",
+            "it": "Birdie Pro",
+            "sv": "Birdie Pro",
+            "no": "Birdie Pro",
+            "es": "Birdie Pro",
+            "da": "Birdie Pro",
+            "ru": "Birdie Pro",
+            "pl": "Birdie Pro",
+            "ko": "Birdie Pro",
+            "ar": "Birdie Pro"
+          }
+        }
+      ],
+      "height": 208,
+      "api": {
+        "getState": {
+          "method": "GET",
+          "path": "/"
+        }
+      },
+      "id": "co2"
+    },
+    "humidity": {
+      "name": {
+        "en": "Humidity",
+        "nl": "Luchtvochtigheid",
+        "de": "Luftfeuchtigkeit",
+        "fr": "Humidité",
+        "it": "Umidità",
+        "sv": "Luftfuktighet",
+        "no": "Luftfuktighet",
+        "es": "Humedad",
+        "da": "Luftfugtighed",
+        "ru": "Влажность",
+        "pl": "Wilgotność",
+        "ko": "습도",
+        "ar": "الرطوبة"
+      },
+      "settings": [
+        {
+          "id": "device",
+          "type": "autocomplete",
+          "title": {
+            "en": "Birdie Pro",
+            "nl": "Birdie Pro",
+            "de": "Birdie Pro",
+            "fr": "Birdie Pro",
+            "it": "Birdie Pro",
+            "sv": "Birdie Pro",
+            "no": "Birdie Pro",
+            "es": "Birdie Pro",
+            "da": "Birdie Pro",
+            "ru": "Birdie Pro",
+            "pl": "Birdie Pro",
+            "ko": "Birdie Pro",
+            "ar": "Birdie Pro"
+          }
+        }
+      ],
+      "height": 182,
+      "transparent": true,
+      "api": {
+        "getState": {
+          "method": "GET",
+          "path": "/"
+        }
+      },
+      "id": "humidity"
+    },
+    "mold-risk": {
+      "name": {
+        "en": "Mold Risk",
+        "nl": "Schimmelrisico",
+        "de": "Schimmelrisiko",
+        "fr": "Risque de moisissure",
+        "it": "Rischio di muffa",
+        "sv": "Mögelrisk",
+        "no": "Muggrisiko",
+        "es": "Riesgo de moho",
+        "da": "Skimmelrisiko",
+        "ru": "Риск плесени",
+        "pl": "Ryzyko pleśni",
+        "ko": "곰팡이 위험",
+        "ar": "مخاطر العفن"
+      },
+      "settings": [
+        {
+          "id": "device",
+          "type": "autocomplete",
+          "title": {
+            "en": "Birdie Pro",
+            "nl": "Birdie Pro",
+            "de": "Birdie Pro",
+            "fr": "Birdie Pro",
+            "it": "Birdie Pro",
+            "sv": "Birdie Pro",
+            "no": "Birdie Pro",
+            "es": "Birdie Pro",
+            "da": "Birdie Pro",
+            "ru": "Birdie Pro",
+            "pl": "Birdie Pro",
+            "ko": "Birdie Pro",
+            "ar": "Birdie Pro"
+          }
+        }
+      ],
+      "height": 258,
+      "api": {
+        "getState": {
+          "method": "GET",
+          "path": "/"
+        }
+      },
+      "id": "mold-risk"
+    },
+    "room-health": {
+      "name": {
+        "en": "Room Health",
+        "nl": "Binnenklimaat",
+        "de": "Raumgesundheit",
+        "fr": "Santé de la pièce",
+        "it": "Salute della stanza",
+        "sv": "Rumshälsa",
+        "no": "Romhelse",
+        "es": "Salud de la habitación",
+        "da": "Rumsundhed",
+        "ru": "Здоровье помещения",
+        "pl": "Zdrowie pomieszczenia",
+        "ko": "방 건강",
+        "ar": "صحة الغرفة"
+      },
+      "settings": [
+        {
+          "id": "device",
+          "type": "autocomplete",
+          "title": {
+            "en": "Birdie Pro",
+            "nl": "Birdie Pro",
+            "de": "Birdie Pro",
+            "fr": "Birdie Pro",
+            "it": "Birdie Pro",
+            "sv": "Birdie Pro",
+            "no": "Birdie Pro",
+            "es": "Birdie Pro",
+            "da": "Birdie Pro",
+            "ru": "Birdie Pro",
+            "pl": "Birdie Pro",
+            "ko": "Birdie Pro",
+            "ar": "Birdie Pro"
+          }
+        }
+      ],
+      "height": 198,
+      "api": {
+        "getState": {
+          "method": "GET",
+          "path": "/"
+        }
+      },
+      "id": "room-health"
+    },
+    "temperature": {
+      "name": {
+        "en": "Temperature",
+        "nl": "Temperatuur",
+        "de": "Temperatur",
+        "fr": "Température",
+        "it": "Temperatura",
+        "sv": "Temperatur",
+        "no": "Temperatur",
+        "es": "Temperatura",
+        "da": "Temperatur",
+        "ru": "Температура",
+        "pl": "Temperatura",
+        "ko": "온도",
+        "ar": "درجة الحرارة"
+      },
+      "settings": [
+        {
+          "id": "device",
+          "type": "autocomplete",
+          "title": {
+            "en": "Birdie Pro",
+            "nl": "Birdie Pro",
+            "de": "Birdie Pro",
+            "fr": "Birdie Pro",
+            "it": "Birdie Pro",
+            "sv": "Birdie Pro",
+            "no": "Birdie Pro",
+            "es": "Birdie Pro",
+            "da": "Birdie Pro",
+            "ru": "Birdie Pro",
+            "pl": "Birdie Pro",
+            "ko": "Birdie Pro",
+            "ar": "Birdie Pro"
+          }
+        }
+      ],
+      "height": 182,
+      "transparent": true,
+      "api": {
+        "getState": {
+          "method": "GET",
+          "path": "/"
+        }
+      },
+      "id": "temperature"
+    }
+  },
   "capabilities": {
     "alarm_filter_contact": {
       "type": "boolean",

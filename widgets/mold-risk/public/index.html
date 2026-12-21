@@ -1,0 +1,97 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+body{--track:color-mix(in srgb,var(--homey-text-color) 16%,transparent);}
+
+html,body{margin:0;height:100%}
+@font-face{font-family:Inter;font-weight:300 700;font-style:normal;font-display:swap;src:url(Inter.woff2) format('woff2')}
+body{box-sizing:border-box;color:var(--homey-text-color)}
+body.homey-widget,.w,.w *{font-family:Inter,system-ui,sans-serif!important}
+.w{height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}
+.col{display:flex;flex-direction:column;min-width:0}
+.msg{font-size:var(--homey-font-size-xlarge);line-height:var(--homey-line-height-xlarge);font-weight:700}
+.val{font-size:var(--homey-font-size-xxlarge);line-height:var(--homey-line-height-xxlarge);font-weight:400;display:flex;align-items:baseline;gap:6px}
+.unit{font-size:var(--homey-font-size-default);font-weight:400;color:var(--homey-text-color-light)}
+.small{font-size:var(--homey-font-size-small);line-height:var(--homey-line-height-small);font-weight:400;color:var(--homey-text-color-light)}
+.center{justify-content:center}
+.empty{box-sizing:border-box;padding:8px 0;align-items:center;text-align:center;text-wrap:balance}
+.empty .msg{font-size:clamp(15px,6vw,20px);line-height:1.2}
+.empty .small{margin-top:4px}
+/* The bird gives way first when the widget is short */
+.empty svg{height:88px;width:auto;flex:0 1 auto;min-height:0}
+
+.shroom{width:100%;height:auto;display:block}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+</style>
+</head>
+<body class="homey-widget">
+<div class="w" id="w"></div>
+<script>
+
+function onHomeyReady(Homey) {
+  const device = Homey.getSettings().device;
+  const root = document.getElementById('w');
+  const t = (key, tokens) => Homey.__('widgets.' + key, tokens);
+
+  function ago(updatedAt) {
+    if (!updatedAt) return '';
+    const minutes = Math.max(0, Math.floor((Date.now() - updatedAt) / 60000));
+    if (minutes < 1) return t('ago.now');
+    if (minutes < 60) return t('ago.minutes', { n: minutes });
+    const hours = Math.floor(minutes / 60);
+    if (hours === 1) return t('ago.hour');
+    if (hours < 24) return t('ago.hours', { n: hours });
+    return t('ago.days', { n: Math.floor(hours / 24) });
+  }
+
+  const BIRD_PATH = 'M14 87V59L0 49L14 40.5A40.5 40.5 0 0 1 95 40.5V87Z';
+  const BIRDS = {
+    dashed: '<svg viewBox="0 0 96 87" aria-hidden="true" style="overflow:visible"><g fill="none" stroke="currentColor" opacity=".5" stroke-width="2.5" stroke-dasharray="6 6" stroke-linejoin="round"><path d="' + BIRD_PATH + '"/><circle cx="43.6" cy="33" r="4.5" stroke-width="2" stroke-dasharray="3 3"/></g></svg>',
+    sleeping: '<svg viewBox="0 0 104 95" aria-hidden="true"><path d="' + BIRD_PATH + '" fill="var(--track)"/><circle cx="87" cy="75" r="14" fill="var(--card,var(--homey-background-color))" stroke="var(--track)" stroke-width="2"/><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M36 34q6 5 12 0" stroke-width="2.5"/><g transform="translate(76.2 64.2) scale(.9)" stroke-width="2.2"><path d="m17 17-5 5V12l-5 5"/><path d="m2 2 20 20"/><path d="M14.5 9.5 17 7l-5-5v4.5"/></g></g></svg>',
+  };
+
+  /** kind: no_device, not_found or not_connected, each with a title and text in the locales */
+  function empty(kind) {
+    root.className = 'w center empty';
+    root.innerHTML = BIRDS[kind === 'not_connected' ? 'sleeping' : 'dashed'] + '<div><div class="msg">' + t(kind + '.title') + '</div><div class="small">' + t(kind + '.text') + '</div></div>';
+  }
+
+  async function refresh() {
+    if (!device || !device.id) return empty('no_device');
+    let state;
+    try {
+      state = await Homey.api('GET', '/?deviceId=' + encodeURIComponent(device.id));
+    } catch (error) {
+      return; // keep what is shown until the next try
+    }
+    if (!state.found) return empty('not_found');
+    if (!state.available) return empty('not_connected');
+    root.className = 'w';
+    render(state);
+  }
+
+  const SHROOM = '<svg class="shroom" viewBox="0 0 336 319" aria-hidden="true"><path d="M0 168A168 168 0 0 1 336 168Z" fill="FILL"/><rect x="122" y="168" width="92" height="151" fill="FILL"/></svg>';
+  function render(state) {
+    const m = state.mold;
+    let head;
+    let grid = '';
+    if (!m) {
+      head = '<div class="msg">' + t('mold.calculating') + '</div>';
+      for (let i = 0; i < 12; i += 1) grid += SHROOM.replace(/FILL/g, 'var(--track)');
+    } else {
+      head = '<div class="msg">' + t('mold.' + m.message) + '</div><div class="val">' + t('mold.out_of', { n: m.mushrooms }) + '</div>';
+      for (let i = 0; i < m.total; i += 1) grid += SHROOM.replace(/FILL/g, i < m.mushrooms ? '#4FDD3F' : 'var(--track)');
+    }
+    root.innerHTML = '<div class="col">' + head + '<div class="small">' + ago(state.updatedAt) + '</div></div><div class="grid" role="img">' + grid + '</div>';
+  }
+
+  refresh();
+  setInterval(refresh, 15000);
+  Homey.ready();
+}
+</script>
+</body>
+</html>
