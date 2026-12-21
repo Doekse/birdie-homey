@@ -8,7 +8,6 @@
     "local_key_length": "Den lokale nøgle skal være 16 tegn",
     "device_id_required": "Indtast enheds-id",
     "podium_not_found": "Kan ikke finde din Podium på netværket. Tjek enheds-id og lokal nøgle, eller indtast IP-adressen.",
-    "not_podium": "Enheden accepterede nøglen, men det er ikke en Birdie Podium.",
     "setting_whole_number": "Indtast et heltal"
   },
   "mold_risk": {

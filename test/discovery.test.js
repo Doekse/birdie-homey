@@ -135,26 +135,4 @@ describe('BirdieTuyaDiscovery', () => {
     assert.equal(devices.length, 1);
     assert.equal(devices[0].deviceId, DEVICE_ID);
   });
-
-  it('lists what answered this search, not an older announcement', async () => {
-    const discovery = new BirdieTuyaDiscovery();
-    discovery._started = true;
-    discovery._devices.set('stale', {
-      deviceId: 'stale',
-      host: '10.0.0.1',
-      protocolVersion: '3.3',
-      productKey: PRODUCT_KEY,
-    });
-    discovery.request = async () => {
-      discovery.emit('device', {
-        deviceId: DEVICE_ID,
-        host: HOST,
-        protocolVersion: '3.3',
-        productKey: PRODUCT_KEY,
-      });
-    };
-
-    const found = await discovery.scan(20);
-    assert.deepEqual(found.map((device) => device.deviceId), [DEVICE_ID]);
-  });
 });

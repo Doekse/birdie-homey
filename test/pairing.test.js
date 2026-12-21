@@ -18,16 +18,17 @@ const DEVICE_ID = 'bf3a9c71d2e04b58f6qz1x';
  * }} [options]
  */
 function driverWith({ heard = [], scanned = [], scanError = null } = {}) {
+  const devices = new Map(heard.map((podium) => [podium.deviceId, podium]));
   return {
     homey: { __: (key) => key },
     log: () => undefined,
     error: () => undefined,
     getDevices: () => [],
     getDiscovery: () => ({
-      devices: new Map(heard.map((podium) => [podium.deviceId, podium])),
+      devices,
       scan: async () => {
         if (scanError) throw scanError;
-        return scanned;
+        for (const podium of scanned) devices.set(podium.deviceId, podium);
       },
     }),
   };
@@ -41,10 +42,10 @@ function stepsWith(probeError = null) {
   const steps = {
     probed: [],
     searched: 0,
-    probe: async (driver, attempt) => {
-      steps.probed.push(attempt);
+    probe: async (driver, attempt, options = {}) => {
+      steps.probed.push({ attempt, options });
       if (probeError) throw probeError;
-      return { dps: {}, version: '3.3' };
+      return '3.3';
     },
     search: async () => {
       steps.searched += 1;
@@ -109,7 +110,7 @@ describe('connecting without an IP address', () => {
     });
     const result = await connectPodium(driver, ATTEMPT, steps);
     assert.equal(result.host, '192.168.1.40');
-    assert.equal(steps.probed[0].versionHint, '3.5');
+    assert.equal(steps.probed[0].options.versionHint, '3.5');
     assert.equal(steps.searched, 0);
   });
 

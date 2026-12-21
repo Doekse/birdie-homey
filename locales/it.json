@@ -8,7 +8,6 @@
     "local_key_length": "La chiave locale deve essere di 16 caratteri",
     "device_id_required": "Inserisci l’ID del dispositivo",
     "podium_not_found": "Impossibile trovare il tuo Podium nella rete. Controlla l’ID dispositivo e la chiave locale, oppure inserisci il suo indirizzo IP.",
-    "not_podium": "Questo dispositivo ha accettato la chiave, ma non è un Birdie Podium.",
     "setting_whole_number": "Inserisci un numero intero"
   },
   "mold_risk": {

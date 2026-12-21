@@ -8,7 +8,6 @@
     "local_key_length": "يجب أن يتكوّن المفتاح المحلي من 16 حرفًا",
     "device_id_required": "أدخل معرّف الجهاز",
     "podium_not_found": "تعذّر العثور على جهاز Podium على شبكتك. تحقّق من معرّف الجهاز والمفتاح المحلي، أو أدخل عنوان IP.",
-    "not_podium": "قبل الجهاز المفتاح، لكنه ليس Birdie Podium.",
     "setting_whole_number": "أدخل عددًا صحيحًا"
   },
   "mold_risk": {

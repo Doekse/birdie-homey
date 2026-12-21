@@ -8,7 +8,6 @@
     "local_key_length": "De lokale sleutel moet 16 tekens zijn",
     "device_id_required": "Vul het apparaat-ID in",
     "podium_not_found": "Kan je Podium niet vinden op je netwerk. Controleer het apparaat-ID en de lokale sleutel, of vul het IP-adres in.",
-    "not_podium": "Dit apparaat heeft de sleutel geaccepteerd, maar het is geen Birdie Podium.",
     "setting_whole_number": "Vul een heel getal in"
   },
   "mold_risk": {
