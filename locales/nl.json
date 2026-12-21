@@ -55,5 +55,85 @@
       "repair": "Apparaat repareren",
       "repair_hint": "IP-adres of lokale sleutel"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Niet verbonden",
+      "text": "Je Birdie Pro is niet te vinden. Is hij weggevlogen?"
+    },
+    "no_device": {
+      "title": "Geen Birdie geselecteerd",
+      "text": "Kies een Birdie Pro in de widgetinstellingen."
+    },
+    "not_found": {
+      "title": "Birdie Pro niet gevonden",
+      "text": "Hij is verwijderd uit Homey. Kies een andere Birdie Pro in de widgetinstellingen."
+    },
+    "co2": {
+      "keep_calm": "Blijf kalm",
+      "getting_stuffy": "Het wordt benauwd",
+      "open_windows": "Zet de ramen open",
+      "cooldown": "Birdie is aan het afkoelen.",
+      "unit": "ppm",
+      "bird_up": "Birdie is wakker",
+      "bird_down": "Birdie is gevallen",
+      "bird_cooldown": "Birdie herstelt"
+    },
+    "temperature": {
+      "out_low": "Is dit een koelkast?",
+      "ok_low": "Een beetje koud",
+      "ideal": "Precies goed!",
+      "ok_high": "Een beetje warm",
+      "out_high": "Is dit een sauna?"
+    },
+    "humidity": {
+      "out_low": "Woestijndroog",
+      "ok_low": "Een beetje droog",
+      "ideal": "Precies goed!",
+      "ok_high": "Een beetje vochtig",
+      "out_high": "Tropisch"
+    },
+    "room_health": {
+      "calculating": "Berekenen…",
+      "excellent": "Uitstekend!",
+      "pretty_good": "Best goed",
+      "not_great": "Niet geweldig",
+      "act_now": "Kom in actie",
+      "out_of": "/ 100",
+      "no_score": "Binnenklimaat is nog niet beschikbaar",
+      "change": {
+        "same": "Hetzelfde als gisteren",
+        "up": "__n__ hoger dan gisteren",
+        "down": "__n__ lager dan gisteren"
+      },
+      "advice": {
+        "on_track": "Alle drie op koers",
+        "focus_co2": "Focus op CO₂",
+        "focus_temperature": "Focus op temperatuur",
+        "focus_humidity": "Focus op luchtvochtigheid"
+      },
+      "advice_title": {
+        "on_track": "Ga zo door",
+        "air_out_more": "Ventileer vaker",
+        "cooler": "Houd de kamer iets koeler",
+        "warmer": "Houd de kamer iets warmer",
+        "add_moisture": "Voeg vocht toe aan de lucht",
+        "air_out_cooking": "Ventileer na het douchen en koken"
+      }
+    },
+    "ago": {
+      "now": "Zojuist",
+      "minutes": "__n__ min geleden",
+      "hour": "1 uur geleden",
+      "hours": "__n__ uur geleden",
+      "days": "__n__ dagen geleden"
+    },
+    "mold": {
+      "calculating": "Berekenen…",
+      "no_worries": "Geen zorgen",
+      "moving_in": "Schimmel kan er binnenkort komen",
+      "dream_destination": "Het paradijs voor schimmel",
+      "out_of": "__n__ van de 12"
+    }
   }
 }

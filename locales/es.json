@@ -55,5 +55,85 @@
       "repair": "Reparar dispositivo",
       "repair_hint": "Dirección IP o clave local"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Desconectado",
+      "text": "No se encuentra tu Birdie Pro. ¿Se ha ido volando?"
+    },
+    "no_device": {
+      "title": "Ningún Birdie seleccionado",
+      "text": "Elige un Birdie Pro en los ajustes del widget."
+    },
+    "not_found": {
+      "title": "Birdie Pro no encontrado",
+      "text": "Se ha eliminado de Homey. Elige otro Birdie Pro en los ajustes del widget."
+    },
+    "co2": {
+      "keep_calm": "Tranquilo",
+      "getting_stuffy": "El aire se carga",
+      "open_windows": "¡Abre las ventanas!",
+      "cooldown": "Birdie está en modo de enfriamiento.",
+      "unit": "ppm",
+      "bird_up": "Birdie está en pie",
+      "bird_down": "Birdie se ha caído",
+      "bird_cooldown": "Birdie se está recuperando"
+    },
+    "temperature": {
+      "out_low": "¿Esto es una nevera?",
+      "ok_low": "Un poco de frío",
+      "ideal": "¡Perfecto!",
+      "ok_high": "Un poco de calor",
+      "out_high": "¿Esto es una sauna?"
+    },
+    "humidity": {
+      "out_low": "Seco como el desierto",
+      "ok_low": "Un poco seco",
+      "ideal": "¡Perfecto!",
+      "ok_high": "Algo húmedo",
+      "out_high": "Ambiente tropical"
+    },
+    "room_health": {
+      "calculating": "Calculando…",
+      "excellent": "¡Excelente!",
+      "pretty_good": "Bastante bien",
+      "not_great": "Podría ser mejor",
+      "act_now": "Actúa ya",
+      "out_of": "/ 100",
+      "no_score": "La salud de la habitación aún no está disponible",
+      "change": {
+        "same": "Igual que ayer",
+        "up": "__n__ más que ayer",
+        "down": "__n__ menos que ayer"
+      },
+      "advice": {
+        "on_track": "Los tres van bien",
+        "focus_co2": "Céntrate en el CO₂",
+        "focus_temperature": "Céntrate en la temperatura",
+        "focus_humidity": "Céntrate en la humedad"
+      },
+      "advice_title": {
+        "on_track": "Sigue así",
+        "air_out_more": "Ventila más a menudo",
+        "cooler": "Mantén la habitación algo más fresca",
+        "warmer": "Mantén la habitación algo más cálida",
+        "add_moisture": "Añade humedad al aire",
+        "air_out_cooking": "Ventila después de la ducha y de cocinar"
+      }
+    },
+    "ago": {
+      "now": "Ahora mismo",
+      "minutes": "hace __n__ min",
+      "hour": "hace 1 h",
+      "hours": "hace __n__ h",
+      "days": "hace __n__ días"
+    },
+    "mold": {
+      "calculating": "Calculando…",
+      "no_worries": "Sin preocupaciones",
+      "moving_in": "El moho podría llegar pronto",
+      "dream_destination": "El destino soñado del moho",
+      "out_of": "__n__ de 12"
+    }
   }
 }

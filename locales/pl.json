@@ -55,5 +55,85 @@
       "repair": "Napraw urządzenie",
       "repair_hint": "Adres IP lub klucz lokalny"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Rozłączono",
+      "text": "Nie można znaleźć Twojego Birdie Pro. Czy odleciał?"
+    },
+    "no_device": {
+      "title": "Nie wybrano Birdie",
+      "text": "Wybierz Birdie Pro w ustawieniach widżetu."
+    },
+    "not_found": {
+      "title": "Nie znaleziono Birdie Pro",
+      "text": "Został usunięty z Homey. Wybierz inny Birdie Pro w ustawieniach widżetu."
+    },
+    "co2": {
+      "keep_calm": "Spokojnie",
+      "getting_stuffy": "Robi się duszno",
+      "open_windows": "Otwórz okna",
+      "cooldown": "Birdie odpoczywa po wietrzeniu.",
+      "unit": "ppm",
+      "bird_up": "Birdie jest w formie",
+      "bird_down": "Birdie spadł",
+      "bird_cooldown": "Birdie dochodzi do siebie"
+    },
+    "temperature": {
+      "out_low": "To lodówka?",
+      "ok_low": "Trochę zimno",
+      "ideal": "W sam raz!",
+      "ok_high": "Trochę gorąco",
+      "out_high": "To sauna?"
+    },
+    "humidity": {
+      "out_low": "Sucho jak na pustyni",
+      "ok_low": "Trochę sucho",
+      "ideal": "W sam raz!",
+      "ok_high": "Trochę wilgotno",
+      "out_high": "Tropikalny klimat"
+    },
+    "room_health": {
+      "calculating": "Obliczanie…",
+      "excellent": "Doskonale!",
+      "pretty_good": "Całkiem dobrze",
+      "not_great": "Nie najlepiej",
+      "act_now": "Działaj teraz",
+      "out_of": "/ 100",
+      "no_score": "Ocena zdrowia pomieszczenia nie jest jeszcze dostępna",
+      "change": {
+        "same": "Tak samo jak wczoraj",
+        "up": "O __n__ więcej niż wczoraj",
+        "down": "O __n__ mniej niż wczoraj"
+      },
+      "advice": {
+        "on_track": "Wszystkie trzy w normie",
+        "focus_co2": "Zajmij się CO₂",
+        "focus_temperature": "Zajmij się temperaturą",
+        "focus_humidity": "Zajmij się wilgotnością"
+      },
+      "advice_title": {
+        "on_track": "Tak trzymaj",
+        "air_out_more": "Wietrz częściej",
+        "cooler": "Utrzymuj w pokoju trochę chłodniej",
+        "warmer": "Utrzymuj w pokoju trochę cieplej",
+        "add_moisture": "Dodaj wilgoci do powietrza",
+        "air_out_cooking": "Wietrz po prysznicu i gotowaniu"
+      }
+    },
+    "ago": {
+      "now": "Przed chwilą",
+      "minutes": "__n__ min temu",
+      "hour": "1 godz. temu",
+      "hours": "__n__ godz. temu",
+      "days": "__n__ dni temu"
+    },
+    "mold": {
+      "calculating": "Obliczanie…",
+      "no_worries": "Bez obaw",
+      "moving_in": "Pleśń może wkrótce się wprowadzić",
+      "dream_destination": "Wymarzone miejsce dla pleśni",
+      "out_of": "__n__ z 12"
+    }
   }
 }

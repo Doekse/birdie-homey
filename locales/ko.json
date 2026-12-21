@@ -55,5 +55,85 @@
       "repair": "기기 복구",
       "repair_hint": "IP 주소 또는 로컬 키"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "연결 끊김",
+      "text": "Birdie Pro를 찾을 수 없어요. 날아가 버렸나요?"
+    },
+    "no_device": {
+      "title": "선택한 Birdie가 없어요",
+      "text": "위젯 설정에서 Birdie Pro를 선택해 주세요."
+    },
+    "not_found": {
+      "title": "Birdie Pro를 찾을 수 없어요",
+      "text": "Homey에서 삭제되었어요. 위젯 설정에서 다른 Birdie Pro를 선택해 주세요."
+    },
+    "co2": {
+      "keep_calm": "침착하세요",
+      "getting_stuffy": "슬슬 답답해져요",
+      "open_windows": "창문을 열어 주세요",
+      "cooldown": "Birdie가 쿨다운 중이에요.",
+      "unit": "ppm",
+      "bird_up": "Birdie가 쌩쌩해요",
+      "bird_down": "Birdie가 쓰러졌어요",
+      "bird_cooldown": "Birdie가 회복 중이에요"
+    },
+    "temperature": {
+      "out_low": "여긴 냉장고인가요?",
+      "ok_low": "조금 추워요",
+      "ideal": "딱 좋아요!",
+      "ok_high": "조금 더워요",
+      "out_high": "여긴 사우나인가요?"
+    },
+    "humidity": {
+      "out_low": "사막처럼 건조해요",
+      "ok_low": "조금 건조해요",
+      "ideal": "딱 좋아요!",
+      "ok_high": "조금 습해요",
+      "out_high": "열대 분위기예요"
+    },
+    "room_health": {
+      "calculating": "계산 중…",
+      "excellent": "최고예요!",
+      "pretty_good": "꽤 좋아요",
+      "not_great": "별로예요",
+      "act_now": "지금 조치하세요",
+      "out_of": "/ 100",
+      "no_score": "실내 건강 점수를 아직 확인할 수 없어요",
+      "change": {
+        "same": "어제와 같아요",
+        "up": "어제보다 __n__ 올랐어요",
+        "down": "어제보다 __n__ 내렸어요"
+      },
+      "advice": {
+        "on_track": "세 가지 모두 좋아요",
+        "focus_co2": "CO₂에 신경 써 주세요",
+        "focus_temperature": "온도에 신경 써 주세요",
+        "focus_humidity": "습도에 신경 써 주세요"
+      },
+      "advice_title": {
+        "on_track": "지금처럼만 하세요",
+        "air_out_more": "더 자주 환기해 주세요",
+        "cooler": "방을 조금 더 시원하게 유지하세요",
+        "warmer": "방을 조금 더 따뜻하게 유지하세요",
+        "add_moisture": "공기에 수분을 더해 주세요",
+        "air_out_cooking": "샤워나 요리 후에는 환기해 주세요"
+      }
+    },
+    "ago": {
+      "now": "방금",
+      "minutes": "__n__분 전",
+      "hour": "1시간 전",
+      "hours": "__n__시간 전",
+      "days": "__n__일 전"
+    },
+    "mold": {
+      "calculating": "계산 중…",
+      "no_worries": "걱정 없어요",
+      "moving_in": "곰팡이가 곧 이사 올 수 있어요",
+      "dream_destination": "곰팡이의 꿈의 휴양지",
+      "out_of": "12점 중 __n__점"
+    }
   }
 }

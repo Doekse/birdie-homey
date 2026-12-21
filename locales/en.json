@@ -55,5 +55,85 @@
       "repair": "Repair device",
       "repair_hint": "IP address or local key"
     }
+  },
+  "widgets": {
+    "not_connected": {
+      "title": "Disconnected",
+      "text": "Your Birdie Pro can’t be found. Did it fly away?"
+    },
+    "no_device": {
+      "title": "No Birdie selected",
+      "text": "Choose a Birdie Pro in the widget settings."
+    },
+    "not_found": {
+      "title": "Birdie Pro not found",
+      "text": "It was removed from Homey. Choose another Birdie Pro in the widget settings."
+    },
+    "co2": {
+      "keep_calm": "Keep calm",
+      "getting_stuffy": "Getting stuffy",
+      "open_windows": "Open your windows",
+      "cooldown": "Birdie is in cool-down mode.",
+      "unit": "ppm",
+      "bird_up": "Birdie is up",
+      "bird_down": "Birdie has fallen",
+      "bird_cooldown": "Birdie is recovering"
+    },
+    "temperature": {
+      "out_low": "Is this a fridge?",
+      "ok_low": "A bit cold",
+      "ideal": "Just right!",
+      "ok_high": "A bit hot",
+      "out_high": "Is this a sauna?"
+    },
+    "humidity": {
+      "out_low": "Desert dry",
+      "ok_low": "A bit dry",
+      "ideal": "Just right!",
+      "ok_high": "A little humid",
+      "out_high": "Tropical vibes"
+    },
+    "room_health": {
+      "calculating": "Calculating…",
+      "excellent": "Excellent!",
+      "pretty_good": "Pretty good",
+      "not_great": "Not great",
+      "act_now": "Act now",
+      "out_of": "/ 100",
+      "no_score": "Room health is not available yet",
+      "change": {
+        "same": "Same as yesterday",
+        "up": "Up __n__ since yesterday",
+        "down": "Down __n__ since yesterday"
+      },
+      "advice": {
+        "on_track": "All three are on track",
+        "focus_co2": "Focus on CO₂",
+        "focus_temperature": "Focus on temperature",
+        "focus_humidity": "Focus on humidity"
+      },
+      "advice_title": {
+        "on_track": "Keep doing what you're doing",
+        "air_out_more": "Air out more often",
+        "cooler": "Keep the room a bit cooler",
+        "warmer": "Keep the room a bit warmer",
+        "add_moisture": "Add moisture to the air",
+        "air_out_cooking": "Air out after showers and cooking"
+      }
+    },
+    "ago": {
+      "now": "Just now",
+      "minutes": "__n__ min ago",
+      "hour": "1 hr ago",
+      "hours": "__n__ hrs ago",
+      "days": "__n__ days ago"
+    },
+    "mold": {
+      "calculating": "Calculating…",
+      "no_worries": "No worries",
+      "moving_in": "Mold could be moving in soon",
+      "dream_destination": "Mold's dream destination",
+      "out_of": "__n__ out of 12"
+    }
   }
 }

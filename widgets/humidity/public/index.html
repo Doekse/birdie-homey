@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+body{--card:#7C7773;--track:#98928E;}
+
+html,body{margin:0;height:100%}
+@font-face{font-family:Inter;font-weight:300 700;font-style:normal;font-display:swap;src:url(Inter.woff2) format('woff2')}
+body{box-sizing:border-box;color:var(--homey-text-color)}
+body.homey-widget,.w,.w *{font-family:Inter,system-ui,sans-serif!important}
+.w{height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}
+.col{display:flex;flex-direction:column;min-width:0}
+.msg{font-size:var(--homey-font-size-xlarge);line-height:var(--homey-line-height-xlarge);font-weight:700}
+.val{font-size:var(--homey-font-size-xxlarge);line-height:var(--homey-line-height-xxlarge);font-weight:400;display:flex;align-items:baseline;gap:6px}
+.unit{font-size:var(--homey-font-size-default);font-weight:400;color:var(--homey-text-color-light)}
+.small{font-size:var(--homey-font-size-small);line-height:var(--homey-line-height-small);font-weight:400;color:var(--homey-text-color-light)}
+.center{justify-content:center}
+.empty{box-sizing:border-box;padding:8px 0;align-items:center;text-align:center;text-wrap:balance}
+.empty .msg{font-size:clamp(15px,6vw,20px);line-height:1.2}
+.empty .small{margin-top:4px}
+/* The bird gives way first when the widget is short */
+.empty svg{height:88px;width:auto;flex:0 1 auto;min-height:0}
+
+body.homey-widget{color:#EDEDED;--homey-text-color-light:#EDEDED}
+/* Drawn on its own layer: a body background would spread over the whole, square, frame */
+body.homey-widget::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--card);border-radius:20px}
+.small{opacity:.8}
+
+.card{display:flex;justify-content:space-between;gap:16px;height:100%}
+.card .col{justify-content:space-between}
+</style>
+</head>
+<body class="homey-widget">
+<div class="w" id="w"></div>
+<script>
+
+function onHomeyReady(Homey) {
+  const device = Homey.getSettings().device;
+  const root = document.getElementById('w');
+  const t = (key, tokens) => Homey.__('widgets.' + key, tokens);
+
+  function ago(updatedAt) {
+    if (!updatedAt) return '';
+    const minutes = Math.max(0, Math.floor((Date.now() - updatedAt) / 60000));
+    if (minutes < 1) return t('ago.now');
+    if (minutes < 60) return t('ago.minutes', { n: minutes });
+    const hours = Math.floor(minutes / 60);
+    if (hours === 1) return t('ago.hour');
+    if (hours < 24) return t('ago.hours', { n: hours });
+    return t('ago.days', { n: Math.floor(hours / 24) });
+  }
+
+  const BIRD_PATH = 'M14 87V59L0 49L14 40.5A40.5 40.5 0 0 1 95 40.5V87Z';
+  const BIRDS = {
+    dashed: '<svg viewBox="0 0 96 87" aria-hidden="true" style="overflow:visible"><g fill="none" stroke="currentColor" opacity=".5" stroke-width="2.5" stroke-dasharray="6 6" stroke-linejoin="round"><path d="' + BIRD_PATH + '"/><circle cx="43.6" cy="33" r="4.5" stroke-width="2" stroke-dasharray="3 3"/></g></svg>',
+    sleeping: '<svg viewBox="0 0 104 95" aria-hidden="true"><path d="' + BIRD_PATH + '" fill="var(--track)"/><circle cx="87" cy="75" r="14" fill="var(--card,var(--homey-background-color))" stroke="var(--track)" stroke-width="2"/><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M36 34q6 5 12 0" stroke-width="2.5"/><g transform="translate(76.2 64.2) scale(.9)" stroke-width="2.2"><path d="m17 17-5 5V12l-5 5"/><path d="m2 2 20 20"/><path d="M14.5 9.5 17 7l-5-5v4.5"/></g></g></svg>',
+  };
+
+  /** kind: no_device, not_found or not_connected, each with a title and text in the locales */
+  function empty(kind) {
+    root.className = 'w center empty';
+    root.innerHTML = BIRDS[kind === 'not_connected' ? 'sleeping' : 'dashed'] + '<div><div class="msg">' + t(kind + '.title') + '</div><div class="small">' + t(kind + '.text') + '</div></div>';
+  }
+
+  async function refresh() {
+    if (!device || !device.id) return empty('no_device');
+    let state;
+    try {
+      state = await Homey.api('GET', '/?deviceId=' + encodeURIComponent(device.id));
+    } catch (error) {
+      return; // keep what is shown until the next try
+    }
+    if (!state.found) return empty('not_found');
+    if (!state.available) return empty('not_connected');
+    root.className = 'w';
+    render(state);
+  }
+
+  const HOLE = '<div style="flex:0 0 144px;display:flex;justify-content:center"><svg viewBox="0 0 338 452" preserveAspectRatio="none" width="112" height="150" aria-hidden="true" style="flex:none;display:block"><defs><clipPath id="humc"><path clip-rule="evenodd" d="M168.591 293.475C171.06 297.741 173.341 301.742 175.678 305.71C185.506 322.4 195.393 339.056 205.177 355.775C210.684 365.188 215.6 374.875 218.861 385.355C226.468 409.808 213.019 438.176 187.306 447.833C158.528 458.638 127.557 443.418 118.395 414.075C114.902 402.891 115.677 391.855 119.719 380.932C123.461 370.818 128.619 361.425 134.063 352.169C145.165 333.306 156.259 314.436 167.344 295.558C167.692 294.967 168.044 294.381 168.591 293.475Z M52.4141 196.802C54.8831 201.068 57.1641 205.069 59.5011 209.037C69.3291 225.727 79.2161 242.383 89.0001 259.102C94.5071 268.515 99.4231 278.202 102.684 288.682C110.291 313.135 96.8421 341.503 71.1291 351.16C42.3511 361.965 11.3801 346.745 2.21811 317.402C-1.27489 306.218 -0.499892 295.182 3.54211 284.259C7.28411 274.145 12.4421 264.752 17.8861 255.496C28.9881 236.633 40.0818 217.763 51.1671 198.885C51.5151 198.294 51.8671 197.708 52.4141 196.802Z M284.769 190.802C287.238 195.068 289.519 199.069 291.856 203.037C301.684 219.727 311.571 236.383 321.355 253.102C326.862 262.515 331.778 272.202 335.039 282.682C342.646 307.135 329.197 335.503 303.484 345.16C274.706 355.965 243.735 340.745 234.573 311.402C231.08 300.218 231.855 289.182 235.897 278.259C239.639 268.145 244.797 258.752 250.241 249.496C261.343 230.633 272.437 211.763 283.522 192.885C283.87 192.294 284.222 191.708 284.769 190.802Z M168.591 104.369C171.06 108.635 173.341 112.636 175.678 116.604C185.506 133.294 195.393 149.95 205.177 166.669C210.684 176.082 215.6 185.769 218.861 196.249C226.468 220.702 213.019 249.07 187.306 258.727C158.528 269.532 127.557 254.312 118.395 224.969C114.902 213.785 115.677 202.749 119.719 191.826C123.461 181.712 128.619 172.319 134.063 163.063C145.165 144.2 156.259 125.33 167.344 106.452C167.692 105.861 168.044 105.275 168.591 104.369Z M284.192 0C286.661 4.266 288.942 8.267 291.279 12.235C301.107 28.925 310.994 45.581 320.778 62.3C326.285 71.713 331.201 81.4 334.462 91.88C342.069 116.333 328.62 144.701 302.907 154.358C274.129 165.163 243.158 149.943 233.996 120.6C230.503 109.416 231.278 98.38 235.32 87.457C239.062 77.343 244.22 67.95 249.664 58.694C260.766 39.8313 271.86 20.961 282.945 2.083C283.293 1.492 283.645 0.906 284.192 0Z"/></clipPath></defs><g clip-path="url(#humc)"><rect width="338" height="452" fill="var(--track)"/><rect id="fill" width="338" height="0" fill="#00FF00"/></g></svg></div>';
+  function render(state) {
+    const v = state.humidity;
+    if (!v) return empty('not_connected');
+    root.innerHTML = '<div class="card"><div class="col"><div><div class="msg">' + t('humidity.' + v.zone) + '</div><div class="val">' + Math.round(v.value) + '%' + '</div></div><div class="small">' + ago(state.updatedAt) + '</div></div>' + HOLE + '</div>';
+    const fill = document.getElementById('fill');
+    const total = 452;
+    fill.setAttribute('y', total * (1 - v.fill / 100));
+    fill.setAttribute('height', total * v.fill / 100);
+    fill.setAttribute('fill', v.color);
+  }
+
+  refresh();
+  setInterval(refresh, 15000);
+  Homey.ready();
+}
+</script>
+</body>
+</html>

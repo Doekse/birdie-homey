@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+body{--card:#353533;--track:#60605B;}
+
+html,body{margin:0;height:100%}
+@font-face{font-family:Inter;font-weight:300 700;font-style:normal;font-display:swap;src:url(Inter.woff2) format('woff2')}
+body{box-sizing:border-box;color:var(--homey-text-color)}
+body.homey-widget,.w,.w *{font-family:Inter,system-ui,sans-serif!important}
+.w{height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}
+.col{display:flex;flex-direction:column;min-width:0}
+.msg{font-size:var(--homey-font-size-xlarge);line-height:var(--homey-line-height-xlarge);font-weight:700}
+.val{font-size:var(--homey-font-size-xxlarge);line-height:var(--homey-line-height-xxlarge);font-weight:400;display:flex;align-items:baseline;gap:6px}
+.unit{font-size:var(--homey-font-size-default);font-weight:400;color:var(--homey-text-color-light)}
+.small{font-size:var(--homey-font-size-small);line-height:var(--homey-line-height-small);font-weight:400;color:var(--homey-text-color-light)}
+.center{justify-content:center}
+.empty{box-sizing:border-box;padding:8px 0;align-items:center;text-align:center;text-wrap:balance}
+.empty .msg{font-size:clamp(15px,6vw,20px);line-height:1.2}
+.empty .small{margin-top:4px}
+/* The bird gives way first when the widget is short */
+.empty svg{height:88px;width:auto;flex:0 1 auto;min-height:0}
+
+body.homey-widget{color:#EDEDED;--homey-text-color-light:#EDEDED}
+/* Drawn on its own layer: a body background would spread over the whole, square, frame */
+body.homey-widget::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--card);border-radius:20px}
+.small{opacity:.8}
+
+.card{display:flex;justify-content:space-between;gap:16px;height:100%}
+.card .col{justify-content:space-between}
+</style>
+</head>
+<body class="homey-widget">
+<div class="w" id="w"></div>
+<script>
+
+function onHomeyReady(Homey) {
+  const device = Homey.getSettings().device;
+  const root = document.getElementById('w');
+  const t = (key, tokens) => Homey.__('widgets.' + key, tokens);
+
+  function ago(updatedAt) {
+    if (!updatedAt) return '';
+    const minutes = Math.max(0, Math.floor((Date.now() - updatedAt) / 60000));
+    if (minutes < 1) return t('ago.now');
+    if (minutes < 60) return t('ago.minutes', { n: minutes });
+    const hours = Math.floor(minutes / 60);
+    if (hours === 1) return t('ago.hour');
+    if (hours < 24) return t('ago.hours', { n: hours });
+    return t('ago.days', { n: Math.floor(hours / 24) });
+  }
+
+  const BIRD_PATH = 'M14 87V59L0 49L14 40.5A40.5 40.5 0 0 1 95 40.5V87Z';
+  const BIRDS = {
+    dashed: '<svg viewBox="0 0 96 87" aria-hidden="true" style="overflow:visible"><g fill="none" stroke="currentColor" opacity=".5" stroke-width="2.5" stroke-dasharray="6 6" stroke-linejoin="round"><path d="' + BIRD_PATH + '"/><circle cx="43.6" cy="33" r="4.5" stroke-width="2" stroke-dasharray="3 3"/></g></svg>',
+    sleeping: '<svg viewBox="0 0 104 95" aria-hidden="true"><path d="' + BIRD_PATH + '" fill="var(--track)"/><circle cx="87" cy="75" r="14" fill="var(--card,var(--homey-background-color))" stroke="var(--track)" stroke-width="2"/><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M36 34q6 5 12 0" stroke-width="2.5"/><g transform="translate(76.2 64.2) scale(.9)" stroke-width="2.2"><path d="m17 17-5 5V12l-5 5"/><path d="m2 2 20 20"/><path d="M14.5 9.5 17 7l-5-5v4.5"/></g></g></svg>',
+  };
+
+  /** kind: no_device, not_found or not_connected, each with a title and text in the locales */
+  function empty(kind) {
+    root.className = 'w center empty';
+    root.innerHTML = BIRDS[kind === 'not_connected' ? 'sleeping' : 'dashed'] + '<div><div class="msg">' + t(kind + '.title') + '</div><div class="small">' + t(kind + '.text') + '</div></div>';
+  }
+
+  async function refresh() {
+    if (!device || !device.id) return empty('no_device');
+    let state;
+    try {
+      state = await Homey.api('GET', '/?deviceId=' + encodeURIComponent(device.id));
+    } catch (error) {
+      return; // keep what is shown until the next try
+    }
+    if (!state.found) return empty('not_found');
+    if (!state.available) return empty('not_connected');
+    root.className = 'w';
+    render(state);
+  }
+
+  const HOLE = '<div style="flex:0 0 120px;display:flex;justify-content:center"><svg viewBox="0 0 119 439" preserveAspectRatio="none" width="41" height="150" aria-hidden="true" style="flex:none;display:block"><defs><clipPath id="temc"><path clip-rule="evenodd" d="M92.5555,329.056 L92.5555,33.1092 C92.5555,24.3281 89.0729,15.9067 82.8738,9.69747 C76.6747,3.48829 68.2669,0 59.5,0 C50.7331,0 42.3253,3.48829 36.1262,9.69747 C29.9271,15.9067 26.4445,24.3281 26.4445,33.1092 L26.4445,329.056 C15.8307,336.159 7.77892,346.493 3.47838,358.531 C-0.822151,370.569 -1.14344,383.673 2.56191,395.908 C6.26727,408.144 13.8028,418.861 24.0557,426.477 C34.3085,434.094 46.7351,438.206 59.5,438.206 C72.2649,438.206 84.6915,434.094 94.9443,426.477 C105.197,418.861 112.733,408.144 116.438,395.908 C120.143,383.673 119.822,370.569 115.522,358.531 C111.221,346.493 103.169,336.159 92.5555,329.056 Z"/></clipPath></defs><g clip-path="url(#temc)"><rect width="119" height="439" fill="var(--track)"/><rect id="fill" width="119" height="0" fill="#00FF00"/></g></svg></div>';
+  function render(state) {
+    const v = state.temperature;
+    if (!v) return empty('not_connected');
+    root.innerHTML = '<div class="card"><div class="col"><div><div class="msg">' + t('temperature.' + v.zone) + '</div><div class="val">' + Math.round(v.value) + '°C' + '</div></div><div class="small">' + ago(state.updatedAt) + '</div></div>' + HOLE + '</div>';
+    const fill = document.getElementById('fill');
+    const total = 439;
+    fill.setAttribute('y', total * (1 - v.fill / 100));
+    fill.setAttribute('height', total * v.fill / 100);
+    fill.setAttribute('fill', v.color);
+  }
+
+  refresh();
+  setInterval(refresh, 15000);
+  Homey.ready();
+}
+</script>
+</body>
+</html>

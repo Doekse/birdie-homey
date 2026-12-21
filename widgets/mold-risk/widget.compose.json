@@ -1,0 +1,45 @@
+{
+  "name": {
+    "en": "Mold Risk",
+    "nl": "Schimmelrisico",
+    "de": "Schimmelrisiko",
+    "fr": "Risque de moisissure",
+    "it": "Rischio di muffa",
+    "sv": "Mögelrisk",
+    "no": "Muggrisiko",
+    "es": "Riesgo de moho",
+    "da": "Skimmelrisiko",
+    "ru": "Риск плесени",
+    "pl": "Ryzyko pleśni",
+    "ko": "곰팡이 위험",
+    "ar": "مخاطر العفن"
+  },
+  "settings": [
+    {
+      "id": "device",
+      "type": "autocomplete",
+      "title": {
+        "en": "Birdie Pro",
+        "nl": "Birdie Pro",
+        "de": "Birdie Pro",
+        "fr": "Birdie Pro",
+        "it": "Birdie Pro",
+        "sv": "Birdie Pro",
+        "no": "Birdie Pro",
+        "es": "Birdie Pro",
+        "da": "Birdie Pro",
+        "ru": "Birdie Pro",
+        "pl": "Birdie Pro",
+        "ko": "Birdie Pro",
+        "ar": "Birdie Pro"
+      }
+    }
+  ],
+  "height": 258,
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/"
+    }
+  }
+}

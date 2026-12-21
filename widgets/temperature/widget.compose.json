@@ -1,0 +1,46 @@
+{
+  "name": {
+    "en": "Temperature",
+    "nl": "Temperatuur",
+    "de": "Temperatur",
+    "fr": "Température",
+    "it": "Temperatura",
+    "sv": "Temperatur",
+    "no": "Temperatur",
+    "es": "Temperatura",
+    "da": "Temperatur",
+    "ru": "Температура",
+    "pl": "Temperatura",
+    "ko": "온도",
+    "ar": "درجة الحرارة"
+  },
+  "settings": [
+    {
+      "id": "device",
+      "type": "autocomplete",
+      "title": {
+        "en": "Birdie Pro",
+        "nl": "Birdie Pro",
+        "de": "Birdie Pro",
+        "fr": "Birdie Pro",
+        "it": "Birdie Pro",
+        "sv": "Birdie Pro",
+        "no": "Birdie Pro",
+        "es": "Birdie Pro",
+        "da": "Birdie Pro",
+        "ru": "Birdie Pro",
+        "pl": "Birdie Pro",
+        "ko": "Birdie Pro",
+        "ar": "Birdie Pro"
+      }
+    }
+  ],
+  "height": 182,
+  "transparent": true,
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/"
+    }
+  }
+}
