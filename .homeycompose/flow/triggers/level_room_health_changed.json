@@ -1,0 +1,133 @@
+{
+  "id": "level_room_health_changed",
+  "title": {
+    "en": "The room health status changed to",
+    "nl": "De status van de kamergezondheid is veranderd naar",
+    "de": "Der Raumgesundheit-Status hat gewechselt auf",
+    "fr": "L'état de santé de la pièce est passé à",
+    "it": "Lo stato di salute della stanza è passato a",
+    "sv": "Rumshälsostatusen ändrades till",
+    "no": "Romhelsestatusen ble endret til",
+    "es": "El estado de salud de la habitación ha cambiado a",
+    "da": "Rumsundhedsstatussen blev ændret til",
+    "ru": "Статус здоровья помещения изменился на",
+    "pl": "Stan zdrowia pomieszczenia zmienił się na",
+    "ko": "방 건강 상태가 (으)로 변경되면",
+    "ar": "تغيّرت حالة صحة الغرفة إلى"
+  },
+  "titleFormatted": {
+    "en": "The room health status changed to [[level]]",
+    "nl": "De status van de kamergezondheid is veranderd naar [[level]]",
+    "de": "Der Raumgesundheit-Status hat gewechselt auf [[level]]",
+    "fr": "L'état de santé de la pièce est passé à [[level]]",
+    "it": "Lo stato di salute della stanza è passato a [[level]]",
+    "sv": "Rumshälsostatusen ändrades till [[level]]",
+    "no": "Romhelsestatusen ble endret til [[level]]",
+    "es": "El estado de salud de la habitación ha cambiado a [[level]]",
+    "da": "Rumsundhedsstatussen blev ændret til [[level]]",
+    "ru": "Статус здоровья помещения изменился на [[level]]",
+    "pl": "Stan zdrowia pomieszczenia zmienił się na [[level]]",
+    "ko": "방 건강 상태가 [[level]](으)로 변경되면",
+    "ar": "تغيّرت حالة صحة الغرفة إلى [[level]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-pro&capabilities=level_room_health"
+    },
+    {
+      "type": "dropdown",
+      "name": "level",
+      "title": {
+        "en": "Room Health Status",
+        "nl": "Status kamergezondheid",
+        "de": "Raumgesundheit-Status",
+        "fr": "État de santé de la pièce",
+        "it": "Stato salute della stanza",
+        "sv": "Rumshälsostatus",
+        "no": "Romhelsestatus",
+        "es": "Estado de salud de la habitación",
+        "da": "Rumsundhedsstatus",
+        "ru": "Статус здоровья помещения",
+        "pl": "Stan zdrowia pomieszczenia",
+        "ko": "방 건강 상태",
+        "ar": "حالة صحة الغرفة"
+      },
+      "values": [
+        {
+          "id": "excellent",
+          "label": {
+            "en": "Excellent!",
+            "nl": "Uitstekend!",
+            "de": "Ausgezeichnet!",
+            "fr": "Excellent !",
+            "it": "Eccellente!",
+            "sv": "Utmärkt!",
+            "no": "Utmerket!",
+            "es": "¡Excelente!",
+            "da": "Fremragende!",
+            "ru": "Отлично!",
+            "pl": "Doskonale!",
+            "ko": "훌륭해요!",
+            "ar": "ممتاز!"
+          }
+        },
+        {
+          "id": "pretty_good",
+          "label": {
+            "en": "Pretty good",
+            "nl": "Best goed",
+            "de": "Ziemlich gut",
+            "fr": "Plutôt bien",
+            "it": "Abbastanza buono",
+            "sv": "Ganska bra",
+            "no": "Ganske bra",
+            "es": "Bastante bien",
+            "da": "Ret godt",
+            "ru": "Довольно хорошо",
+            "pl": "Całkiem dobrze",
+            "ko": "꽤 좋아요",
+            "ar": "جيد إلى حد ما"
+          }
+        },
+        {
+          "id": "not_great",
+          "label": {
+            "en": "Not great",
+            "nl": "Niet geweldig",
+            "de": "Nicht so gut",
+            "fr": "Pas terrible",
+            "it": "Non un granché",
+            "sv": "Inte så bra",
+            "no": "Ikke så bra",
+            "es": "No muy bien",
+            "da": "Ikke så godt",
+            "ru": "Не очень",
+            "pl": "Nie najlepiej",
+            "ko": "별로예요",
+            "ar": "ليس جيدًا"
+          }
+        },
+        {
+          "id": "act_now",
+          "label": {
+            "en": "Act now",
+            "nl": "Kom in actie",
+            "de": "Jetzt handeln",
+            "fr": "Agissez maintenant",
+            "it": "Agisci ora",
+            "sv": "Agera nu",
+            "no": "Gjør noe nå",
+            "es": "Actúa ya",
+            "da": "Gør noget nu",
+            "ru": "Действуйте сейчас",
+            "pl": "Działaj teraz",
+            "ko": "지금 조치하세요",
+            "ar": "تصرّف الآن"
+          }
+        }
+      ]
+    }
+  ]
+}

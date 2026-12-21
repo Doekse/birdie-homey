@@ -55,11 +55,5 @@
       "repair": "기기 복구",
       "repair_hint": "IP 주소 또는 로컬 키"
     }
-  },
-  "room_health": {
-    "excellent": "훌륭해요!",
-    "pretty_good": "꽤 좋아요",
-    "not_great": "별로예요",
-    "act_now": "지금 조치하세요"
   }
 }

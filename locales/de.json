@@ -55,11 +55,5 @@
       "repair": "Gerät reparieren",
       "repair_hint": "IP-Adresse oder lokaler Schlüssel"
     }
-  },
-  "room_health": {
-    "excellent": "Ausgezeichnet!",
-    "pretty_good": "Ziemlich gut",
-    "not_great": "Nicht so gut",
-    "act_now": "Jetzt handeln"
   }
 }

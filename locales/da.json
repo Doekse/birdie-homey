@@ -55,11 +55,5 @@
       "repair": "Reparer enhed",
       "repair_hint": "IP-adresse eller lokal nøgle"
     }
-  },
-  "room_health": {
-    "excellent": "Fremragende!",
-    "pretty_good": "Ret godt",
-    "not_great": "Ikke så godt",
-    "act_now": "Gør noget nu"
   }
 }

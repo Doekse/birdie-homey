@@ -55,11 +55,5 @@
       "repair": "Ripara dispositivo",
       "repair_hint": "Indirizzo IP o chiave locale"
     }
-  },
-  "room_health": {
-    "excellent": "Eccellente!",
-    "pretty_good": "Abbastanza buono",
-    "not_great": "Non un granché",
-    "act_now": "Agisci ora"
   }
 }

@@ -55,11 +55,5 @@
       "repair": "Repair device",
       "repair_hint": "IP address or local key"
     }
-  },
-  "room_health": {
-    "excellent": "Excellent!",
-    "pretty_good": "Pretty good",
-    "not_great": "Not great",
-    "act_now": "Act now"
   }
 }

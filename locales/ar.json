@@ -55,11 +55,5 @@
       "repair": "إصلاح الجهاز",
       "repair_hint": "عنوان IP أو المفتاح المحلي"
     }
-  },
-  "room_health": {
-    "excellent": "ممتاز!",
-    "pretty_good": "جيد إلى حد ما",
-    "not_great": "ليس جيدًا",
-    "act_now": "تصرّف الآن"
   }
 }

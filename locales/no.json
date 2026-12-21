@@ -55,11 +55,5 @@
       "repair": "Reparer enhet",
       "repair_hint": "IP-adresse eller lokal nøkkel"
     }
-  },
-  "room_health": {
-    "excellent": "Utmerket!",
-    "pretty_good": "Ganske bra",
-    "not_great": "Ikke så bra",
-    "act_now": "Gjør noe nå"
   }
 }

@@ -1,0 +1,96 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Room Health Status",
+    "nl": "Status kamergezondheid",
+    "de": "Raumgesundheit-Status",
+    "fr": "État de santé de la pièce",
+    "it": "Stato salute della stanza",
+    "sv": "Rumshälsostatus",
+    "no": "Romhelsestatus",
+    "es": "Estado de salud de la habitación",
+    "da": "Rumsundhedsstatus",
+    "ru": "Статус здоровья помещения",
+    "pl": "Stan zdrowia pomieszczenia",
+    "ko": "방 건강 상태",
+    "ar": "حالة صحة الغرفة"
+  },
+  "values": [
+    {
+      "id": "excellent",
+      "title": {
+        "en": "Excellent!",
+        "nl": "Uitstekend!",
+        "de": "Ausgezeichnet!",
+        "fr": "Excellent !",
+        "it": "Eccellente!",
+        "sv": "Utmärkt!",
+        "no": "Utmerket!",
+        "es": "¡Excelente!",
+        "da": "Fremragende!",
+        "ru": "Отлично!",
+        "pl": "Doskonale!",
+        "ko": "훌륭해요!",
+        "ar": "ممتاز!"
+      }
+    },
+    {
+      "id": "pretty_good",
+      "title": {
+        "en": "Pretty good",
+        "nl": "Best goed",
+        "de": "Ziemlich gut",
+        "fr": "Plutôt bien",
+        "it": "Abbastanza buono",
+        "sv": "Ganska bra",
+        "no": "Ganske bra",
+        "es": "Bastante bien",
+        "da": "Ret godt",
+        "ru": "Довольно хорошо",
+        "pl": "Całkiem dobrze",
+        "ko": "꽤 좋아요",
+        "ar": "جيد إلى حد ما"
+      }
+    },
+    {
+      "id": "not_great",
+      "title": {
+        "en": "Not great",
+        "nl": "Niet geweldig",
+        "de": "Nicht so gut",
+        "fr": "Pas terrible",
+        "it": "Non un granché",
+        "sv": "Inte så bra",
+        "no": "Ikke så bra",
+        "es": "No muy bien",
+        "da": "Ikke så godt",
+        "ru": "Не очень",
+        "pl": "Nie najlepiej",
+        "ko": "별로예요",
+        "ar": "ليس جيدًا"
+      }
+    },
+    {
+      "id": "act_now",
+      "title": {
+        "en": "Act now",
+        "nl": "Kom in actie",
+        "de": "Jetzt handeln",
+        "fr": "Agissez maintenant",
+        "it": "Agisci ora",
+        "sv": "Agera nu",
+        "no": "Gjør noe nå",
+        "es": "Actúa ya",
+        "da": "Gør noget nu",
+        "ru": "Действуйте сейчас",
+        "pl": "Działaj teraz",
+        "ko": "지금 조치하세요",
+        "ar": "تصرّف الآن"
+      }
+    }
+  ],
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_room_health.svg"
+}

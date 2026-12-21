@@ -55,11 +55,5 @@
       "repair": "Apparaat repareren",
       "repair_hint": "IP-adres of lokale sleutel"
     }
-  },
-  "room_health": {
-    "excellent": "Uitstekend!",
-    "pretty_good": "Best goed",
-    "not_great": "Niet geweldig",
-    "act_now": "Kom in actie"
   }
 }
