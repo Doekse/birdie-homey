@@ -1,6 +1,6 @@
 {
   "id": "design.birdie",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": ">=12.4.0",
   "sdk": 3,
   "brandColor": "#EEBE0A",
@@ -10,10 +10,34 @@
     "cloud"
   ],
   "name": {
-    "en": "Birdie"
+    "en": "Birdie",
+    "nl": "Birdie",
+    "de": "Birdie",
+    "fr": "Birdie",
+    "it": "Birdie",
+    "sv": "Birdie",
+    "no": "Birdie",
+    "es": "Birdie",
+    "da": "Birdie",
+    "ru": "Birdie",
+    "pl": "Birdie",
+    "ko": "Birdie",
+    "ar": "Birdie"
   },
   "description": {
-    "en": "Get a Healthier Indoor Climate"
+    "en": "Get a Healthier Indoor Climate",
+    "nl": "Een gezonder binnenklimaat",
+    "de": "Für ein gesünderes Raumklima",
+    "fr": "Un climat intérieur plus sain",
+    "it": "Un clima domestico più sano",
+    "sv": "Få ett hälsosammare inomhusklimat",
+    "no": "Få et sunnere innemiljø",
+    "es": "Un clima interior más saludable",
+    "da": "Få et sundere indeklima",
+    "ru": "Здоровый микроклимат в вашем доме",
+    "pl": "Zdrowszy klimat w pomieszczeniach",
+    "ko": "더 건강한 실내 환경을 만나보세요",
+    "ar": "احصل على مناخ داخلي أكثر صحة"
   },
   "category": [
     "climate"
@@ -42,7 +66,7 @@
         "name": "Bas van der Ploeg (icons)"
       }
     ]
-  },    
+  },
   "source": "https://github.com/Doekse/birdie-homey",
   "support": "mailto:abe.haverkamp+birdie@homey.app",
   "homeyCommunityTopicId": 155697

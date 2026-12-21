@@ -1,6 +1,18 @@
 {
   "name": {
-    "en": "Birdie Pro"
+    "en": "Birdie Pro",
+    "nl": "Birdie Pro",
+    "de": "Birdie Pro",
+    "fr": "Birdie Pro",
+    "it": "Birdie Pro",
+    "sv": "Birdie Pro",
+    "no": "Birdie Pro",
+    "es": "Birdie Pro",
+    "da": "Birdie Pro",
+    "ru": "Birdie Pro",
+    "pl": "Birdie Pro",
+    "ko": "Birdie Pro",
+    "ar": "Birdie Pro"
   },
   "class": "sensor",
   "capabilities": [
