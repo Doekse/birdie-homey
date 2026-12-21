@@ -12,7 +12,7 @@
     "measure_mold_risk",
     "alarm_mold_risk",
     "level_room_health",
-    "measure_room_health"
+    "alarm_room_health"
   ],
   "platforms": [
     "local",

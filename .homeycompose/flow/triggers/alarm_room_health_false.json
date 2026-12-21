@@ -1,0 +1,40 @@
+{
+  "id": "alarm_room_health_false",
+  "title": {
+    "en": "The room health alarm turned off",
+    "nl": "Het binnenklimaatalarm ging uit",
+    "de": "Der Raumgesundheitsalarm wurde ausgeschaltet",
+    "fr": "L'alarme santé de la pièce s'est désactivée",
+    "it": "L'allarme salute della stanza si è disattivato",
+    "sv": "Rumshälsalarmet inaktiverades",
+    "no": "Romhelsealarmen ble slått av",
+    "es": "La alarma de salud de la habitación se desactivó",
+    "da": "Rumsundhedsalarmen blev slukket",
+    "ru": "Сигнал здоровья помещения выключился",
+    "pl": "Alarm zdrowia pomieszczenia został wyłączony",
+    "ko": "방 건강 알람이 꺼짐",
+    "ar": "تم إيقاف إنذار صحة الغرفة"
+  },
+  "titleFormatted": {
+    "en": "The room health alarm turned off",
+    "nl": "Het binnenklimaatalarm ging uit",
+    "de": "Der Raumgesundheitsalarm wurde ausgeschaltet",
+    "fr": "L'alarme santé de la pièce s'est désactivée",
+    "it": "L'allarme salute della stanza si è disattivato",
+    "sv": "Rumshälsalarmet inaktiverades",
+    "no": "Romhelsealarmen ble slått av",
+    "es": "La alarma de salud de la habitación se desactivó",
+    "da": "Rumsundhedsalarmen blev slukket",
+    "ru": "Сигнал здоровья помещения выключился",
+    "pl": "Alarm zdrowia pomieszczenia został wyłączony",
+    "ko": "방 건강 알람이 꺼짐",
+    "ar": "تم إيقاف إنذار صحة الغرفة"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-pro&capabilities=alarm_room_health"
+    }
+  ]
+}

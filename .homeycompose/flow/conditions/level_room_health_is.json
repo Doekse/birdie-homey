@@ -2,7 +2,7 @@
   "id": "level_room_health_is",
   "title": {
     "en": "The room health status !{{is|is not}}",
-    "nl": "De status van de kamergezondheid !{{is|is niet}}",
+    "nl": "De status van het binnenklimaat !{{is|is niet}}",
     "de": "Der Raumgesundheit-Status !{{ist|ist nicht}}",
     "fr": "L'état de santé de la pièce !{{est|n'est pas}}",
     "it": "Lo stato di salute della stanza !{{è|non è}}",
@@ -17,7 +17,7 @@
   },
   "titleFormatted": {
     "en": "The room health status !{{is|is not}} [[level]]",
-    "nl": "De status van de kamergezondheid !{{is|is niet}} [[level]]",
+    "nl": "De status van het binnenklimaat !{{is|is niet}} [[level]]",
     "de": "Der Raumgesundheit-Status !{{ist|ist nicht}} [[level]]",
     "fr": "L'état de santé de la pièce !{{est|n'est pas}} [[level]]",
     "it": "Lo stato di salute della stanza !{{è|non è}} [[level]]",
@@ -41,7 +41,7 @@
       "name": "level",
       "title": {
         "en": "Room Health Status",
-        "nl": "Status kamergezondheid",
+        "nl": "Status binnenklimaat",
         "de": "Raumgesundheit-Status",
         "fr": "État de santé de la pièce",
         "it": "Stato salute della stanza",

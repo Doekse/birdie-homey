@@ -1,0 +1,40 @@
+{
+  "id": "alarm_room_health",
+  "title": {
+    "en": "The room health alarm !{{is on|is off}}",
+    "nl": "Het binnenklimaatalarm !{{staat aan|staat uit}}",
+    "de": "Der Raumgesundheitsalarm !{{ist ein|ist aus}}",
+    "fr": "L'alarme santé de la pièce !{{est activée|est désactivée}}",
+    "it": "L'allarme salute della stanza !{{è attivo|è disattivo}}",
+    "sv": "Rumshälsalarmet !{{är på|är av}}",
+    "no": "Romhelsealarmen !{{er på|er av}}",
+    "es": "La alarma de salud de la habitación !{{está activada|está desactivada}}",
+    "da": "Rumsundhedsalarmen !{{er tændt|er slukket}}",
+    "ru": "Сигнал здоровья помещения !{{включён|выключен}}",
+    "pl": "Alarm zdrowia pomieszczenia !{{jest włączony|jest wyłączony}}",
+    "ko": "방 건강 알람이 !{{켜져 있음|꺼져 있음}}",
+    "ar": "إنذار صحة الغرفة !{{مُشغّل|مُوقَف}}"
+  },
+  "titleFormatted": {
+    "en": "The room health alarm !{{is on|is off}}",
+    "nl": "Het binnenklimaatalarm !{{staat aan|staat uit}}",
+    "de": "Der Raumgesundheitsalarm !{{ist ein|ist aus}}",
+    "fr": "L'alarme santé de la pièce !{{est activée|est désactivée}}",
+    "it": "L'allarme salute della stanza !{{è attivo|è disattivo}}",
+    "sv": "Rumshälsalarmet !{{är på|är av}}",
+    "no": "Romhelsealarmen !{{er på|er av}}",
+    "es": "La alarma de salud de la habitación !{{está activada|está desactivada}}",
+    "da": "Rumsundhedsalarmen !{{er tændt|er slukket}}",
+    "ru": "Сигнал здоровья помещения !{{включён|выключен}}",
+    "pl": "Alarm zdrowia pomieszczenia !{{jest włączony|jest wyłączony}}",
+    "ko": "방 건강 알람이 !{{켜져 있음|꺼져 있음}}",
+    "ar": "إنذار صحة الغرفة !{{مُشغّل|مُوقَف}}"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-pro&capabilities=alarm_room_health"
+    }
+  ]
+}

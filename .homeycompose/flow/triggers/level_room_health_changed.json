@@ -2,7 +2,7 @@
   "id": "level_room_health_changed",
   "title": {
     "en": "The room health status changed to",
-    "nl": "De status van de kamergezondheid is veranderd naar",
+    "nl": "De status van het binnenklimaat is veranderd naar",
     "de": "Der Raumgesundheit-Status hat gewechselt auf",
     "fr": "L'état de santé de la pièce est passé à",
     "it": "Lo stato di salute della stanza è passato a",
@@ -17,7 +17,7 @@
   },
   "titleFormatted": {
     "en": "The room health status changed to [[level]]",
-    "nl": "De status van de kamergezondheid is veranderd naar [[level]]",
+    "nl": "De status van het binnenklimaat is veranderd naar [[level]]",
     "de": "Der Raumgesundheit-Status hat gewechselt auf [[level]]",
     "fr": "L'état de santé de la pièce est passé à [[level]]",
     "it": "Lo stato di salute della stanza è passato a [[level]]",
@@ -41,7 +41,7 @@
       "name": "level",
       "title": {
         "en": "Room Health Status",
-        "nl": "Status kamergezondheid",
+        "nl": "Status binnenklimaat",
         "de": "Raumgesundheit-Status",
         "fr": "État de santé de la pièce",
         "it": "Stato salute della stanza",

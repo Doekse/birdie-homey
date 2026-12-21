@@ -2,7 +2,7 @@
   "type": "enum",
   "title": {
     "en": "Room Health Status",
-    "nl": "Status kamergezondheid",
+    "nl": "Status binnenklimaat",
     "de": "Raumgesundheit-Status",
     "fr": "État de santé de la pièce",
     "it": "Stato salute della stanza",
@@ -17,21 +17,39 @@
   },
   "values": [
     {
+      "id": "calculating",
+      "title": {
+        "en": "Calculating…",
+        "nl": "Berekenen…",
+        "de": "Berechnung…",
+        "fr": "Calcul en cours…",
+        "it": "Calcolo in corso…",
+        "sv": "Beräknar…",
+        "no": "Beregner…",
+        "es": "Calculando…",
+        "da": "Beregner…",
+        "ru": "Расчёт…",
+        "pl": "Obliczanie…",
+        "ko": "계산 중…",
+        "ar": "جارٍ الحساب…"
+      }
+    },
+    {
       "id": "excellent",
       "title": {
-        "en": "Excellent!",
-        "nl": "Uitstekend!",
-        "de": "Ausgezeichnet!",
-        "fr": "Excellent !",
-        "it": "Eccellente!",
-        "sv": "Utmärkt!",
-        "no": "Utmerket!",
-        "es": "¡Excelente!",
-        "da": "Fremragende!",
-        "ru": "Отлично!",
-        "pl": "Doskonale!",
-        "ko": "훌륭해요!",
-        "ar": "ممتاز!"
+        "en": "Excellent",
+        "nl": "Uitstekend",
+        "de": "Ausgezeichnet",
+        "fr": "Excellent",
+        "it": "Eccellente",
+        "sv": "Utmärkt",
+        "no": "Utmerket",
+        "es": "Excelente",
+        "da": "Fremragende",
+        "ru": "Отлично",
+        "pl": "Doskonale",
+        "ko": "훌륭해요",
+        "ar": "ممتاز"
       }
     },
     {
@@ -92,5 +110,5 @@
   "getable": true,
   "setable": false,
   "uiComponent": "sensor",
-  "icon": "/assets/capabilities/measure_room_health.svg"
+  "icon": "/assets/capabilities/level_room_health.svg"
 }

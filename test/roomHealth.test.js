@@ -4,7 +4,7 @@ const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 
 const {
-  LABEL_IDS, subScoresFor, scoreForReading, labelFor, roomHealthAt,
+  LABEL_IDS, subScoresFor, scoreForReading, labelFor, roomHealthAt, isRoomHealthAlarmActive,
 } = require('../lib/BLE/roomHealth');
 
 const NOW = Date.UTC(2026, 9, 28, 12, 0, 0);
@@ -103,5 +103,18 @@ describe('room health over 7 days (same cases as the Birdie app)', () => {
   it('ignores readings older than 7 days', () => {
     const data = [...samples(20, 7.01, SCORE_50), ...samples(7, 0, SCORE_90)];
     assert.deepEqual(roomHealthAt(data, NOW), { score: 90, labelId: LABEL_IDS.EXCELLENT });
+  });
+});
+
+describe('isRoomHealthAlarmActive', () => {
+  it('is active at the threshold status or worse', () => {
+    assert.equal(isRoomHealthAlarmActive(LABEL_IDS.NOT_GREAT, LABEL_IDS.NOT_GREAT), true);
+    assert.equal(isRoomHealthAlarmActive(LABEL_IDS.ACT_NOW, LABEL_IDS.PRETTY_GOOD), true);
+    assert.equal(isRoomHealthAlarmActive(LABEL_IDS.PRETTY_GOOD, LABEL_IDS.NOT_GREAT), false);
+  });
+
+  it('is inactive while calculating or for an unknown threshold', () => {
+    assert.equal(isRoomHealthAlarmActive('calculating', LABEL_IDS.PRETTY_GOOD), false);
+    assert.equal(isRoomHealthAlarmActive(LABEL_IDS.ACT_NOW, 'high'), false);
   });
 });
