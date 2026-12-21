@@ -11,6 +11,7 @@ const {
   decodeBatteryLevel,
   decodeCo2Threshold,
   decodeCoolDownPeriod,
+  decodeVersion,
   encodeCo2Threshold,
   encodeCoolDownPeriod,
   encodeCurrentTime,
@@ -107,6 +108,17 @@ describe('configuration values', () => {
 
   it('returns null when a cool-down payload is empty', () => {
     assert.equal(decodeCoolDownPeriod(Buffer.alloc(0)), null);
+  });
+});
+
+describe('decodeVersion', () => {
+  it('formats major.minor.patch', () => {
+    assert.equal(decodeVersion(Buffer.from([1, 2, 3])), '1.2.3');
+  });
+
+  it('returns null for a short or missing payload', () => {
+    assert.equal(decodeVersion(Buffer.from([1, 2])), null);
+    assert.equal(decodeVersion(null), null);
   });
 });
 

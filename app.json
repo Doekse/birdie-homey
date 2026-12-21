@@ -50,6 +50,166 @@
   "flow": {
     "triggers": [
       {
+        "id": "alarm_filter_contact_false",
+        "title": {
+          "en": "The filter cover closed",
+          "nl": "Het filterdeksel is gesloten",
+          "de": "Die Filterabdeckung wurde geschlossen",
+          "fr": "Le couvercle du filtre s'est fermé",
+          "it": "Il coperchio del filtro si è chiuso",
+          "sv": "Filterlocket stängdes",
+          "no": "Filterdekselet ble lukket",
+          "es": "La tapa del filtro se ha cerrado",
+          "da": "Filterdækslet blev lukket",
+          "ru": "Крышка фильтра закрылась",
+          "pl": "Pokrywa filtra została zamknięta",
+          "ko": "필터 커버가 닫힘",
+          "ar": "أُغلق غطاء الفلتر"
+        },
+        "titleFormatted": {
+          "en": "The filter cover closed",
+          "nl": "Het filterdeksel is gesloten",
+          "de": "Die Filterabdeckung wurde geschlossen",
+          "fr": "Le couvercle du filtre s'est fermé",
+          "it": "Il coperchio del filtro si è chiuso",
+          "sv": "Filterlocket stängdes",
+          "no": "Filterdekselet ble lukket",
+          "es": "La tapa del filtro se ha cerrado",
+          "da": "Filterdækslet blev lukket",
+          "ru": "Крышка фильтра закрылась",
+          "pl": "Pokrywa filtra została zamknięta",
+          "ko": "필터 커버가 닫힘",
+          "ar": "أُغلق غطاء الفلتر"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=alarm_filter_contact"
+          }
+        ]
+      },
+      {
+        "id": "alarm_filter_contact_true",
+        "title": {
+          "en": "The filter cover opened",
+          "nl": "Het filterdeksel is geopend",
+          "de": "Die Filterabdeckung wurde geöffnet",
+          "fr": "Le couvercle du filtre s'est ouvert",
+          "it": "Il coperchio del filtro si è aperto",
+          "sv": "Filterlocket öppnades",
+          "no": "Filterdekselet ble åpnet",
+          "es": "La tapa del filtro se ha abierto",
+          "da": "Filterdækslet blev åbnet",
+          "ru": "Крышка фильтра открылась",
+          "pl": "Pokrywa filtra została otwarta",
+          "ko": "필터 커버가 열림",
+          "ar": "فُتح غطاء الفلتر"
+        },
+        "titleFormatted": {
+          "en": "The filter cover opened",
+          "nl": "Het filterdeksel is geopend",
+          "de": "Die Filterabdeckung wurde geöffnet",
+          "fr": "Le couvercle du filtre s'est ouvert",
+          "it": "Il coperchio del filtro si è aperto",
+          "sv": "Filterlocket öppnades",
+          "no": "Filterdekselet ble åpnet",
+          "es": "La tapa del filtro se ha abierto",
+          "da": "Filterdækslet blev åbnet",
+          "ru": "Крышка фильтра открылась",
+          "pl": "Pokrywa filtra została otwarta",
+          "ko": "필터 커버가 열림",
+          "ar": "فُتح غطاء الفلتر"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=alarm_filter_contact"
+          }
+        ]
+      },
+      {
+        "id": "alarm_filter_replacement_false",
+        "title": {
+          "en": "The filter status is normal",
+          "nl": "De filterstatus is normaal",
+          "de": "Der Filterstatus ist normal",
+          "fr": "L'état du filtre est normal",
+          "it": "Lo stato del filtro è normale",
+          "sv": "Filterstatusen är normal",
+          "no": "Filterstatusen er normal",
+          "es": "El estado del filtro es normal",
+          "da": "Filterstatussen er normal",
+          "ru": "Состояние фильтра в норме",
+          "pl": "Stan filtra jest normalny",
+          "ko": "필터 상태가 정상임",
+          "ar": "حالة الفلتر طبيعية"
+        },
+        "titleFormatted": {
+          "en": "The filter status is normal",
+          "nl": "De filterstatus is normaal",
+          "de": "Der Filterstatus ist normal",
+          "fr": "L'état du filtre est normal",
+          "it": "Lo stato del filtro è normale",
+          "sv": "Filterstatusen är normal",
+          "no": "Filterstatusen er normal",
+          "es": "El estado del filtro es normal",
+          "da": "Filterstatussen er normal",
+          "ru": "Состояние фильтра в норме",
+          "pl": "Stan filtra jest normalny",
+          "ko": "필터 상태가 정상임",
+          "ar": "حالة الفلتر طبيعية"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=alarm_filter_replacement"
+          }
+        ]
+      },
+      {
+        "id": "alarm_filter_replacement_true",
+        "title": {
+          "en": "The filter needs replacement",
+          "nl": "Het filter moet vervangen worden",
+          "de": "Der Filter muss ausgetauscht werden",
+          "fr": "Le filtre doit être remplacé",
+          "it": "Il filtro deve essere sostituito",
+          "sv": "Filtret behöver bytas",
+          "no": "Filteret må byttes",
+          "es": "Hay que cambiar el filtro",
+          "da": "Filteret skal udskiftes",
+          "ru": "Фильтр нужно заменить",
+          "pl": "Filtr wymaga wymiany",
+          "ko": "필터를 교체해야 함",
+          "ar": "يجب استبدال الفلتر"
+        },
+        "titleFormatted": {
+          "en": "The filter needs replacement",
+          "nl": "Het filter moet vervangen worden",
+          "de": "Der Filter muss ausgetauscht werden",
+          "fr": "Le filtre doit être remplacé",
+          "it": "Il filtro deve essere sostituito",
+          "sv": "Filtret behöver bytas",
+          "no": "Filteret må byttes",
+          "es": "Hay que cambiar el filtro",
+          "da": "Filteret skal udskiftes",
+          "ru": "Фильтр нужно заменить",
+          "pl": "Filtr wymaga wymiany",
+          "ko": "필터를 교체해야 함",
+          "ar": "يجب استبدال الفلتر"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=alarm_filter_replacement"
+          }
+        ]
+      },
+      {
         "id": "alarm_mold_risk_false",
         "title": {
           "en": "The mold risk alarm turned off",
@@ -126,6 +286,68 @@
             "type": "device",
             "name": "device",
             "filter": "driver_id=birdie-pro&capabilities=alarm_mold_risk"
+          }
+        ]
+      },
+      {
+        "id": "measure_hepa_filter_time_changed",
+        "title": {
+          "en": "The filter time left changed",
+          "nl": "De resterende filtertijd is veranderd",
+          "de": "Die Filter-Restzeit hat sich geändert",
+          "fr": "Le temps restant du filtre a changé",
+          "it": "Il tempo rimanente del filtro è cambiato",
+          "sv": "Den återstående filtertiden har ändrats",
+          "no": "Den gjenværende filtertiden er endret",
+          "es": "El tiempo restante del filtro ha cambiado",
+          "da": "Den resterende filtertid er ændret",
+          "ru": "Время до замены фильтра изменилось",
+          "pl": "Pozostały czas filtra uległ zmianie",
+          "ko": "필터 남은 시간이 변경됨",
+          "ar": "تغيّر الوقت المتبقي للفلتر"
+        },
+        "titleFormatted": {
+          "en": "The filter time left changed",
+          "nl": "De resterende filtertijd is veranderd",
+          "de": "Die Filter-Restzeit hat sich geändert",
+          "fr": "Le temps restant du filtre a changé",
+          "it": "Il tempo rimanente del filtro è cambiato",
+          "sv": "Den återstående filtertiden har ändrats",
+          "no": "Den gjenværende filtertiden er endret",
+          "es": "El tiempo restante del filtro ha cambiado",
+          "da": "Den resterende filtertid er ændret",
+          "ru": "Время до замены фильтра изменилось",
+          "pl": "Pozostały czas filtra uległ zmianie",
+          "ko": "필터 남은 시간이 변경됨",
+          "ar": "تغيّر الوقت المتبقي للفلتر"
+        },
+        "tokens": [
+          {
+            "name": "measure_hepa_filter_time",
+            "type": "number",
+            "title": {
+              "en": "Filter time left",
+              "nl": "Resterende filtertijd",
+              "de": "Filter-Restzeit",
+              "fr": "Temps restant du filtre",
+              "it": "Tempo rimanente del filtro",
+              "sv": "Återstående filtertid",
+              "no": "Gjenværende filtertid",
+              "es": "Tiempo restante del filtro",
+              "da": "Resterende filtertid",
+              "ru": "Время до замены фильтра",
+              "pl": "Pozostały czas filtra",
+              "ko": "필터 남은 시간",
+              "ar": "الوقت المتبقي للفلتر"
+            },
+            "example": 67
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=measure_hepa_filter_time"
           }
         ]
       },
@@ -315,6 +537,86 @@
     ],
     "conditions": [
       {
+        "id": "alarm_filter_contact",
+        "title": {
+          "en": "The filter cover is !{{open|closed}}",
+          "nl": "Het filterdeksel is !{{open|gesloten}}",
+          "de": "Die Filterabdeckung ist !{{offen|geschlossen}}",
+          "fr": "Le couvercle du filtre est !{{ouvert|fermé}}",
+          "it": "Il coperchio del filtro è !{{aperto|chiuso}}",
+          "sv": "Filterlocket är !{{öppet|stängt}}",
+          "no": "Filterdekselet er !{{åpent|lukket}}",
+          "es": "La tapa del filtro está !{{abierta|cerrada}}",
+          "da": "Filterdækslet er !{{åbent|lukket}}",
+          "ru": "Крышка фильтра !{{открыта|закрыта}}",
+          "pl": "Pokrywa filtra jest !{{otwarta|zamknięta}}",
+          "ko": "필터 커버가 !{{열림|닫힘}}",
+          "ar": "غطاء الفلتر !{{مفتوح|مغلق}}"
+        },
+        "titleFormatted": {
+          "en": "The filter cover is !{{open|closed}}",
+          "nl": "Het filterdeksel is !{{open|gesloten}}",
+          "de": "Die Filterabdeckung ist !{{offen|geschlossen}}",
+          "fr": "Le couvercle du filtre est !{{ouvert|fermé}}",
+          "it": "Il coperchio del filtro è !{{aperto|chiuso}}",
+          "sv": "Filterlocket är !{{öppet|stängt}}",
+          "no": "Filterdekselet er !{{åpent|lukket}}",
+          "es": "La tapa del filtro está !{{abierta|cerrada}}",
+          "da": "Filterdækslet er !{{åbent|lukket}}",
+          "ru": "Крышка фильтра !{{открыта|закрыта}}",
+          "pl": "Pokrywa filtra jest !{{otwarta|zamknięta}}",
+          "ko": "필터 커버가 !{{열림|닫힘}}",
+          "ar": "غطاء الفلتر !{{مفتوح|مغلق}}"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=alarm_filter_contact"
+          }
+        ]
+      },
+      {
+        "id": "alarm_filter_replacement",
+        "title": {
+          "en": "The filter !{{needs replacement|is normal}}",
+          "nl": "Het filter !{{moet vervangen worden|is normaal}}",
+          "de": "Der Filter !{{muss ausgetauscht werden|ist normal}}",
+          "fr": "Le filtre !{{doit être remplacé|est normal}}",
+          "it": "Il filtro !{{deve essere sostituito|è normale}}",
+          "sv": "Filtret !{{behöver bytas|är normalt}}",
+          "no": "Filteret !{{må byttes|er normalt}}",
+          "es": "El filtro !{{necesita un cambio|está normal}}",
+          "da": "Filteret !{{skal udskiftes|er normalt}}",
+          "ru": "Фильтр !{{нужно заменить|в норме}}",
+          "pl": "Filtr !{{wymaga wymiany|jest w normie}}",
+          "ko": "필터 !{{교체가 필요함|정상}}",
+          "ar": "الفلتر !{{يحتاج إلى استبدال|طبيعي}}"
+        },
+        "titleFormatted": {
+          "en": "The filter !{{needs replacement|is normal}}",
+          "nl": "Het filter !{{moet vervangen worden|is normaal}}",
+          "de": "Der Filter !{{muss ausgetauscht werden|ist normal}}",
+          "fr": "Le filtre !{{doit être remplacé|est normal}}",
+          "it": "Il filtro !{{deve essere sostituito|è normale}}",
+          "sv": "Filtret !{{behöver bytas|är normalt}}",
+          "no": "Filteret !{{må byttes|er normalt}}",
+          "es": "El filtro !{{necesita un cambio|está normal}}",
+          "da": "Filteret !{{skal udskiftes|er normalt}}",
+          "ru": "Фильтр !{{нужно заменить|в норме}}",
+          "pl": "Filtr !{{wymaga wymiany|jest w normie}}",
+          "ko": "필터 !{{교체가 필요함|정상}}",
+          "ar": "الفلتر !{{يحتاج إلى استبدال|طبيعي}}"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium&capabilities=alarm_filter_replacement"
+          }
+        ]
+      },
+      {
         "id": "alarm_mold_risk",
         "title": {
           "en": "The mold risk alarm !{{is on|is off}}",
@@ -487,9 +789,391 @@
           }
         ]
       }
+    ],
+    "actions": [
+      {
+        "id": "reset_filter",
+        "title": {
+          "en": "Reset the filter",
+          "nl": "Reset het filter",
+          "de": "Filter zurücksetzen",
+          "fr": "Réinitialiser le filtre",
+          "it": "Azzera il filtro",
+          "sv": "Återställ filtret",
+          "no": "Nullstill filteret",
+          "es": "Reiniciar el filtro",
+          "da": "Nulstil filteret",
+          "ru": "Сбросить фильтр",
+          "pl": "Resetuj filtr",
+          "ko": "필터 초기화",
+          "ar": "إعادة ضبط الفلتر"
+        },
+        "titleFormatted": {
+          "en": "Reset the filter",
+          "nl": "Reset het filter",
+          "de": "Filter zurücksetzen",
+          "fr": "Réinitialiser le filtre",
+          "it": "Azzera il filtro",
+          "sv": "Återställ filtret",
+          "no": "Nullstill filteret",
+          "es": "Reiniciar el filtro",
+          "da": "Nulstil filteret",
+          "ru": "Сбросить фильтр",
+          "pl": "Resetuj filtr",
+          "ko": "필터 초기화",
+          "ar": "إعادة ضبط الفلتر"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-podium"
+          }
+        ]
+      }
     ]
   },
   "drivers": [
+    {
+      "name": {
+        "en": "Birdie Podium",
+        "nl": "Birdie Podium",
+        "de": "Birdie Podium",
+        "fr": "Birdie Podium",
+        "it": "Birdie Podium",
+        "sv": "Birdie Podium",
+        "no": "Birdie Podium",
+        "es": "Birdie Podium",
+        "da": "Birdie Podium",
+        "ru": "Birdie Podium",
+        "pl": "Birdie Podium",
+        "ko": "Birdie Podium",
+        "ar": "Birdie Podium"
+      },
+      "class": "fan",
+      "capabilities": [
+        "onoff",
+        "fan_mode",
+        "fan_speed",
+        "measure_pm25",
+        "level_aqi",
+        "measure_hepa_filter",
+        "measure_hepa_filter_time",
+        "alarm_filter_replacement",
+        "alarm_filter_contact",
+        "alarm_problem",
+        "button.reset_filter"
+      ],
+      "capabilitiesOptions": {
+        "fan_mode": {
+          "values": [
+            {
+              "id": "auto",
+              "title": {
+                "en": "Auto",
+                "nl": "Automatisch",
+                "de": "Automatisch",
+                "fr": "Automatique",
+                "it": "Automatico",
+                "sv": "Auto",
+                "no": "Auto",
+                "es": "Automático",
+                "da": "Automatisk",
+                "ru": "Авто",
+                "pl": "Automatyczny",
+                "ko": "자동",
+                "ar": "تلقائي"
+              }
+            },
+            {
+              "id": "sleep",
+              "title": {
+                "en": "Sleep",
+                "nl": "Slaap",
+                "de": "Schlaf",
+                "fr": "Sommeil",
+                "it": "Notte",
+                "sv": "Sovläge",
+                "no": "Hvilemodus",
+                "es": "Sueño",
+                "da": "Søvn",
+                "ru": "Сон",
+                "pl": "Sen",
+                "ko": "수면",
+                "ar": "نوم"
+              }
+            },
+            {
+              "id": "manual",
+              "title": {
+                "en": "Manual",
+                "nl": "Handmatig",
+                "de": "Manuell",
+                "fr": "Manuel",
+                "it": "Manuale",
+                "sv": "Manuell",
+                "no": "Manuell",
+                "es": "Manual",
+                "da": "Manuel",
+                "ru": "Ручной",
+                "pl": "Ręczny",
+                "ko": "수동",
+                "ar": "يدوي"
+              }
+            }
+          ]
+        },
+        "fan_speed": {
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "decimals": 0,
+          "units": ""
+        },
+        "measure_pm25": {
+          "decimals": 0
+        },
+        "measure_hepa_filter": {
+          "decimals": 0,
+          "title": {
+            "en": "Filter Life",
+            "nl": "Filterlevensduur",
+            "de": "Filterlebensdauer",
+            "fr": "Durée de vie du filtre",
+            "it": "Durata del filtro",
+            "sv": "Filterlivslängd",
+            "no": "Filterlevetid",
+            "es": "Vida útil del filtro",
+            "da": "Filterlevetid",
+            "ru": "Ресурс фильтра",
+            "pl": "Żywotność filtra",
+            "ko": "필터 수명",
+            "ar": "عمر الفلتر"
+          }
+        },
+        "alarm_problem": {
+          "title": {
+            "en": "Fault Detected",
+            "nl": "Storing gedetecteerd",
+            "de": "Fehler erkannt",
+            "fr": "Défaut détecté",
+            "it": "Guasto rilevato",
+            "sv": "Fel upptäckt",
+            "no": "Feil oppdaget",
+            "es": "Fallo detectado",
+            "da": "Fejl registreret",
+            "ru": "Обнаружена неисправность",
+            "pl": "Wykryto usterkę",
+            "ko": "고장 감지됨",
+            "ar": "تم اكتشاف عطل"
+          }
+        },
+        "button.reset_filter": {
+          "maintenanceAction": true,
+          "title": {
+            "en": "Reset Filter",
+            "nl": "Filter resetten",
+            "de": "Filter zurücksetzen",
+            "fr": "Réinitialiser le filtre",
+            "it": "Azzera il filtro",
+            "sv": "Återställ filtret",
+            "no": "Nullstill filteret",
+            "es": "Reiniciar el filtro",
+            "da": "Nulstil filteret",
+            "ru": "Сбросить фильтр",
+            "pl": "Resetuj filtr",
+            "ko": "필터 초기화",
+            "ar": "إعادة ضبط الفلتر"
+          },
+          "desc": {
+            "en": "Reset the filter counter after you replace the filter.",
+            "nl": "Zet de filterteller terug nadat je het filter hebt vervangen.",
+            "de": "Setzt den Filterzähler zurück, nachdem du den Filter gewechselt hast.",
+            "fr": "Remet le compteur du filtre à zéro après avoir remplacé le filtre.",
+            "it": "Azzera il contatore del filtro dopo averlo sostituito.",
+            "sv": "Nollställer filterräknaren efter att du har bytt filtret.",
+            "no": "Nullstiller filtertelleren etter at du har byttet filteret.",
+            "es": "Reinicia el contador del filtro después de cambiarlo.",
+            "da": "Nulstiller filtertælleren, når du har skiftet filteret.",
+            "ru": "Сбрасывает счётчик фильтра после замены.",
+            "pl": "Zeruje licznik filtra po wymianie.",
+            "ko": "필터를 교체한 뒤 필터 카운터를 초기화합니다.",
+            "ar": "يعيد عداد الفلتر إلى الصفر بعد استبداله."
+          }
+        }
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "lan"
+      ],
+      "pair": [
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "options": {
+            "singular": true
+          },
+          "navigation": {
+            "next": "loading"
+          }
+        },
+        {
+          "id": "configure_manual"
+        },
+        {
+          "id": "loading",
+          "template": "loading"
+        },
+        {
+          "id": "add_device"
+        }
+      ],
+      "repair": [
+        {
+          "id": "maintenance",
+          "navigation": false
+        },
+        {
+          "id": "configure_manual",
+          "navigation": false
+        }
+      ],
+      "settings": [
+        {
+          "type": "group",
+          "label": {
+            "en": "Device Information",
+            "nl": "Apparaatinformatie",
+            "de": "Geräteinformationen",
+            "fr": "Informations sur l'appareil",
+            "it": "Informazioni dispositivo",
+            "sv": "Enhetsinformation",
+            "no": "Enhetsinformasjon",
+            "es": "Información del dispositivo",
+            "da": "Enhedsoplysninger",
+            "ru": "Информация об устройстве",
+            "pl": "Informacje o urządzeniu",
+            "ko": "기기 정보",
+            "ar": "معلومات الجهاز"
+          },
+          "children": [
+            {
+              "id": "deviceHwVersion",
+              "type": "label",
+              "label": {
+                "en": "Hardware version",
+                "nl": "Hardwareversie",
+                "de": "Hardwareversion",
+                "fr": "Version matérielle",
+                "it": "Versione hardware",
+                "sv": "Hårdvaruversion",
+                "no": "Maskinvareversjon",
+                "es": "Versión de hardware",
+                "da": "Hardwareversion",
+                "ru": "Версия оборудования",
+                "pl": "Wersja sprzętu",
+                "ko": "하드웨어 버전",
+                "ar": "إصدار الأجهزة"
+              },
+              "value": "-",
+              "hint": {
+                "en": "Hardware version reported by the Podium.",
+                "nl": "Hardwareversie zoals gerapporteerd door de Podium.",
+                "de": "Vom Podium gemeldete Hardwareversion.",
+                "fr": "Version matérielle signalée par le Podium.",
+                "it": "Versione hardware riportata da Podium.",
+                "sv": "Hårdvaruversion som rapporteras av Podium.",
+                "no": "Maskinvareversjon rapportert av Podium.",
+                "es": "Versión de hardware informada por Podium.",
+                "da": "Hardwareversion rapporteret af Podium.",
+                "ru": "Версия оборудования, сообщаемая Podium.",
+                "pl": "Wersja sprzętu zgłaszana przez Podium.",
+                "ko": "Podium가 보고하는 하드웨어 버전입니다.",
+                "ar": "إصدار الأجهزة الذي يبلغ عنه Podium."
+              }
+            },
+            {
+              "id": "deviceId",
+              "type": "label",
+              "label": {
+                "en": "Device ID",
+                "nl": "Apparaat-ID",
+                "de": "Geräte-ID",
+                "fr": "Identifiant de l’appareil",
+                "it": "ID dispositivo",
+                "sv": "Enhets-ID",
+                "no": "Enhets-ID",
+                "es": "ID del dispositivo",
+                "da": "Enheds-id",
+                "ru": "Идентификатор устройства",
+                "pl": "Identyfikator urządzenia",
+                "ko": "기기 ID",
+                "ar": "معرّف الجهاز"
+              },
+              "value": "-",
+              "hint": {
+                "en": "Device ID of the Podium, also shown in the Birdie app under Settings → Smart Home → This Podium.",
+                "nl": "Apparaat-ID van de Podium, ook te vinden in de Birdie-app onder Settings → Smart Home → This Podium.",
+                "de": "Geräte-ID des Podium, auch in der Birdie-App unter Settings → Smart Home → This Podium zu finden.",
+                "fr": "Identifiant de l’appareil du Podium, également affiché dans l’application Birdie, sous Settings → Smart Home → This Podium.",
+                "it": "ID dispositivo del Podium, visibile anche nell’app Birdie, in Settings → Smart Home → This Podium.",
+                "sv": "Podiums enhets-ID, som också visas i Birdie-appen under Settings → Smart Home → This Podium.",
+                "no": "Enhets-ID-en til Podium, som også vises i Birdie-appen under Settings → Smart Home → This Podium.",
+                "es": "ID del dispositivo del Podium, que también aparece en la app Birdie, en Settings → Smart Home → This Podium.",
+                "da": "Podiums enheds-id, som også vises i Birdie-appen under Settings → Smart Home → This Podium.",
+                "ru": "Идентификатор устройства Podium, также указан в приложении Birdie: Settings → Smart Home → This Podium.",
+                "pl": "Identyfikator urządzenia Podium, widoczny także w aplikacji Birdie, w Settings → Smart Home → This Podium.",
+                "ko": "Podium의 기기 ID로, Birdie 앱의 Settings → Smart Home → This Podium에서도 확인할 수 있습니다.",
+                "ar": "معرّف جهاز Podium، ويظهر أيضًا في تطبيق Birdie ضمن Settings → Smart Home → This Podium."
+              }
+            },
+            {
+              "id": "host",
+              "type": "label",
+              "label": {
+                "en": "IP address",
+                "nl": "IP-adres",
+                "de": "IP-Adresse",
+                "fr": "Adresse IP",
+                "it": "Indirizzo IP",
+                "sv": "IP-adress",
+                "no": "IP-adresse",
+                "es": "Dirección IP",
+                "da": "IP-adresse",
+                "ru": "IP-адрес",
+                "pl": "Adres IP",
+                "ko": "IP 주소",
+                "ar": "عنوان IP"
+              },
+              "value": "",
+              "hint": {
+                "en": "IP address of the Podium on your local network.",
+                "nl": "IP-adres van de Podium in je lokale netwerk.",
+                "de": "IP-Adresse des Podium in Ihrem lokalen Netzwerk.",
+                "fr": "Adresse IP du Podium sur votre réseau local.",
+                "it": "Indirizzo IP del Podium nella rete locale.",
+                "sv": "Podiums IP-adress i ditt lokala nätverk.",
+                "no": "IP-adressen til Podium i det lokale nettverket ditt.",
+                "es": "Dirección IP del Podium en tu red local.",
+                "da": "Podiums IP-adresse på dit lokale netværk.",
+                "ru": "IP-адрес Podium в вашей локальной сети.",
+                "pl": "Adres IP Podium w sieci lokalnej.",
+                "ko": "로컬 네트워크에서 Podium의 IP 주소입니다.",
+                "ar": "عنوان IP الخاص بـ Podium على شبكتك المحلية."
+              }
+            }
+          ]
+        }
+      ],
+      "images": {
+        "small": "/drivers/birdie-podium/assets/images/small.png",
+        "large": "/drivers/birdie-podium/assets/images/large.png",
+        "xlarge": "/drivers/birdie-podium/assets/images/xlarge.png"
+      },
+      "id": "birdie-podium"
+    },
     {
       "name": {
         "en": "Birdie Pro"
@@ -797,6 +1481,170 @@
     }
   ],
   "capabilities": {
+    "alarm_filter_contact": {
+      "type": "boolean",
+      "title": {
+        "en": "Filter Cover",
+        "nl": "Filterdeksel",
+        "de": "Filterabdeckung",
+        "fr": "Couvercle du filtre",
+        "it": "Coperchio del filtro",
+        "sv": "Filterlock",
+        "no": "Filterdeksel",
+        "es": "Tapa del filtro",
+        "da": "Filterdæksel",
+        "ru": "Крышка фильтра",
+        "pl": "Pokrywa filtra",
+        "ko": "필터 커버",
+        "ar": "غطاء الفلتر"
+      },
+      "titleTrue": {
+        "en": "Open",
+        "nl": "Open",
+        "de": "Offen",
+        "fr": "Ouvert",
+        "it": "Aperto",
+        "sv": "Öppet",
+        "no": "Åpent",
+        "es": "Abierta",
+        "da": "Åben",
+        "ru": "Открыта",
+        "pl": "Otwarta",
+        "ko": "열림",
+        "ar": "مفتوح"
+      },
+      "titleFalse": {
+        "en": "Closed",
+        "nl": "Gesloten",
+        "de": "Geschlossen",
+        "fr": "Fermé",
+        "it": "Chiuso",
+        "sv": "Stängt",
+        "no": "Lukket",
+        "es": "Cerrada",
+        "da": "Lukket",
+        "ru": "Закрыта",
+        "pl": "Zamknięta",
+        "ko": "닫힘",
+        "ar": "مغلق"
+      },
+      "insightsTitleTrue": {
+        "en": "Filter cover opened",
+        "nl": "Filterdeksel geopend",
+        "de": "Filterabdeckung geöffnet",
+        "fr": "Couvercle du filtre ouvert",
+        "it": "Coperchio del filtro aperto",
+        "sv": "Filterlocket öppnades",
+        "no": "Filterdekselet åpnet",
+        "es": "Tapa del filtro abierta",
+        "da": "Filterdækslet åbnet",
+        "ru": "Крышка фильтра открылась",
+        "pl": "Pokrywa filtra otwarta",
+        "ko": "필터 커버가 열림",
+        "ar": "فُتح غطاء الفلتر"
+      },
+      "insightsTitleFalse": {
+        "en": "Filter cover closed",
+        "nl": "Filterdeksel gesloten",
+        "de": "Filterabdeckung geschlossen",
+        "fr": "Couvercle du filtre fermé",
+        "it": "Coperchio del filtro chiuso",
+        "sv": "Filterlocket stängdes",
+        "no": "Filterdekselet lukket",
+        "es": "Tapa del filtro cerrada",
+        "da": "Filterdækslet lukket",
+        "ru": "Крышка фильтра закрылась",
+        "pl": "Pokrywa filtra zamknięta",
+        "ko": "필터 커버가 닫힘",
+        "ar": "أُغلق غطاء الفلتر"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/alarm_filter_contact.svg"
+    },
+    "alarm_filter_replacement": {
+      "type": "boolean",
+      "title": {
+        "en": "Filter Status",
+        "nl": "Filterstatus",
+        "de": "Filterstatus",
+        "fr": "État du filtre",
+        "it": "Stato del filtro",
+        "sv": "Filterstatus",
+        "no": "Filterstatus",
+        "es": "Estado del filtro",
+        "da": "Filterstatus",
+        "ru": "Состояние фильтра",
+        "pl": "Stan filtra",
+        "ko": "필터 상태",
+        "ar": "حالة الفلتر"
+      },
+      "titleTrue": {
+        "en": "Needs replacement",
+        "nl": "Vervangen nodig",
+        "de": "Austausch nötig",
+        "fr": "À remplacer",
+        "it": "Da sostituire",
+        "sv": "Behöver bytas",
+        "no": "Må byttes",
+        "es": "Hay que cambiarlo",
+        "da": "Skal udskiftes",
+        "ru": "Нужна замена",
+        "pl": "Do wymiany",
+        "ko": "교체 필요",
+        "ar": "يحتاج إلى استبدال"
+      },
+      "titleFalse": {
+        "en": "Normal",
+        "nl": "Normaal",
+        "de": "Normal",
+        "fr": "Normal",
+        "it": "Normale",
+        "sv": "Normal",
+        "no": "Normal",
+        "es": "Normal",
+        "da": "Normal",
+        "ru": "Норма",
+        "pl": "Normalny",
+        "ko": "정상",
+        "ar": "طبيعي"
+      },
+      "insightsTitleTrue": {
+        "en": "Filter needs replacement",
+        "nl": "Filter moet vervangen worden",
+        "de": "Filter muss ausgetauscht werden",
+        "fr": "Le filtre doit être remplacé",
+        "it": "Il filtro deve essere sostituito",
+        "sv": "Filtret behöver bytas",
+        "no": "Filteret må byttes",
+        "es": "Hay que cambiar el filtro",
+        "da": "Filteret skal udskiftes",
+        "ru": "Фильтр нужно заменить",
+        "pl": "Filtr wymaga wymiany",
+        "ko": "필터를 교체해야 함",
+        "ar": "يجب استبدال الفلتر"
+      },
+      "insightsTitleFalse": {
+        "en": "Filter status is normal",
+        "nl": "Filterstatus is normaal",
+        "de": "Filterstatus ist normal",
+        "fr": "L'état du filtre est normal",
+        "it": "Lo stato del filtro è normale",
+        "sv": "Filterstatusen är normal",
+        "no": "Filterstatusen er normal",
+        "es": "El estado del filtro es normal",
+        "da": "Filterstatussen er normal",
+        "ru": "Состояние фильтра в норме",
+        "pl": "Stan filtra jest normalny",
+        "ko": "필터 상태가 정상임",
+        "ar": "حالة الفلتر طبيعية"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/alarm_filter_replacement.svg"
+    },
     "alarm_mold_risk": {
       "type": "boolean",
       "title": {
@@ -818,6 +1666,46 @@
       "setable": false,
       "uiComponent": "sensor",
       "icon": "/assets/capabilities/alarm_mold_risk.svg"
+    },
+    "measure_hepa_filter_time": {
+      "type": "number",
+      "title": {
+        "en": "Filter Time Left",
+        "nl": "Resterende filtertijd",
+        "de": "Filter-Restzeit",
+        "fr": "Temps restant du filtre",
+        "it": "Tempo rimanente del filtro",
+        "sv": "Återstående filtertid",
+        "no": "Gjenværende filtertid",
+        "es": "Tiempo restante del filtro",
+        "da": "Resterende filtertid",
+        "ru": "Время до замены фильтра",
+        "pl": "Pozostały czas filtra",
+        "ko": "필터 남은 시간",
+        "ar": "الوقت المتبقي للفلتر"
+      },
+      "units": {
+        "en": "days",
+        "nl": "dagen",
+        "de": "Tage",
+        "fr": "jours",
+        "it": "giorni",
+        "sv": "dagar",
+        "no": "dager",
+        "es": "días",
+        "da": "dage",
+        "ru": "дн.",
+        "pl": "dni",
+        "ko": "일",
+        "ar": "أيام"
+      },
+      "decimals": 0,
+      "min": 0,
+      "max": 90,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/measure_hepa_filter_time.svg"
     },
     "measure_mold_risk": {
       "type": "string",

@@ -1,6 +1,13 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Kan inte ansluta till din Birdie Pro. Flög den iväg?",
+    "cannot_connect": "Kan inte ansluta till din Podium. Kontrollera att den är i samma nätverk och att ingen annan app redan använder den lokala anslutningen.",
+    "invalid_local_key": "Din Podium godtog inte den här lokala nyckeln. Kontrollera den i Birdie-appen under Settings → Smart Home → This Podium.",
+    "local_key_repair": "Din Podium fortsätter att avvisa den lokala nyckeln. Använd Reparera enhet för att ange den aktuella nyckeln från Birdie-appen.",
+    "local_key_required": "Ange den lokala nyckeln",
+    "local_key_length": "Den lokala nyckeln måste vara 16 tecken",
+    "device_id_required": "Ange enhets-ID",
+    "podium_not_found": "Hittar inte din Podium i nätverket. Kontrollera enhets-ID och lokal nyckel, eller ange dess IP-adress.",
     "setting_whole_number": "Ange ett heltal"
   },
   "mold_risk": {
@@ -12,6 +19,41 @@
     "notification": {
       "initializing": "Birdie Pro beräknar mögelrisken, det tar 14 dagar.\n\nMögelrisken beräknas utifrån temperatur, luftfuktighet och CO₂-nivå. Detta är endast en uppskattning och ingen garanti; kontakta en fackman om du misstänker mögel 🍄",
       "initialized": "Birdie Pro har beräknat mögelrisken, du kan nu se den på enheten 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Lägg till din Podium manuellt",
+      "deviceIdLabel": "Enhets-ID",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "IP-adress",
+      "hostPlaceholder": "192.168.1.100",
+      "hostHint": "Lämna tomt för att söka efter din Podium i nätverket.",
+      "searching": "Söker efter din Podium i nätverket. Det kan ta upp till en minut.",
+      "connect": "Anslut",
+      "keyLabel": "Lokal nyckel",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "I Birdie-appen under Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Lägger till din Podium"
+    },
+    "list": {
+      "add_manually": "Lägg till manuellt…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Reparera din Podium",
+      "subtitle": "Ange IP-adressen till din Podium. Den lokala nyckeln bara om den har ändrats.",
+      "back": "Tillbaka",
+      "keyPlaceholder": "Bara om den har ändrats"
+    },
+    "maintenance": {
+      "title": "Underhåll",
+      "subtitle": "Ändra IP-adressen eller den lokala nyckel som Homey använder för din Podium.",
+      "repair": "Reparera enhet",
+      "repair_hint": "IP-adress eller lokal nyckel"
     }
   }
 }

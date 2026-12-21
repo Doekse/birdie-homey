@@ -1,0 +1,339 @@
+{
+  "name": {
+    "en": "Birdie Podium",
+    "nl": "Birdie Podium",
+    "de": "Birdie Podium",
+    "fr": "Birdie Podium",
+    "it": "Birdie Podium",
+    "sv": "Birdie Podium",
+    "no": "Birdie Podium",
+    "es": "Birdie Podium",
+    "da": "Birdie Podium",
+    "ru": "Birdie Podium",
+    "pl": "Birdie Podium",
+    "ko": "Birdie Podium",
+    "ar": "Birdie Podium"
+  },
+  "class": "fan",
+  "capabilities": [
+    "onoff",
+    "fan_mode",
+    "fan_speed",
+    "measure_pm25",
+    "level_aqi",
+    "measure_hepa_filter",
+    "measure_hepa_filter_time",
+    "alarm_filter_replacement",
+    "alarm_filter_contact",
+    "alarm_problem",
+    "button.reset_filter"
+  ],
+  "capabilitiesOptions": {
+    "fan_mode": {
+      "values": [
+        {
+          "id": "auto",
+          "title": {
+            "en": "Auto",
+            "nl": "Automatisch",
+            "de": "Automatisch",
+            "fr": "Automatique",
+            "it": "Automatico",
+            "sv": "Auto",
+            "no": "Auto",
+            "es": "Automático",
+            "da": "Automatisk",
+            "ru": "Авто",
+            "pl": "Automatyczny",
+            "ko": "자동",
+            "ar": "تلقائي"
+          }
+        },
+        {
+          "id": "sleep",
+          "title": {
+            "en": "Sleep",
+            "nl": "Slaap",
+            "de": "Schlaf",
+            "fr": "Sommeil",
+            "it": "Notte",
+            "sv": "Sovläge",
+            "no": "Hvilemodus",
+            "es": "Sueño",
+            "da": "Søvn",
+            "ru": "Сон",
+            "pl": "Sen",
+            "ko": "수면",
+            "ar": "نوم"
+          }
+        },
+        {
+          "id": "manual",
+          "title": {
+            "en": "Manual",
+            "nl": "Handmatig",
+            "de": "Manuell",
+            "fr": "Manuel",
+            "it": "Manuale",
+            "sv": "Manuell",
+            "no": "Manuell",
+            "es": "Manual",
+            "da": "Manuel",
+            "ru": "Ручной",
+            "pl": "Ręczny",
+            "ko": "수동",
+            "ar": "يدوي"
+          }
+        }
+      ]
+    },
+    "fan_speed": {
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "decimals": 0,
+      "units": ""
+    },
+    "measure_pm25": {
+      "decimals": 0
+    },
+    "measure_hepa_filter": {
+      "decimals": 0,
+      "title": {
+        "en": "Filter Life",
+        "nl": "Filterlevensduur",
+        "de": "Filterlebensdauer",
+        "fr": "Durée de vie du filtre",
+        "it": "Durata del filtro",
+        "sv": "Filterlivslängd",
+        "no": "Filterlevetid",
+        "es": "Vida útil del filtro",
+        "da": "Filterlevetid",
+        "ru": "Ресурс фильтра",
+        "pl": "Żywotność filtra",
+        "ko": "필터 수명",
+        "ar": "عمر الفلتر"
+      }
+    },
+    "alarm_problem": {
+      "title": {
+        "en": "Fault Detected",
+        "nl": "Storing gedetecteerd",
+        "de": "Fehler erkannt",
+        "fr": "Défaut détecté",
+        "it": "Guasto rilevato",
+        "sv": "Fel upptäckt",
+        "no": "Feil oppdaget",
+        "es": "Fallo detectado",
+        "da": "Fejl registreret",
+        "ru": "Обнаружена неисправность",
+        "pl": "Wykryto usterkę",
+        "ko": "고장 감지됨",
+        "ar": "تم اكتشاف عطل"
+      }
+    },
+    "button.reset_filter": {
+      "maintenanceAction": true,
+      "title": {
+        "en": "Reset Filter",
+        "nl": "Filter resetten",
+        "de": "Filter zurücksetzen",
+        "fr": "Réinitialiser le filtre",
+        "it": "Azzera il filtro",
+        "sv": "Återställ filtret",
+        "no": "Nullstill filteret",
+        "es": "Reiniciar el filtro",
+        "da": "Nulstil filteret",
+        "ru": "Сбросить фильтр",
+        "pl": "Resetuj filtr",
+        "ko": "필터 초기화",
+        "ar": "إعادة ضبط الفلتر"
+      },
+      "desc": {
+        "en": "Reset the filter counter after you replace the filter.",
+        "nl": "Zet de filterteller terug nadat je het filter hebt vervangen.",
+        "de": "Setzt den Filterzähler zurück, nachdem du den Filter gewechselt hast.",
+        "fr": "Remet le compteur du filtre à zéro après avoir remplacé le filtre.",
+        "it": "Azzera il contatore del filtro dopo averlo sostituito.",
+        "sv": "Nollställer filterräknaren efter att du har bytt filtret.",
+        "no": "Nullstiller filtertelleren etter at du har byttet filteret.",
+        "es": "Reinicia el contador del filtro después de cambiarlo.",
+        "da": "Nulstiller filtertælleren, når du har skiftet filteret.",
+        "ru": "Сбрасывает счётчик фильтра после замены.",
+        "pl": "Zeruje licznik filtra po wymianie.",
+        "ko": "필터를 교체한 뒤 필터 카운터를 초기화합니다.",
+        "ar": "يعيد عداد الفلتر إلى الصفر بعد استبداله."
+      }
+    }
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "lan"
+  ],
+  "pair": [
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "options": {
+        "singular": true
+      },
+      "navigation": {
+        "next": "loading"
+      }
+    },
+    {
+      "id": "configure_manual"
+    },
+    {
+      "id": "loading",
+      "template": "loading"
+    },
+    {
+      "id": "add_device"
+    }
+  ],
+  "repair": [
+    {
+      "id": "maintenance",
+      "navigation": false
+    },
+    {
+      "id": "configure_manual",
+      "navigation": false
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Device Information",
+        "nl": "Apparaatinformatie",
+        "de": "Geräteinformationen",
+        "fr": "Informations sur l'appareil",
+        "it": "Informazioni dispositivo",
+        "sv": "Enhetsinformation",
+        "no": "Enhetsinformasjon",
+        "es": "Información del dispositivo",
+        "da": "Enhedsoplysninger",
+        "ru": "Информация об устройстве",
+        "pl": "Informacje o urządzeniu",
+        "ko": "기기 정보",
+        "ar": "معلومات الجهاز"
+      },
+      "children": [
+        {
+          "id": "deviceHwVersion",
+          "type": "label",
+          "label": {
+            "en": "Hardware version",
+            "nl": "Hardwareversie",
+            "de": "Hardwareversion",
+            "fr": "Version matérielle",
+            "it": "Versione hardware",
+            "sv": "Hårdvaruversion",
+            "no": "Maskinvareversjon",
+            "es": "Versión de hardware",
+            "da": "Hardwareversion",
+            "ru": "Версия оборудования",
+            "pl": "Wersja sprzętu",
+            "ko": "하드웨어 버전",
+            "ar": "إصدار الأجهزة"
+          },
+          "value": "-",
+          "hint": {
+            "en": "Hardware version reported by the Podium.",
+            "nl": "Hardwareversie zoals gerapporteerd door de Podium.",
+            "de": "Vom Podium gemeldete Hardwareversion.",
+            "fr": "Version matérielle signalée par le Podium.",
+            "it": "Versione hardware riportata da Podium.",
+            "sv": "Hårdvaruversion som rapporteras av Podium.",
+            "no": "Maskinvareversjon rapportert av Podium.",
+            "es": "Versión de hardware informada por Podium.",
+            "da": "Hardwareversion rapporteret af Podium.",
+            "ru": "Версия оборудования, сообщаемая Podium.",
+            "pl": "Wersja sprzętu zgłaszana przez Podium.",
+            "ko": "Podium가 보고하는 하드웨어 버전입니다.",
+            "ar": "إصدار الأجهزة الذي يبلغ عنه Podium."
+          }
+        },
+        {
+          "id": "deviceId",
+          "type": "label",
+          "label": {
+            "en": "Device ID",
+            "nl": "Apparaat-ID",
+            "de": "Geräte-ID",
+            "fr": "Identifiant de l’appareil",
+            "it": "ID dispositivo",
+            "sv": "Enhets-ID",
+            "no": "Enhets-ID",
+            "es": "ID del dispositivo",
+            "da": "Enheds-id",
+            "ru": "Идентификатор устройства",
+            "pl": "Identyfikator urządzenia",
+            "ko": "기기 ID",
+            "ar": "معرّف الجهاز"
+          },
+          "value": "-",
+          "hint": {
+            "en": "Device ID of the Podium, also shown in the Birdie app under Settings → Smart Home → This Podium.",
+            "nl": "Apparaat-ID van de Podium, ook te vinden in de Birdie-app onder Settings → Smart Home → This Podium.",
+            "de": "Geräte-ID des Podium, auch in der Birdie-App unter Settings → Smart Home → This Podium zu finden.",
+            "fr": "Identifiant de l’appareil du Podium, également affiché dans l’application Birdie, sous Settings → Smart Home → This Podium.",
+            "it": "ID dispositivo del Podium, visibile anche nell’app Birdie, in Settings → Smart Home → This Podium.",
+            "sv": "Podiums enhets-ID, som också visas i Birdie-appen under Settings → Smart Home → This Podium.",
+            "no": "Enhets-ID-en til Podium, som også vises i Birdie-appen under Settings → Smart Home → This Podium.",
+            "es": "ID del dispositivo del Podium, que también aparece en la app Birdie, en Settings → Smart Home → This Podium.",
+            "da": "Podiums enheds-id, som også vises i Birdie-appen under Settings → Smart Home → This Podium.",
+            "ru": "Идентификатор устройства Podium, также указан в приложении Birdie: Settings → Smart Home → This Podium.",
+            "pl": "Identyfikator urządzenia Podium, widoczny także w aplikacji Birdie, w Settings → Smart Home → This Podium.",
+            "ko": "Podium의 기기 ID로, Birdie 앱의 Settings → Smart Home → This Podium에서도 확인할 수 있습니다.",
+            "ar": "معرّف جهاز Podium، ويظهر أيضًا في تطبيق Birdie ضمن Settings → Smart Home → This Podium."
+          }
+        },
+        {
+          "id": "host",
+          "type": "label",
+          "label": {
+            "en": "IP address",
+            "nl": "IP-adres",
+            "de": "IP-Adresse",
+            "fr": "Adresse IP",
+            "it": "Indirizzo IP",
+            "sv": "IP-adress",
+            "no": "IP-adresse",
+            "es": "Dirección IP",
+            "da": "IP-adresse",
+            "ru": "IP-адрес",
+            "pl": "Adres IP",
+            "ko": "IP 주소",
+            "ar": "عنوان IP"
+          },
+          "value": "",
+          "hint": {
+            "en": "IP address of the Podium on your local network.",
+            "nl": "IP-adres van de Podium in je lokale netwerk.",
+            "de": "IP-Adresse des Podium in Ihrem lokalen Netzwerk.",
+            "fr": "Adresse IP du Podium sur votre réseau local.",
+            "it": "Indirizzo IP del Podium nella rete locale.",
+            "sv": "Podiums IP-adress i ditt lokala nätverk.",
+            "no": "IP-adressen til Podium i det lokale nettverket ditt.",
+            "es": "Dirección IP del Podium en tu red local.",
+            "da": "Podiums IP-adresse på dit lokale netværk.",
+            "ru": "IP-адрес Podium в вашей локальной сети.",
+            "pl": "Adres IP Podium w sieci lokalnej.",
+            "ko": "로컬 네트워크에서 Podium의 IP 주소입니다.",
+            "ar": "عنوان IP الخاص بـ Podium على شبكتك المحلية."
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  }
+}

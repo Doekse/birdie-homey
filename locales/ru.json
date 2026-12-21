@@ -1,6 +1,13 @@
 {
   "errors": {
     "birdie_pro_connect_failed": "Не удаётся подключиться к вашему Birdie Pro. Он улетел?",
+    "cannot_connect": "Не удаётся подключиться к вашему Podium. Проверьте, что он в той же сети и что другое приложение не занимает локальное подключение.",
+    "invalid_local_key": "Podium не принял этот локальный ключ. Проверьте его в приложении Birdie: Settings → Smart Home → This Podium.",
+    "local_key_repair": "Podium продолжает отклонять локальный ключ. Используйте «Ремонт устройства», чтобы ввести актуальный ключ из приложения Birdie.",
+    "local_key_required": "Введите локальный ключ",
+    "local_key_length": "Локальный ключ должен содержать 16 символов",
+    "device_id_required": "Введите идентификатор устройства",
+    "podium_not_found": "Не удаётся найти Podium в вашей сети. Проверьте идентификатор устройства и локальный ключ или введите IP-адрес.",
     "setting_whole_number": "Введите целое число"
   },
   "mold_risk": {
@@ -12,6 +19,41 @@
     "notification": {
       "initializing": "Birdie Pro рассчитывает риск плесени, это занимает 14 дней.\n\nРиск плесени рассчитывается по температуре, влажности и уровню CO₂. Это только оценка, а не гарантия; обратитесь к специалисту, если подозреваете плесень 🍄",
       "initialized": "Birdie Pro рассчитал риск плесени, теперь вы можете посмотреть его на устройстве 🍄"
+    }
+  },
+  "pair": {
+    "configure_manual": {
+      "title": "Добавить Podium вручную",
+      "deviceIdLabel": "Идентификатор устройства",
+      "deviceIdPlaceholder": "bf3a9c71d2e04b58f6qz1x",
+      "hostLabel": "IP-адрес",
+      "hostPlaceholder": "192.168.1.100",
+      "hostHint": "Оставьте пустым, чтобы найти Podium в вашей сети.",
+      "searching": "Поиск Podium в вашей сети. Это может занять до минуты.",
+      "connect": "Подключить",
+      "keyLabel": "Локальный ключ",
+      "keyPlaceholder": "0123456789abcdef",
+      "keyHint": "В приложении Birdie: Settings → Smart Home → This Podium."
+    },
+    "add_device": {
+      "title": "Добавление Podium"
+    },
+    "list": {
+      "add_manually": "Добавить вручную…"
+    }
+  },
+  "repair": {
+    "configure_manual": {
+      "title": "Восстановить Podium",
+      "subtitle": "Введите IP-адрес вашего Podium. Локальный ключ — только если он изменился.",
+      "back": "Назад",
+      "keyPlaceholder": "Только если он изменился"
+    },
+    "maintenance": {
+      "title": "Обслуживание",
+      "subtitle": "Измените IP-адрес или локальный ключ, которые Homey использует для этого Podium.",
+      "repair": "Восстановить устройство",
+      "repair_hint": "IP-адрес или локальный ключ"
     }
   }
 }

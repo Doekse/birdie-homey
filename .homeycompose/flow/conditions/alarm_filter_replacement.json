@@ -1,0 +1,40 @@
+{
+  "id": "alarm_filter_replacement",
+  "title": {
+    "en": "The filter !{{needs replacement|is normal}}",
+    "nl": "Het filter !{{moet vervangen worden|is normaal}}",
+    "de": "Der Filter !{{muss ausgetauscht werden|ist normal}}",
+    "fr": "Le filtre !{{doit être remplacé|est normal}}",
+    "it": "Il filtro !{{deve essere sostituito|è normale}}",
+    "sv": "Filtret !{{behöver bytas|är normalt}}",
+    "no": "Filteret !{{må byttes|er normalt}}",
+    "es": "El filtro !{{necesita un cambio|está normal}}",
+    "da": "Filteret !{{skal udskiftes|er normalt}}",
+    "ru": "Фильтр !{{нужно заменить|в норме}}",
+    "pl": "Filtr !{{wymaga wymiany|jest w normie}}",
+    "ko": "필터 !{{교체가 필요함|정상}}",
+    "ar": "الفلتر !{{يحتاج إلى استبدال|طبيعي}}"
+  },
+  "titleFormatted": {
+    "en": "The filter !{{needs replacement|is normal}}",
+    "nl": "Het filter !{{moet vervangen worden|is normaal}}",
+    "de": "Der Filter !{{muss ausgetauscht werden|ist normal}}",
+    "fr": "Le filtre !{{doit être remplacé|est normal}}",
+    "it": "Il filtro !{{deve essere sostituito|è normale}}",
+    "sv": "Filtret !{{behöver bytas|är normalt}}",
+    "no": "Filteret !{{må byttes|er normalt}}",
+    "es": "El filtro !{{necesita un cambio|está normal}}",
+    "da": "Filteret !{{skal udskiftes|er normalt}}",
+    "ru": "Фильтр !{{нужно заменить|в норме}}",
+    "pl": "Filtr !{{wymaga wymiany|jest w normie}}",
+    "ko": "필터 !{{교체가 필요함|정상}}",
+    "ar": "الفلتر !{{يحتاج إلى استبدال|طبيعي}}"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium&capabilities=alarm_filter_replacement"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "alarm_filter_contact",
+  "title": {
+    "en": "The filter cover is !{{open|closed}}",
+    "nl": "Het filterdeksel is !{{open|gesloten}}",
+    "de": "Die Filterabdeckung ist !{{offen|geschlossen}}",
+    "fr": "Le couvercle du filtre est !{{ouvert|fermé}}",
+    "it": "Il coperchio del filtro è !{{aperto|chiuso}}",
+    "sv": "Filterlocket är !{{öppet|stängt}}",
+    "no": "Filterdekselet er !{{åpent|lukket}}",
+    "es": "La tapa del filtro está !{{abierta|cerrada}}",
+    "da": "Filterdækslet er !{{åbent|lukket}}",
+    "ru": "Крышка фильтра !{{открыта|закрыта}}",
+    "pl": "Pokrywa filtra jest !{{otwarta|zamknięta}}",
+    "ko": "필터 커버가 !{{열림|닫힘}}",
+    "ar": "غطاء الفلتر !{{مفتوح|مغلق}}"
+  },
+  "titleFormatted": {
+    "en": "The filter cover is !{{open|closed}}",
+    "nl": "Het filterdeksel is !{{open|gesloten}}",
+    "de": "Die Filterabdeckung ist !{{offen|geschlossen}}",
+    "fr": "Le couvercle du filtre est !{{ouvert|fermé}}",
+    "it": "Il coperchio del filtro è !{{aperto|chiuso}}",
+    "sv": "Filterlocket är !{{öppet|stängt}}",
+    "no": "Filterdekselet er !{{åpent|lukket}}",
+    "es": "La tapa del filtro está !{{abierta|cerrada}}",
+    "da": "Filterdækslet er !{{åbent|lukket}}",
+    "ru": "Крышка фильтра !{{открыта|закрыта}}",
+    "pl": "Pokrywa filtra jest !{{otwarta|zamknięta}}",
+    "ko": "필터 커버가 !{{열림|닫힘}}",
+    "ar": "غطاء الفلتر !{{مفتوح|مغلق}}"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium&capabilities=alarm_filter_contact"
+    }
+  ]
+}

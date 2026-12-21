@@ -1,0 +1,40 @@
+{
+  "id": "alarm_filter_replacement_false",
+  "title": {
+    "en": "The filter status is normal",
+    "nl": "De filterstatus is normaal",
+    "de": "Der Filterstatus ist normal",
+    "fr": "L'état du filtre est normal",
+    "it": "Lo stato del filtro è normale",
+    "sv": "Filterstatusen är normal",
+    "no": "Filterstatusen er normal",
+    "es": "El estado del filtro es normal",
+    "da": "Filterstatussen er normal",
+    "ru": "Состояние фильтра в норме",
+    "pl": "Stan filtra jest normalny",
+    "ko": "필터 상태가 정상임",
+    "ar": "حالة الفلتر طبيعية"
+  },
+  "titleFormatted": {
+    "en": "The filter status is normal",
+    "nl": "De filterstatus is normaal",
+    "de": "Der Filterstatus ist normal",
+    "fr": "L'état du filtre est normal",
+    "it": "Lo stato del filtro è normale",
+    "sv": "Filterstatusen är normal",
+    "no": "Filterstatusen er normal",
+    "es": "El estado del filtro es normal",
+    "da": "Filterstatussen er normal",
+    "ru": "Состояние фильтра в норме",
+    "pl": "Stan filtra jest normalny",
+    "ko": "필터 상태가 정상임",
+    "ar": "حالة الفلتر طبيعية"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-podium&capabilities=alarm_filter_replacement"
+    }
+  ]
+}
