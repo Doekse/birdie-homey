@@ -17,7 +17,7 @@
     "high": "Hohes Risiko",
     "very_high": "Sehr hohes Risiko",
     "notification": {
-      "initializing": "Birdie Pro berechnet das Schimmelrisiko, dies dauert 14 Tage.\n\nDas Schimmelrisiko wird anhand von Temperatur, Luftfeuchtigkeit und CO₂-Wert berechnet. Dies ist nur eine Schätzung und keine Garantie. Wenden Sie sich an einen Fachmann, wenn Sie Schimmel vermuten 🍄",
+      "initializing": "Birdie Pro berechnet das Schimmelrisiko, dies dauert 24 Stunden.\n\nDas Schimmelrisiko wird wie in der Birdie-App anhand von Luftfeuchtigkeit und Temperatur der letzten 7 Tage berechnet. Dies ist nur eine Schätzung und keine Garantie. Wenden Sie sich an einen Fachmann, wenn Sie Schimmel vermuten 🍄",
       "initialized": "Birdie Pro hat das Schimmelrisiko berechnet. Sie können es jetzt auf dem Gerät einsehen 🍄"
     }
   },
@@ -55,5 +55,11 @@
       "repair": "Gerät reparieren",
       "repair_hint": "IP-Adresse oder lokaler Schlüssel"
     }
+  },
+  "room_health": {
+    "excellent": "Ausgezeichnet!",
+    "pretty_good": "Ziemlich gut",
+    "not_great": "Nicht so gut",
+    "act_now": "Jetzt handeln"
   }
 }

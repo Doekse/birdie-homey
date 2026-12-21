@@ -17,7 +17,7 @@
     "high": "Hoog risico",
     "very_high": "Zeer hoog risico",
     "notification": {
-      "initializing": "Birdie Pro berekent het schimmelrisico, dit duurt 14 dagen.\n\nHet schimmelrisico wordt berekend op basis van temperatuur, luchtvochtigheid en CO₂-niveau. Dit is slechts een schatting en geen garantie; raadpleeg een professional als je schimmel vermoedt 🍄",
+      "initializing": "Birdie Pro berekent het schimmelrisico, dit duurt 24 uur.\n\nHet schimmelrisico wordt berekend op basis van luchtvochtigheid en temperatuur over de afgelopen 7 dagen, net als in de Birdie-app. Dit is slechts een schatting en geen garantie; raadpleeg een professional als je schimmel vermoedt 🍄",
       "initialized": "Birdie Pro heeft het schimmelrisico berekend, je kunt het nu op het apparaat bekijken 🍄"
     }
   },
@@ -55,5 +55,11 @@
       "repair": "Apparaat repareren",
       "repair_hint": "IP-adres of lokale sleutel"
     }
+  },
+  "room_health": {
+    "excellent": "Uitstekend!",
+    "pretty_good": "Best goed",
+    "not_great": "Niet geweldig",
+    "act_now": "Kom in actie"
   }
 }

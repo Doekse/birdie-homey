@@ -1,0 +1,77 @@
+{
+  "id": "measure_room_health_below",
+  "title": {
+    "en": "The room health is below a score",
+    "nl": "De kamergezondheid is lager dan een score",
+    "de": "Die Raumgesundheit liegt unter einem Wert",
+    "fr": "La santé de la pièce est inférieure à un score",
+    "it": "La salute della stanza è sotto un punteggio",
+    "sv": "Rumshälsan är under ett värde",
+    "no": "Romhelsen er under en poengsum",
+    "es": "La salud de la habitación está por debajo de una puntuación",
+    "da": "Rumsundheden er under en score",
+    "ru": "Здоровье помещения ниже оценки",
+    "pl": "Zdrowie pomieszczenia jest poniżej oceny",
+    "ko": "방 건강이 점수 미만임",
+    "ar": "صحة الغرفة أقل من درجة"
+  },
+  "titleFormatted": {
+    "en": "The room health !{{is|is not}} below [[score]]",
+    "nl": "De kamergezondheid !{{is|is niet}} lager dan [[score]]",
+    "de": "Die Raumgesundheit !{{liegt|liegt nicht}} unter [[score]]",
+    "fr": "La santé de la pièce !{{est|n'est pas}} inférieure à [[score]]",
+    "it": "La salute della stanza !{{è|non è}} sotto [[score]]",
+    "sv": "Rumshälsan !{{är|är inte}} under [[score]]",
+    "no": "Romhelsen !{{er|er ikke}} under [[score]]",
+    "es": "La salud de la habitación !{{está|no está}} por debajo de [[score]]",
+    "da": "Rumsundheden !{{er|er ikke}} under [[score]]",
+    "ru": "Здоровье помещения !{{ниже|не ниже}} [[score]]",
+    "pl": "Zdrowie pomieszczenia !{{jest|nie jest}} poniżej [[score]]",
+    "ko": "방 건강이 [[score]] !{{미만임|미만이 아님}}",
+    "ar": "صحة الغرفة !{{أقل|ليست أقل}} من [[score]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=birdie-pro&capabilities=measure_room_health"
+    },
+    {
+      "type": "number",
+      "name": "score",
+      "title": {
+        "en": "Score",
+        "nl": "Score",
+        "de": "Wert",
+        "fr": "Score",
+        "it": "Punteggio",
+        "sv": "Värde",
+        "no": "Poengsum",
+        "es": "Puntuación",
+        "da": "Score",
+        "ru": "Оценка",
+        "pl": "Ocena",
+        "ko": "점수",
+        "ar": "الدرجة"
+      },
+      "placeholder": {
+        "en": "75",
+        "nl": "75",
+        "de": "75",
+        "fr": "75",
+        "it": "75",
+        "sv": "75",
+        "no": "75",
+        "es": "75",
+        "da": "75",
+        "ru": "75",
+        "pl": "75",
+        "ko": "75",
+        "ar": "75"
+      },
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ]
+}

@@ -172,6 +172,22 @@ describe('BirdieBLESession', () => {
     await session.close();
   });
 
+  it('reads a value on request, and rejects while disconnected or without an answer in time', async () => {
+    const ble = createBle();
+    const session = new BirdieBLESession(PERIPHERAL_UUID, { ble, timings: { readTimeoutMs: 10 } });
+
+    await assert.rejects(() => session.read(CHARACTERISTICS.CO2), /not connected/);
+
+    session.start();
+    await waitFor(() => session.connected);
+    assert.deepEqual(await session.read(CHARACTERISTICS.CO2), Buffer.from([0x20, 0x03]));
+
+    ble.char(CHARACTERISTICS.CO2).read = () => new Promise(() => {});
+    await assert.rejects(() => session.read(CHARACTERISTICS.CO2), /No answer within 10 ms/);
+
+    await session.close();
+  });
+
   it('reconnects after the peripheral disconnects, staying available', async () => {
     const ble = createBle();
     const availability = [];
