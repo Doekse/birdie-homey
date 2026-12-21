@@ -1,0 +1,22 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Room Health Alarm",
+    "nl": "Binnenklimaatalarm",
+    "de": "Raumgesundheitsalarm",
+    "fr": "Alarme santé de la pièce",
+    "it": "Allarme salute della stanza",
+    "sv": "Rumshälsalarm",
+    "no": "Romhelsealarm",
+    "es": "Alarma de salud de la habitación",
+    "da": "Rumsundhedsalarm",
+    "ru": "Сигнал здоровья помещения",
+    "pl": "Alarm zdrowia pomieszczenia",
+    "ko": "방 건강 알람",
+    "ar": "إنذار صحة الغرفة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/alarm_room_health.svg"
+}

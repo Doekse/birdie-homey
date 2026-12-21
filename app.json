@@ -290,6 +290,219 @@
         ]
       },
       {
+        "id": "alarm_room_health_false",
+        "title": {
+          "en": "The room health alarm turned off",
+          "nl": "Het binnenklimaatalarm ging uit",
+          "de": "Der Raumgesundheitsalarm wurde ausgeschaltet",
+          "fr": "L'alarme santé de la pièce s'est désactivée",
+          "it": "L'allarme salute della stanza si è disattivato",
+          "sv": "Rumshälsalarmet inaktiverades",
+          "no": "Romhelsealarmen ble slått av",
+          "es": "La alarma de salud de la habitación se desactivó",
+          "da": "Rumsundhedsalarmen blev slukket",
+          "ru": "Сигнал здоровья помещения выключился",
+          "pl": "Alarm zdrowia pomieszczenia został wyłączony",
+          "ko": "방 건강 알람이 꺼짐",
+          "ar": "تم إيقاف إنذار صحة الغرفة"
+        },
+        "titleFormatted": {
+          "en": "The room health alarm turned off",
+          "nl": "Het binnenklimaatalarm ging uit",
+          "de": "Der Raumgesundheitsalarm wurde ausgeschaltet",
+          "fr": "L'alarme santé de la pièce s'est désactivée",
+          "it": "L'allarme salute della stanza si è disattivato",
+          "sv": "Rumshälsalarmet inaktiverades",
+          "no": "Romhelsealarmen ble slått av",
+          "es": "La alarma de salud de la habitación se desactivó",
+          "da": "Rumsundhedsalarmen blev slukket",
+          "ru": "Сигнал здоровья помещения выключился",
+          "pl": "Alarm zdrowia pomieszczenia został wyłączony",
+          "ko": "방 건강 알람이 꺼짐",
+          "ar": "تم إيقاف إنذار صحة الغرفة"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=alarm_room_health"
+          }
+        ]
+      },
+      {
+        "id": "alarm_room_health_true",
+        "title": {
+          "en": "The room health alarm turned on",
+          "nl": "Het binnenklimaatalarm ging aan",
+          "de": "Der Raumgesundheitsalarm wurde eingeschaltet",
+          "fr": "L'alarme santé de la pièce s'est activée",
+          "it": "L'allarme salute della stanza si è attivato",
+          "sv": "Rumshälsalarmet aktiverades",
+          "no": "Romhelsealarmen ble slått på",
+          "es": "La alarma de salud de la habitación se activó",
+          "da": "Rumsundhedsalarmen blev tændt",
+          "ru": "Сигнал здоровья помещения включился",
+          "pl": "Alarm zdrowia pomieszczenia został włączony",
+          "ko": "방 건강 알람이 켜짐",
+          "ar": "تم تشغيل إنذار صحة الغرفة"
+        },
+        "titleFormatted": {
+          "en": "The room health alarm turned on",
+          "nl": "Het binnenklimaatalarm ging aan",
+          "de": "Der Raumgesundheitsalarm wurde eingeschaltet",
+          "fr": "L'alarme santé de la pièce s'est activée",
+          "it": "L'allarme salute della stanza si è attivato",
+          "sv": "Rumshälsalarmet aktiverades",
+          "no": "Romhelsealarmen ble slått på",
+          "es": "La alarma de salud de la habitación se activó",
+          "da": "Rumsundhedsalarmen blev tændt",
+          "ru": "Сигнал здоровья помещения включился",
+          "pl": "Alarm zdrowia pomieszczenia został włączony",
+          "ko": "방 건강 알람이 켜짐",
+          "ar": "تم تشغيل إنذار صحة الغرفة"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=alarm_room_health"
+          }
+        ]
+      },
+      {
+        "id": "level_room_health_changed",
+        "title": {
+          "en": "The room health status changed to",
+          "nl": "De status van het binnenklimaat is veranderd naar",
+          "de": "Der Raumgesundheit-Status hat gewechselt auf",
+          "fr": "L'état de santé de la pièce est passé à",
+          "it": "Lo stato di salute della stanza è passato a",
+          "sv": "Rumshälsostatusen ändrades till",
+          "no": "Romhelsestatusen ble endret til",
+          "es": "El estado de salud de la habitación ha cambiado a",
+          "da": "Rumsundhedsstatussen blev ændret til",
+          "ru": "Статус здоровья помещения изменился на",
+          "pl": "Stan zdrowia pomieszczenia zmienił się na",
+          "ko": "방 건강 상태가 (으)로 변경되면",
+          "ar": "تغيّرت حالة صحة الغرفة إلى"
+        },
+        "titleFormatted": {
+          "en": "The room health status changed to [[level]]",
+          "nl": "De status van het binnenklimaat is veranderd naar [[level]]",
+          "de": "Der Raumgesundheit-Status hat gewechselt auf [[level]]",
+          "fr": "L'état de santé de la pièce est passé à [[level]]",
+          "it": "Lo stato di salute della stanza è passato a [[level]]",
+          "sv": "Rumshälsostatusen ändrades till [[level]]",
+          "no": "Romhelsestatusen ble endret til [[level]]",
+          "es": "El estado de salud de la habitación ha cambiado a [[level]]",
+          "da": "Rumsundhedsstatussen blev ændret til [[level]]",
+          "ru": "Статус здоровья помещения изменился на [[level]]",
+          "pl": "Stan zdrowia pomieszczenia zmienił się na [[level]]",
+          "ko": "방 건강 상태가 [[level]](으)로 변경되면",
+          "ar": "تغيّرت حالة صحة الغرفة إلى [[level]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=level_room_health"
+          },
+          {
+            "type": "dropdown",
+            "name": "level",
+            "title": {
+              "en": "Room Health Status",
+              "nl": "Status binnenklimaat",
+              "de": "Raumgesundheit-Status",
+              "fr": "État de santé de la pièce",
+              "it": "Stato salute della stanza",
+              "sv": "Rumshälsostatus",
+              "no": "Romhelsestatus",
+              "es": "Estado de salud de la habitación",
+              "da": "Rumsundhedsstatus",
+              "ru": "Статус здоровья помещения",
+              "pl": "Stan zdrowia pomieszczenia",
+              "ko": "방 건강 상태",
+              "ar": "حالة صحة الغرفة"
+            },
+            "values": [
+              {
+                "id": "excellent",
+                "label": {
+                  "en": "Excellent!",
+                  "nl": "Uitstekend!",
+                  "de": "Ausgezeichnet!",
+                  "fr": "Excellent !",
+                  "it": "Eccellente!",
+                  "sv": "Utmärkt!",
+                  "no": "Utmerket!",
+                  "es": "¡Excelente!",
+                  "da": "Fremragende!",
+                  "ru": "Отлично!",
+                  "pl": "Doskonale!",
+                  "ko": "훌륭해요!",
+                  "ar": "ممتاز!"
+                }
+              },
+              {
+                "id": "pretty_good",
+                "label": {
+                  "en": "Pretty good",
+                  "nl": "Best goed",
+                  "de": "Ziemlich gut",
+                  "fr": "Plutôt bien",
+                  "it": "Abbastanza buono",
+                  "sv": "Ganska bra",
+                  "no": "Ganske bra",
+                  "es": "Bastante bien",
+                  "da": "Ret godt",
+                  "ru": "Довольно хорошо",
+                  "pl": "Całkiem dobrze",
+                  "ko": "꽤 좋아요",
+                  "ar": "جيد إلى حد ما"
+                }
+              },
+              {
+                "id": "not_great",
+                "label": {
+                  "en": "Not great",
+                  "nl": "Niet geweldig",
+                  "de": "Nicht so gut",
+                  "fr": "Pas terrible",
+                  "it": "Non un granché",
+                  "sv": "Inte så bra",
+                  "no": "Ikke så bra",
+                  "es": "No muy bien",
+                  "da": "Ikke så godt",
+                  "ru": "Не очень",
+                  "pl": "Nie najlepiej",
+                  "ko": "별로예요",
+                  "ar": "ليس جيدًا"
+                }
+              },
+              {
+                "id": "act_now",
+                "label": {
+                  "en": "Act now",
+                  "nl": "Kom in actie",
+                  "de": "Jetzt handeln",
+                  "fr": "Agissez maintenant",
+                  "it": "Agisci ora",
+                  "sv": "Agera nu",
+                  "no": "Gjør noe nå",
+                  "es": "Actúa ya",
+                  "da": "Gør noget nu",
+                  "ru": "Действуйте сейчас",
+                  "pl": "Działaj teraz",
+                  "ko": "지금 조치하세요",
+                  "ar": "تصرّف الآن"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "measure_hepa_filter_time_changed",
         "title": {
           "en": "The filter time left changed",
@@ -653,6 +866,179 @@
             "type": "device",
             "name": "device",
             "filter": "driver_id=birdie-pro&capabilities=alarm_mold_risk"
+          }
+        ]
+      },
+      {
+        "id": "alarm_room_health",
+        "title": {
+          "en": "The room health alarm !{{is on|is off}}",
+          "nl": "Het binnenklimaatalarm !{{staat aan|staat uit}}",
+          "de": "Der Raumgesundheitsalarm !{{ist ein|ist aus}}",
+          "fr": "L'alarme santé de la pièce !{{est activée|est désactivée}}",
+          "it": "L'allarme salute della stanza !{{è attivo|è disattivo}}",
+          "sv": "Rumshälsalarmet !{{är på|är av}}",
+          "no": "Romhelsealarmen !{{er på|er av}}",
+          "es": "La alarma de salud de la habitación !{{está activada|está desactivada}}",
+          "da": "Rumsundhedsalarmen !{{er tændt|er slukket}}",
+          "ru": "Сигнал здоровья помещения !{{включён|выключен}}",
+          "pl": "Alarm zdrowia pomieszczenia !{{jest włączony|jest wyłączony}}",
+          "ko": "방 건강 알람이 !{{켜져 있음|꺼져 있음}}",
+          "ar": "إنذار صحة الغرفة !{{مُشغّل|مُوقَف}}"
+        },
+        "titleFormatted": {
+          "en": "The room health alarm !{{is on|is off}}",
+          "nl": "Het binnenklimaatalarm !{{staat aan|staat uit}}",
+          "de": "Der Raumgesundheitsalarm !{{ist ein|ist aus}}",
+          "fr": "L'alarme santé de la pièce !{{est activée|est désactivée}}",
+          "it": "L'allarme salute della stanza !{{è attivo|è disattivo}}",
+          "sv": "Rumshälsalarmet !{{är på|är av}}",
+          "no": "Romhelsealarmen !{{er på|er av}}",
+          "es": "La alarma de salud de la habitación !{{está activada|está desactivada}}",
+          "da": "Rumsundhedsalarmen !{{er tændt|er slukket}}",
+          "ru": "Сигнал здоровья помещения !{{включён|выключен}}",
+          "pl": "Alarm zdrowia pomieszczenia !{{jest włączony|jest wyłączony}}",
+          "ko": "방 건강 알람이 !{{켜져 있음|꺼져 있음}}",
+          "ar": "إنذار صحة الغرفة !{{مُشغّل|مُوقَف}}"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=alarm_room_health"
+          }
+        ]
+      },
+      {
+        "id": "level_room_health_is",
+        "title": {
+          "en": "The room health status !{{is|is not}}",
+          "nl": "De status van het binnenklimaat !{{is|is niet}}",
+          "de": "Der Raumgesundheit-Status !{{ist|ist nicht}}",
+          "fr": "L'état de santé de la pièce !{{est|n'est pas}}",
+          "it": "Lo stato di salute della stanza !{{è|non è}}",
+          "sv": "Rumshälsostatusen !{{är|är inte}}",
+          "no": "Romhelsestatusen !{{er|er ikke}}",
+          "es": "El estado de salud de la habitación !{{es|no es}}",
+          "da": "Rumsundhedsstatussen !{{er|er ikke}}",
+          "ru": "Статус здоровья помещения !{{|не}}",
+          "pl": "Stan zdrowia pomieszczenia !{{jest|nie jest}}",
+          "ko": "방 건강 상태가 !{{이면|이 아니면}}",
+          "ar": "حالة صحة الغرفة !{{هي|ليست}}"
+        },
+        "titleFormatted": {
+          "en": "The room health status !{{is|is not}} [[level]]",
+          "nl": "De status van het binnenklimaat !{{is|is niet}} [[level]]",
+          "de": "Der Raumgesundheit-Status !{{ist|ist nicht}} [[level]]",
+          "fr": "L'état de santé de la pièce !{{est|n'est pas}} [[level]]",
+          "it": "Lo stato di salute della stanza !{{è|non è}} [[level]]",
+          "sv": "Rumshälsostatusen !{{är|är inte}} [[level]]",
+          "no": "Romhelsestatusen !{{er|er ikke}} [[level]]",
+          "es": "El estado de salud de la habitación !{{es|no es}} [[level]]",
+          "da": "Rumsundhedsstatussen !{{er|er ikke}} [[level]]",
+          "ru": "Статус здоровья помещения !{{|не}} [[level]]",
+          "pl": "Stan zdrowia pomieszczenia !{{jest|nie jest}} [[level]]",
+          "ko": "방 건강 상태가 [[level]]!{{이면|이 아니면}}",
+          "ar": "حالة صحة الغرفة !{{هي|ليست}} [[level]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=birdie-pro&capabilities=level_room_health"
+          },
+          {
+            "type": "dropdown",
+            "name": "level",
+            "title": {
+              "en": "Room Health Status",
+              "nl": "Status binnenklimaat",
+              "de": "Raumgesundheit-Status",
+              "fr": "État de santé de la pièce",
+              "it": "Stato salute della stanza",
+              "sv": "Rumshälsostatus",
+              "no": "Romhelsestatus",
+              "es": "Estado de salud de la habitación",
+              "da": "Rumsundhedsstatus",
+              "ru": "Статус здоровья помещения",
+              "pl": "Stan zdrowia pomieszczenia",
+              "ko": "방 건강 상태",
+              "ar": "حالة صحة الغرفة"
+            },
+            "values": [
+              {
+                "id": "excellent",
+                "label": {
+                  "en": "Excellent!",
+                  "nl": "Uitstekend!",
+                  "de": "Ausgezeichnet!",
+                  "fr": "Excellent !",
+                  "it": "Eccellente!",
+                  "sv": "Utmärkt!",
+                  "no": "Utmerket!",
+                  "es": "¡Excelente!",
+                  "da": "Fremragende!",
+                  "ru": "Отлично!",
+                  "pl": "Doskonale!",
+                  "ko": "훌륭해요!",
+                  "ar": "ممتاز!"
+                }
+              },
+              {
+                "id": "pretty_good",
+                "label": {
+                  "en": "Pretty good",
+                  "nl": "Best goed",
+                  "de": "Ziemlich gut",
+                  "fr": "Plutôt bien",
+                  "it": "Abbastanza buono",
+                  "sv": "Ganska bra",
+                  "no": "Ganske bra",
+                  "es": "Bastante bien",
+                  "da": "Ret godt",
+                  "ru": "Довольно хорошо",
+                  "pl": "Całkiem dobrze",
+                  "ko": "꽤 좋아요",
+                  "ar": "جيد إلى حد ما"
+                }
+              },
+              {
+                "id": "not_great",
+                "label": {
+                  "en": "Not great",
+                  "nl": "Niet geweldig",
+                  "de": "Nicht so gut",
+                  "fr": "Pas terrible",
+                  "it": "Non un granché",
+                  "sv": "Inte så bra",
+                  "no": "Ikke så bra",
+                  "es": "No muy bien",
+                  "da": "Ikke så godt",
+                  "ru": "Не очень",
+                  "pl": "Nie najlepiej",
+                  "ko": "별로예요",
+                  "ar": "ليس جيدًا"
+                }
+              },
+              {
+                "id": "act_now",
+                "label": {
+                  "en": "Act now",
+                  "nl": "Kom in actie",
+                  "de": "Jetzt handeln",
+                  "fr": "Agissez maintenant",
+                  "it": "Agisci ora",
+                  "sv": "Agera nu",
+                  "no": "Gjør noe nå",
+                  "es": "Actúa ya",
+                  "da": "Gør noget nu",
+                  "ru": "Действуйте сейчас",
+                  "pl": "Działaj teraz",
+                  "ko": "지금 조치하세요",
+                  "ar": "تصرّف الآن"
+                }
+              }
+            ]
           }
         ]
       },
@@ -1186,7 +1572,9 @@
         "measure_co2",
         "alarm_co2",
         "measure_mold_risk",
-        "alarm_mold_risk"
+        "alarm_mold_risk",
+        "level_room_health",
+        "alarm_room_health"
       ],
       "platforms": [
         "local",
@@ -1383,6 +1771,97 @@
                 "pl": "Bardzo wysokie ryzyko",
                 "ko": "매우 높은 위험",
                 "ar": "خطر مرتفع جدًا"
+              }
+            }
+          ]
+        },
+        {
+          "id": "room_health_threshold",
+          "type": "dropdown",
+          "label": {
+            "en": "Room Health Alarm Threshold (Status)",
+            "nl": "Drempel binnenklimaatalarm (status)",
+            "de": "Schwelle Raumgesundheitsalarm (Status)",
+            "fr": "Seuil de l'alarme santé de la pièce (état)",
+            "it": "Soglia allarme salute della stanza (stato)",
+            "sv": "Tröskel för rumshälsalarm (status)",
+            "no": "Terskel for romhelsealarm (status)",
+            "es": "Umbral de la alarma de salud de la habitación (estado)",
+            "da": "Tærskel for rumsundhedsalarm (status)",
+            "ru": "Порог сигнала здоровья помещения (статус)",
+            "pl": "Próg alarmu zdrowia pomieszczenia (stan)",
+            "ko": "방 건강 알람 임계값(상태)",
+            "ar": "حد إنذار صحة الغرفة (الحالة)"
+          },
+          "hint": {
+            "en": "The room health alarm turns on when the room health status is this status or worse.",
+            "nl": "Het binnenklimaatalarm gaat aan als de status van het binnenklimaat deze status heeft of slechter is.",
+            "de": "Der Raumgesundheitsalarm wird ausgelöst, wenn der Raumgesundheit-Status diesem Status entspricht oder schlechter ist.",
+            "fr": "L'alarme santé de la pièce se déclenche lorsque l'état de santé de la pièce est celui-ci ou pire.",
+            "it": "L'allarme salute della stanza si attiva quando lo stato di salute della stanza è questo o peggiore.",
+            "sv": "Rumshälsalarmet aktiveras när rumshälsostatusen är denna status eller sämre.",
+            "no": "Romhelsealarmen slås på når romhelsestatusen er denne statusen eller dårligere.",
+            "es": "La alarma de salud de la habitación se activa cuando el estado de salud de la habitación es este o peor.",
+            "da": "Rumsundhedsalarmen tændes, når rumsundhedsstatussen er denne status eller dårligere.",
+            "ru": "Сигнал включается, когда статус здоровья помещения такой или хуже.",
+            "pl": "Alarm zdrowia pomieszczenia włącza się, gdy stan zdrowia pomieszczenia jest taki lub gorszy.",
+            "ko": "방 건강 상태가 이 상태이거나 더 나쁘면 알람이 켜집니다.",
+            "ar": "يتم تشغيل إنذار صحة الغرفة عندما تكون حالة صحة الغرفة بهذه الحالة أو أسوأ."
+          },
+          "value": "not_great",
+          "values": [
+            {
+              "id": "pretty_good",
+              "label": {
+                "en": "Pretty good",
+                "nl": "Best goed",
+                "de": "Ziemlich gut",
+                "fr": "Plutôt bien",
+                "it": "Abbastanza buono",
+                "sv": "Ganska bra",
+                "no": "Ganske bra",
+                "es": "Bastante bien",
+                "da": "Ret godt",
+                "ru": "Довольно хорошо",
+                "pl": "Całkiem dobrze",
+                "ko": "꽤 좋아요",
+                "ar": "جيد إلى حد ما"
+              }
+            },
+            {
+              "id": "not_great",
+              "label": {
+                "en": "Not great",
+                "nl": "Niet geweldig",
+                "de": "Nicht so gut",
+                "fr": "Pas terrible",
+                "it": "Non un granché",
+                "sv": "Inte så bra",
+                "no": "Ikke så bra",
+                "es": "No muy bien",
+                "da": "Ikke så godt",
+                "ru": "Не очень",
+                "pl": "Nie najlepiej",
+                "ko": "별로예요",
+                "ar": "ليس جيدًا"
+              }
+            },
+            {
+              "id": "act_now",
+              "label": {
+                "en": "Act now",
+                "nl": "Kom in actie",
+                "de": "Jetzt handeln",
+                "fr": "Agissez maintenant",
+                "it": "Agisci ora",
+                "sv": "Agera nu",
+                "no": "Gjør noe nå",
+                "es": "Actúa ya",
+                "da": "Gør noget nu",
+                "ru": "Действуйте сейчас",
+                "pl": "Działaj teraz",
+                "ko": "지금 조치하세요",
+                "ar": "تصرّف الآن"
               }
             }
           ]
@@ -1666,6 +2145,142 @@
       "setable": false,
       "uiComponent": "sensor",
       "icon": "/assets/capabilities/alarm_mold_risk.svg"
+    },
+    "alarm_room_health": {
+      "type": "boolean",
+      "title": {
+        "en": "Room Health Alarm",
+        "nl": "Binnenklimaatalarm",
+        "de": "Raumgesundheitsalarm",
+        "fr": "Alarme santé de la pièce",
+        "it": "Allarme salute della stanza",
+        "sv": "Rumshälsalarm",
+        "no": "Romhelsealarm",
+        "es": "Alarma de salud de la habitación",
+        "da": "Rumsundhedsalarm",
+        "ru": "Сигнал здоровья помещения",
+        "pl": "Alarm zdrowia pomieszczenia",
+        "ko": "방 건강 알람",
+        "ar": "إنذار صحة الغرفة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/alarm_room_health.svg"
+    },
+    "level_room_health": {
+      "type": "enum",
+      "title": {
+        "en": "Room Health Status",
+        "nl": "Status binnenklimaat",
+        "de": "Raumgesundheit-Status",
+        "fr": "État de santé de la pièce",
+        "it": "Stato salute della stanza",
+        "sv": "Rumshälsostatus",
+        "no": "Romhelsestatus",
+        "es": "Estado de salud de la habitación",
+        "da": "Rumsundhedsstatus",
+        "ru": "Статус здоровья помещения",
+        "pl": "Stan zdrowia pomieszczenia",
+        "ko": "방 건강 상태",
+        "ar": "حالة صحة الغرفة"
+      },
+      "values": [
+        {
+          "id": "calculating",
+          "title": {
+            "en": "Calculating…",
+            "nl": "Berekenen…",
+            "de": "Berechnung…",
+            "fr": "Calcul en cours…",
+            "it": "Calcolo in corso…",
+            "sv": "Beräknar…",
+            "no": "Beregner…",
+            "es": "Calculando…",
+            "da": "Beregner…",
+            "ru": "Расчёт…",
+            "pl": "Obliczanie…",
+            "ko": "계산 중…",
+            "ar": "جارٍ الحساب…"
+          }
+        },
+        {
+          "id": "excellent",
+          "title": {
+            "en": "Excellent",
+            "nl": "Uitstekend",
+            "de": "Ausgezeichnet",
+            "fr": "Excellent",
+            "it": "Eccellente",
+            "sv": "Utmärkt",
+            "no": "Utmerket",
+            "es": "Excelente",
+            "da": "Fremragende",
+            "ru": "Отлично",
+            "pl": "Doskonale",
+            "ko": "훌륭해요",
+            "ar": "ممتاز"
+          }
+        },
+        {
+          "id": "pretty_good",
+          "title": {
+            "en": "Pretty good",
+            "nl": "Best goed",
+            "de": "Ziemlich gut",
+            "fr": "Plutôt bien",
+            "it": "Abbastanza buono",
+            "sv": "Ganska bra",
+            "no": "Ganske bra",
+            "es": "Bastante bien",
+            "da": "Ret godt",
+            "ru": "Довольно хорошо",
+            "pl": "Całkiem dobrze",
+            "ko": "꽤 좋아요",
+            "ar": "جيد إلى حد ما"
+          }
+        },
+        {
+          "id": "not_great",
+          "title": {
+            "en": "Not great",
+            "nl": "Niet geweldig",
+            "de": "Nicht so gut",
+            "fr": "Pas terrible",
+            "it": "Non un granché",
+            "sv": "Inte så bra",
+            "no": "Ikke så bra",
+            "es": "No muy bien",
+            "da": "Ikke så godt",
+            "ru": "Не очень",
+            "pl": "Nie najlepiej",
+            "ko": "별로예요",
+            "ar": "ليس جيدًا"
+          }
+        },
+        {
+          "id": "act_now",
+          "title": {
+            "en": "Act now",
+            "nl": "Kom in actie",
+            "de": "Jetzt handeln",
+            "fr": "Agissez maintenant",
+            "it": "Agisci ora",
+            "sv": "Agera nu",
+            "no": "Gjør noe nå",
+            "es": "Actúa ya",
+            "da": "Gør noget nu",
+            "ru": "Действуйте сейчас",
+            "pl": "Działaj teraz",
+            "ko": "지금 조치하세요",
+            "ar": "تصرّف الآن"
+          }
+        }
+      ],
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/level_room_health.svg"
     },
     "measure_hepa_filter_time": {
       "type": "number",
