@@ -104,6 +104,9 @@ class FakeTuyaDevice extends EventEmitter {
  *   onConnect: (device: FakeTuyaDevice) => Promise<void>,
  *   onGet: (device: FakeTuyaDevice) => Promise<{ dps: Record<string, unknown> }>,
  *   onSet: (device: FakeTuyaDevice, options: Record<string, unknown>) => Promise<unknown>,
+ *   up: boolean,
+ *   lastError: Error | null,
+ *   status: Record<string, unknown>,
  *   createSession: (options?: Record<string, unknown>) => BirdieTuyaSession,
  *   drop: (device: FakeTuyaDevice) => void,
  * }}
@@ -117,6 +120,10 @@ function createBackend() {
     connectError: /** @type {Error | null} */ (null),
     pushOnSet: true,
     connectCount: 0,
+    /** What the session last reported. */
+    up: false,
+    lastError: /** @type {Error | null} */ (null),
+    status: /** @type {Record<string, unknown>} */ ({}),
     /**
      * @param {FakeTuyaDevice} device
      * @returns {Promise<void>}
@@ -180,19 +187,17 @@ function createBackend() {
           deviceId: DEVICE_ID,
           host: typeof options.host === 'string' ? options.host : '127.0.0.1',
           localKey: typeof options.localKey === 'string' ? options.localKey : LOCAL_KEY,
-          protocolVersion: typeof options.protocolVersion === 'string'
-            ? options.protocolVersion
-            : '3.3',
-          port: 6668,
         },
         {
-          onStatus: /** @type {((dps: Record<string, unknown>) => void) | undefined} */ (
-            options.onStatus
-          ),
-          onAvailability: /** @type {((available: boolean, error: Error | null) => void) | undefined} */ (
-            options.onAvailability
-          ),
-          onError: /** @type {((error: Error) => void) | undefined} */ (options.onError),
+          onStatus: (dps) => {
+            backend.status = copyDps(dps);
+            if (options.onStatus) options.onStatus(copyDps(dps));
+          },
+          onAvailability: (up, error) => {
+            backend.up = up;
+            backend.lastError = error;
+            if (options.onAvailability) options.onAvailability(up, error);
+          },
           versionHint: /** @type {string | undefined} */ (options.versionHint),
           translate: /** @type {((key: string) => string) | undefined} */ (options.translate),
           timings,
@@ -241,22 +246,20 @@ describe('BirdieTuyaSession', () => {
       onAvailability: (up, err) => availability.push([up, err]),
     });
 
-    assert.deepEqual(await session.connect(), INITIAL_DPS);
+    await session.connect();
     assert.equal(session.protocolVersion, '3.3');
-    assert.equal(session.available, true);
+    assert.equal(backend.up, true);
     assert.deepEqual(statuses[0], INITIAL_DPS);
     assert.equal(availability.length, 1);
     assert.equal(availability[0][0], true);
 
     await session.close();
-    assert.equal(session.closed, true);
-    assert.equal(session.available, false);
   });
 
   it('auto-detects the protocol version', async () => {
     const backend = createBackend();
     backend.version = '3.5';
-    const session = backend.createSession({ protocolVersion: 'auto' });
+    const session = backend.createSession();
 
     await session.connect();
     assert.equal(session.protocolVersion, '3.5');
@@ -267,7 +270,7 @@ describe('BirdieTuyaSession', () => {
   it('tries the hinted protocol version first', async () => {
     const backend = createBackend();
     backend.version = '3.4';
-    const session = backend.createSession({ protocolVersion: 'auto', versionHint: '3.4' });
+    const session = backend.createSession({ versionHint: '3.4' });
 
     await session.connect();
     assert.equal(session.protocolVersion, '3.4');
@@ -285,13 +288,13 @@ describe('BirdieTuyaSession', () => {
     await session.connect();
 
     await session.setDps({ 1: true, 3: 'manual2' });
-    await waitFor(() => session.dps['3'] === 'manual2');
-    assert.equal(session.dps['1'], true);
+    await waitFor(() => backend.status['3'] === 'manual2');
+    assert.equal(backend.status['1'], true);
     assert.equal(backend.lastSet.shouldWaitForResponse, false);
 
     const device = backend.created[backend.created.length - 1];
     device.emit('data', { dps: { 2: 35 } });
-    assert.equal(session.dps['2'], 35);
+    assert.equal(backend.status['2'], 35);
     assert.equal(statuses[statuses.length - 1]['2'], 35);
 
     await session.close();
@@ -305,7 +308,7 @@ describe('BirdieTuyaSession', () => {
     await session.connect();
     session.start();
     backend.drop(backend.created[0]);
-    await waitFor(() => session.available && backend.connectCount >= 2, 500);
+    await waitFor(() => backend.up && backend.connectCount >= 2, 500);
     await session.close();
   });
 
@@ -318,10 +321,10 @@ describe('BirdieTuyaSession', () => {
     const connectsBefore = backend.connectCount;
 
     backend.drop(first);
-    await waitFor(() => !session.available);
-    await waitFor(() => session.available && backend.connectCount > connectsBefore);
+    await waitFor(() => !backend.up);
+    await waitFor(() => backend.up && backend.connectCount > connectsBefore);
 
-    assert.equal(session.available, true);
+    assert.equal(backend.up, true);
     await session.close();
   });
 
@@ -333,7 +336,7 @@ describe('BirdieTuyaSession', () => {
       assert.equal(error instanceof InvalidLocalKeyError, true);
       return true;
     });
-    assert.equal(session.available, false);
+    assert.equal(backend.up, false);
     await session.close();
   });
 
@@ -348,81 +351,6 @@ describe('BirdieTuyaSession', () => {
       assert.equal(error instanceof DeviceUnreachableError, true);
       return true;
     });
-    await session.close();
-  });
-
-  it('reconnects after reconfigure with a new key', async () => {
-    const backend = createBackend();
-    const session = backend.createSession();
-    await session.connect();
-    session.start();
-
-    backend.localKey = 'fedcba9876543210';
-    backend.drop(backend.created[0]);
-    await waitFor(() => session.lastError instanceof InvalidLocalKeyError);
-
-    await session.reconfigure({ localKey: 'fedcba9876543210' });
-    await waitFor(() => session.available);
-    assert.equal(session.config.localKey, 'fedcba9876543210');
-    await session.close();
-  });
-
-  it('connects to the new host when reconfigure lands during a hanging connect', async () => {
-    const backend = createBackend();
-    let markStarted = () => undefined;
-    const started = new Promise((resolve) => {
-      markStarted = resolve;
-    });
-    const originalOnConnect = backend.onConnect.bind(backend);
-    backend.onConnect = async (device) => {
-      if (device.options.ip === '127.0.0.1') {
-        markStarted();
-        await new Promise(() => undefined);
-      }
-      return originalOnConnect(device);
-    };
-    const session = backend.createSession();
-    session.start();
-    await started;
-
-    await session.reconfigure({ host: '127.0.0.2' });
-    await waitFor(() => session.available);
-    assert.equal(backend.created.at(-1).options.ip, '127.0.0.2');
-    await session.close();
-  });
-
-  it('rejects a command queued across reconfigure as not connected', async () => {
-    const backend = createBackend();
-    let release = () => undefined;
-    let markStarted = () => undefined;
-    const gate = new Promise((resolve) => {
-      release = resolve;
-    });
-    const started = new Promise((resolve) => {
-      markStarted = resolve;
-    });
-    const originalOnSet = backend.onSet.bind(backend);
-    backend.onSet = async (device, options) => {
-      markStarted();
-      await gate;
-      return originalOnSet(device, options);
-    };
-    const session = backend.createSession();
-    await session.connect();
-
-    const first = session.setDps({ 1: true });
-    await started;
-    const second = session.setDps({ 3: 'sleep' });
-    await session.reconfigure({ host: '127.0.0.2' });
-    release();
-
-    await first;
-    await assert.rejects(() => second, (error) => {
-      assert.equal(error instanceof DeviceUnreachableError, true);
-      assert.equal(error.message, 'The device is not connected');
-      return true;
-    });
-    assert.equal(session.closed, false);
     await session.close();
   });
 
@@ -450,7 +378,6 @@ describe('BirdieTuyaSession', () => {
       setTimeout(resolve, 80);
     });
     assert.equal(backend.connectCount, connects);
-    assert.equal(session.closed, true);
   });
 
   it('close silences every callback', async () => {
@@ -460,7 +387,6 @@ describe('BirdieTuyaSession', () => {
     const session = backend.createSession({
       onStatus: () => calls.push('status'),
       onAvailability: () => calls.push('availability'),
-      onError: () => calls.push('error'),
     });
     await session.connect();
     session.start();
@@ -469,7 +395,6 @@ describe('BirdieTuyaSession', () => {
     await session.close();
     backend.created[backend.created.length - 1].emit('data', { dps: { 2: 99 } });
     assert.deepEqual(calls, []);
-    assert.equal(session.available, false);
   });
 
   it('close aborts an in-flight connect so the session stays unavailable', async () => {
@@ -496,8 +421,7 @@ describe('BirdieTuyaSession', () => {
       assert.equal(error instanceof DeviceUnreachableError, true);
       return true;
     });
-    assert.equal(session.available, false);
-    assert.equal(session.closed, true);
+    assert.equal(backend.up, false);
   });
 
   it('device error events mark the session unavailable', async () => {
@@ -512,8 +436,8 @@ describe('BirdieTuyaSession', () => {
 
     const device = backend.created[backend.created.length - 1];
     device.emit('error', new Error('HMAC mismatch(keys): expected a, was b'));
-    await waitFor(() => !session.available);
-    assert.equal(session.lastError instanceof InvalidLocalKeyError, true);
+    await waitFor(() => !backend.up);
+    assert.equal(backend.lastError instanceof InvalidLocalKeyError, true);
     assert.equal(availability.some(([up]) => up === false), true);
 
     await session.close();
@@ -521,12 +445,10 @@ describe('BirdieTuyaSession', () => {
 
   it('translates errors it hands out, keeping the type and the cause', async () => {
     const backend = createBackend();
-    const errors = [];
     const availability = [];
     const session = backend.createSession({
       localKey: 'fedcba9876543210',
       translate: (key) => `t:${key}`,
-      onError: (error) => errors.push(error),
       onAvailability: (up, error) => availability.push([up, error]),
     });
 
@@ -542,8 +464,19 @@ describe('BirdieTuyaSession', () => {
     assert.equal(availability[0][0], false);
     assert.equal(availability[0][1].message, 't:errors.invalid_local_key');
     assert.equal(availability[0][1] instanceof InvalidLocalKeyError, true);
-    assert.equal(errors[0].message, 't:errors.invalid_local_key');
 
+    await session.close();
+  });
+
+  it('reports every rejected key, not only the first', async () => {
+    const backend = createBackend();
+    backend.localKey = 'fedcba9876543210';
+    const availability = [];
+    const session = backend.createSession({ onAvailability: (up, error) => availability.push([up, error]) });
+
+    session.start();
+    await waitFor(() => availability.length >= 2);
+    assert.equal(availability.every(([up, error]) => !up && error instanceof InvalidLocalKeyError), true);
     await session.close();
   });
 
@@ -561,7 +494,7 @@ describe('BirdieTuyaSession', () => {
     await session.close();
   });
 
-  it('accepts unusable details, stays down without retrying, and recovers on reconfigure', async () => {
+  it('accepts unusable details and stays down without retrying', async () => {
     const backend = createBackend();
     const availability = [];
     const session = backend.createSession({
@@ -569,7 +502,6 @@ describe('BirdieTuyaSession', () => {
       translate: (key) => `t:${key}`,
       onAvailability: (up, error) => availability.push([up, error && error.message]),
     });
-    assert.equal(session.config, null);
 
     session.start();
     await waitFor(() => availability.length === 1);
@@ -579,10 +511,7 @@ describe('BirdieTuyaSession', () => {
       setTimeout(resolve, 80);
     });
     assert.equal(backend.connectCount, 0);
-
-    await session.reconfigure({ host: '127.0.0.1' });
-    await waitFor(() => session.available);
-    assert.equal(availability[1][0], true);
+    assert.equal(availability.length, 1);
     await session.close();
   });
 });
