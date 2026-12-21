@@ -18,6 +18,6 @@
     "en": "First stable release"
   },
   "1.1.0": {
-    "en": "Added support for the Birdie Podium. Birdie Pro now shows the room health, has dashboard widgets for CO₂, temperature, humidity, mold risk and room health, and the mold risk is ready as soon as the Birdie has 24 hours of readings, as it reads them from the Birdie itself. Also supports Birdie Pro firmware 1.7"
+    "en": "Added support for the Birdie Podium, new dashboard widgets for the Birdie Pro, and support for Birdie Pro firmware 1.7. Mold risk now initialises faster, and the code has been improved under the hood"
   }
 }
